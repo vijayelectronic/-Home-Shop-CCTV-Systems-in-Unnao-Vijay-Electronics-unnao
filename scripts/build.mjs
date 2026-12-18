@@ -196,20 +196,22 @@ fs.writeFileSync(path.join(DIST, 'sitemap.xml'), sitemapXml, 'utf8');
 
 // robots.txt
 const gptAllowed = String(process.env.GPTBOT_ALLOW ?? siteCfg.allowGPTBot ?? true).toLowerCase() !== 'false';
-const robotsTxt = `User-agent: Googlebot
-Allow: /
+const allowRule = basePath !== '/' ? `Allow: /\nAllow: ${basePath}` : 'Allow: /';
+const robotsTxt = `# Canonical Site Base: ${joinUrl(origin, basePath, '')}
+User-agent: Googlebot
+${allowRule}
 
 User-agent: Bingbot
-Allow: /
+${allowRule}
 
 User-agent: OAI-SearchBot
-Allow: /
+${allowRule}
 
 User-agent: GPTBot
-${gptAllowed ? 'Allow: /' : 'Disallow: /'}
+${gptAllowed ? allowRule : 'Disallow: /'}
 
 User-agent: *
-Allow: /
+${allowRule}
 
 Sitemap: ${joinUrl(origin, basePath, 'sitemap.xml')}
 `;

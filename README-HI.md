@@ -41,7 +41,10 @@ npm run preview
 
 ## 3. Production URL (`SITE_URL`) के साथ Rebuild करने का तरीका
 
-जब आपका असली डोमेन (या सबपाथ) तय हो जाए और `data/business.json` सत्यापित हो जाए, तब `--production` मोड में बिल्ड बनाएँ। यदि `SITE_URL` खाली है, `http://` है या `localhost` / `example.com` जैसा प्लेसहोल्डर है, तो `build:prod` सुरक्षा के लिए बिल्ड रोक देगा।
+सक्रिय प्रोडक्शन URL (`data/site.json` में सेट):
+`https://vijayelectronic.github.io/-Home-Shop-CCTV-Systems-in-Unnao-Vijay-Electronics-unnao/`
+
+यदि भविष्य में आपका कस्टम डोमेन तय हो जाए या `data/business.json` अपडेट हो, तब `--production` मोड में बिल्ड बनाएँ। यदि `SITE_URL` खाली है, `http://` है या `localhost` / `example.com` जैसा प्लेसहोल्डर है, तो `build:prod` सुरक्षा के लिए बिल्ड रोक देगा।
 
 ### रूट डोमेन के लिए (उदाहरण):
 ```powershell

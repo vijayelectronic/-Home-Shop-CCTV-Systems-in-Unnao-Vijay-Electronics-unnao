@@ -256,3 +256,15 @@
 | `/products/cp-z45q/` | `CP-Z45Q — 4MP Wi-Fi Full Color PT Camera \| Vijay Electronics Unnao` | `CP-Z45Q — 4MP Wi-Fi Full Color PT Camera` | `CP-Z45Q (4MP Wi-Fi Full Color PT Camera) के सत्यापित फीचर्स, डेटाशीट PDF और उन्नाव में CCTV इंस्टॉलेशन/सहायता के लिए विजय इलेक्ट्रॉनिक्स (+91 8090090051) से संपर्क करें।` | Yes |
 | `/products/ez-s35t/` | `EZ-S35T — 3MP 4G PT Camera \| Vijay Electronics Unnao` | `EZ-S35T — 3MP 4G PT Camera` | `EZ-S35T (3MP 4G PT Camera) के सत्यापित फीचर्स, डेटाशीट PDF और उन्नाव में CCTV इंस्टॉलेशन/सहायता के लिए विजय इलेक्ट्रॉनिक्स (+91 8090090051) से संपर्क करें।` | Yes |
 | `/404.html` | `पेज नहीं मिला (404) \| Vijay Electronics Unnao` | `404 — यह पेज उपलब्ध नहीं है` | `अनुरोधित पेज नहीं मिला। विजय इलेक्ट्रॉनिक्स उन्नाव के मुख्य सेवा और कैटलॉग पेजों पर जाएँ।` | No (`noindex`) |
+
+
+---
+
+## 7. प्रोडक्शन URL (`/-Home-Shop-CCTV-Systems-in-Unnao-Vijay-Electronics-unnao/`) व डिप्लॉयमेंट अपडेट
+
+- **पुष्ट प्रोडक्शन URL (`data/site.json` व `.env.example`):** `https://vijayelectronic.github.io/-Home-Shop-CCTV-Systems-in-Unnao-Vijay-Electronics-unnao/`
+- **सभी जेनरेटेड फ़ाइलों में लागू:**
+  - `dist/robots.txt`: `# Canonical Site Base`, `Allow: /-Home-Shop-CCTV-Systems-in-Unnao-Vijay-Electronics-unnao/` (Googlebot, Bingbot, OAI-SearchBot, GPTBot, `*`) तथा `Sitemap: https://vijayelectronic.github.io/-Home-Shop-CCTV-Systems-in-Unnao-Vijay-Electronics-unnao/sitemap.xml`। (होस्ट रूट सीमा: `/robots.txt` का नियंत्रण `vijayelectronic.github.io` के रूट रिपॉज़िटरी स्तर पर होता है, इसलिए Google Search Console में पूरा Sitemap URL अलग से सबमिट करना आवश्यक है।)
+  - `dist/sitemap.xml`: सभी `28` इंडेक्स करने योग्य पेजों के सटीक सब-पाथ URL और `lastmod` (`2026-12-18`)।
+  - सभी `29` HTML पेजों में सब-पाथ canonical (`404.html` को छोड़कर), Open Graph (`og:url`, `og:image`), Twitter Card, JSON-LD `@id`/URLs, CSS/JS/Asset पथ और `dist/llms.txt` लिंक।
+  - GitHub Pages `main` ब्रांच पर केवल `dist/` सामग्री (`.nojekyll` सहित) प्रकाशित की जा रही है ताकि `keyword-map.csv`, `src/` और `scripts/` पब्लिक वेब रूट में उजागर न हों; पूर्ण सोर्स कोड अलग `source` ब्रांच में रखा गया है।

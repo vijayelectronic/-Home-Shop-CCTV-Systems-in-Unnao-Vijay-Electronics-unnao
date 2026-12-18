@@ -294,6 +294,7 @@ await testProductionGuard();
 testConfigDrivenRebuild();
 await verifyBuiltSite('http://127.0.0.1:4173', '/');
 await verifyBuiltSite('http://127.0.0.1:4173', '/test-repo/');
-// Leave dist/ built cleanly in default local preview mode (/)
-runBuild({ SITE_URL: '' });
+await verifyBuiltSite('https://vijayelectronic.github.io', '/-Home-Shop-CCTV-Systems-in-Unnao-Vijay-Electronics-unnao/');
+// Leave dist/ built cleanly in production mode using data/site.json confirmed URL
+runBuild({}, ['--production']);
 console.log('[ALL TESTS PASSED]');
