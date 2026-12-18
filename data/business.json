@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0.0",
+  "businessName": "Vijay Electronics",
+  "primaryCity": "Unnao",
+  "state": "Uttar Pradesh",
+  "country": "IN",
+  "serviceAreaDisplay": "उन्नाव शहर, उत्तर प्रदेश",
+  "serviceAreaLabelEn": "Unnao City, Uttar Pradesh",
+  "serviceAreas": [
+    "Unnao City, Uttar Pradesh"
+  ],
+  "phone": {
+    "display": "+91 8090090051",
+    "raw": "8090090051",
+    "e164": "+918090090051",
+    "telHref": "tel:+918090090051"
+  },
+  "whatsapp": {
+    "number": "918090090051",
+    "baseUrl": "https://wa.me/918090090051?text=",
+    "defaultMessage": "नमस्ते विजय इलेक्ट्रॉनिक्स, मुझे उन्नाव में CCTV कैमरे लगवाने या रिपेयर के बारे में जानकारी चाहिए।",
+    "fourCamQuoteMessage": "नमस्ते विजय इलेक्ट्रॉनिक्स, मुझे उन्नाव में 4 कैमरे लगवाने हैं। कृपया कैमरे, रिकॉर्डिंग, केबल और फिटिंग का अलग-अलग अनुमान बताइए।"
+  },
+  "isPublicStorefront": null,
+  "streetAddress": null,
+  "localityHint": "Purani Bazar",
+  "postalCode": null,
+  "googleMapsShareUrl": null,
+  "googleMapsEmbedUrl": null,
+  "geo": {
+    "latitude": null,
+    "longitude": null
+  },
+  "workingDays": null,
+  "openingHours": null,
+  "email": null,
+  "socialLinks": {
+    "facebook": null,
+    "instagram": null,
+    "youtube": null
+  },
+  "claims": {
+    "authorisedPartner": false,
+    "officialServiceCentre": false,
+    "warrantyYears": null,
+    "freeOnsiteServiceYears": null,
+    "stqcClaim": false,
+    "showPrices": false,
+    "showStock": false,
+    "showDiscounts": false
+  },
+  "verificationNotes": {
+    "oldPublicPage": "https://vijayelectronic.github.io/Best-CCTV-Camera-Installation-Repair-in-Unnao/",
+    "unverifiedHints": {
+      "possibleLocality": "Purani Bazar",
+      "possiblePostalCode": "209801",
+      "possibleEmail": "vijayelectronic689@gmail.com",
+      "conflictingHoursInOldFiles": [
+        "09:00-20:00 (old GitHub Pages JSON-LD)",
+        "9:30 AM - 8:30 PM (previous WEB 5 index.html)",
+        "24x7 (previous WEB 5 index.html)"
+      ]
+    },
+    "ownerChecklistFile": "OWNER-CHECKLIST.md"
+  }
+}

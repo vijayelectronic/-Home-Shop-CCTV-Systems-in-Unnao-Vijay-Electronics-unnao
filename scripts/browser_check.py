@@ -1,0 +1,118 @@
+import sys
+from playwright.sync_api import sync_playwright
+
+base_url = sys.argv[1].rstrip('/') + '/'
+viewports = [360, 390, 768, 1366]
+pages_to_check = [
+    '',
+    'cctv-installation-unnao/',
+    'cctv-repair-unnao/',
+    'dvr-nvr-service/',
+    'cctv-amc/',
+    'cp-plus-cameras/',
+    'products/cp-unr-4k2041-v4/',
+    'about/',
+    'contact/',
+    'privacy/'
+]
+
+with sync_playwright() as p:
+    browser = p.chromium.launch(
+        executable_path=r'C:\Program Files\Google\Chrome\Application\chrome.exe',
+        headless=True
+    )
+    context = browser.new_context()
+    console_errors = []
+    page_errors = []
+    failed_requests = []
+
+    for vp in viewports:
+        page = context.new_page()
+        page.set_default_timeout(15000)
+        page.set_viewport_size({'width': vp, 'height': 800})
+        page.on('console', lambda msg: console_errors.append(f'{vp}px: {msg.text}') if msg.type == 'error' else None)
+        page.on('pageerror', lambda err: page_errors.append(f'{vp}px: {err}'))
+        page.on('requestfailed', lambda req: failed_requests.append(f'{vp}px: {req.url} ({req.failure})'))
+
+        for rel in pages_to_check:
+            url = base_url + rel
+            resp = page.goto(url, wait_until='load')
+            assert resp and resp.status == 200, f'Expected 200 for {url}, got {resp.status if resp else None}'
+
+            dims = page.evaluate('() => ({ sw: document.documentElement.scrollWidth, cw: document.documentElement.clientWidth })')
+            assert dims['sw'] <= dims['cw'], f'Horizontal overflow at {vp}px on {url}: scrollWidth={dims["sw"]} > clientWidth={dims["cw"]}'
+
+            broken_imgs = page.evaluate('''() => {
+                const imgs = [...document.querySelectorAll('img')];
+                return imgs.filter(i => {
+                    const st = getComputedStyle(i);
+                    const hidden = i.closest('[hidden]') !== null || st.display === 'none';
+                    return !hidden && i.loading !== 'lazy' && (!i.complete || i.naturalWidth === 0);
+                }).map(i => i.src);
+            }''')
+            assert len(broken_imgs) == 0, f'Broken eager images at {vp}px on {url}: {broken_imgs}'
+
+            if rel == '':
+                cta_box = page.evaluate('''() => {
+                    const call = document.querySelector('.hero-actions a[href^="tel:"]');
+                    const wa = document.querySelector('.hero-actions a[href*="wa.me"]');
+                    return {
+                        callBottom: call ? call.getBoundingClientRect().bottom : 9999,
+                        waBottom: wa ? wa.getBoundingClientRect().bottom : 9999
+                    };
+                }''')
+                assert cta_box['callBottom'] <= 800 and cta_box['waBottom'] <= 800, f'Hero CTAs not above fold at {vp}px: {cta_box}'
+
+        if vp in (360, 1366):
+            page.goto(base_url + 'cp-plus-cameras/', wait_until='load')
+            page.keyboard.press('Tab')
+            focused_class = page.evaluate('() => document.activeElement?.className || ""')
+            assert 'skip-link' in focused_class, f'First Tab on fresh page should reach skip-link, got {focused_class}'
+            assert page.locator('#catalogGrid .product-card').count() == 113, 'Expected 113 initial cards'
+            page.fill('#catalogSearch', 'CP-Z45Q')
+            assert page.locator('#catalogGrid .product-card').count() == 1, 'Search CP-Z45Q should match 1 card'
+            page.click('button[data-open-modal="cp_86"]')
+            assert page.locator('#productDetailModal.active').count() == 1, 'Modal should open'
+            page.go_back(wait_until='load')
+            page.wait_for_timeout(150)
+            assert page.locator('#productDetailModal.active').count() == 0, 'Browser Back should close modal'
+            page.click('button[data-open-modal="cp_86"]')
+            assert page.locator('#productDetailModal.active').count() == 1, 'Modal should reopen'
+            page.keyboard.press('Escape')
+            assert page.locator('#productDetailModal.active').count() == 0, 'Escape key should close modal'
+
+        if vp == 360:
+            page.goto(base_url, wait_until='load')
+            page.click('#menuToggle')
+            assert page.locator('#mainNav.open').count() == 1, 'Mobile menu should open on toggle'
+
+        if vp == 1366:
+            page.goto(base_url + 'contact/', wait_until='load')
+            page.fill('#qLocality', 'सिविल लाइंस')
+            page.evaluate('() => { window.open = () => null; }')
+            page.click('#whatsappQuoteForm button[type="submit"]')
+            href = page.locator('#quoteGeneratedLink').get_attribute('href')
+            assert href and href.startswith('https://wa.me/918090090051?text='), f'Unexpected generated WhatsApp link: {href}'
+
+        print(f'  [Playwright] Verified {vp}px viewport cleanly', flush=True)
+        page.close()
+
+    assert len(console_errors) == 0, f'Console errors: {console_errors}'
+    assert len(page_errors) == 0, f'Page errors: {page_errors}'
+    assert len(failed_requests) == 0, f'Failed requests: {failed_requests}'
+
+    # Dedicated 404 verification page (404 status expected for document, zero JS errors or failed CSS)
+    p404 = context.new_page()
+    p404_errors = []
+    p404.on('pageerror', lambda err: p404_errors.append(str(err)))
+    r404 = p404.goto(base_url + 'missing-route-check/', wait_until='load')
+    assert r404 and r404.status == 404, f'Expected 404, got {r404.status if r404 else None}'
+    assert '404' in p404.locator('h1').inner_text(), '404 heading visible'
+    dims404 = p404.evaluate('() => ({ sw: document.documentElement.scrollWidth, cw: document.documentElement.clientWidth })')
+    assert dims404['sw'] <= dims404['cw'], 'No horizontal overflow on 404 page'
+    assert len(p404_errors) == 0, f'404 page JS errors: {p404_errors}'
+    p404.close()
+
+    browser.close()
+
+print(f'[PASS] Playwright headless Chrome verified {len(pages_to_check)} pages + 404 + interactive flows across {viewports}px at {base_url}', flush=True)

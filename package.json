@@ -1,0 +1,16 @@
+{
+  "name": "vijay-electronics-unnao-cctv",
+  "version": "2.0.0",
+  "description": "Vijay Electronics Unnao CCTV Installation, Repair, DVR/NVR Service and CP PLUS Catalogue static website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:prod": "node scripts/build.mjs --production",
+    "test": "node scripts/test.mjs",
+    "preview": "node scripts/preview.mjs"
+  },
+  "devDependencies": {
+    "cheerio": "^1.0.0"
+  }
+}

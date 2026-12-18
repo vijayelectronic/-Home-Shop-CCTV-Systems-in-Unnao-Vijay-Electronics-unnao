@@ -1,0 +1,10 @@
+{
+  "siteUrl": null,
+  "previewOrigin": "http://127.0.0.1:4173",
+  "previewBasePath": "/",
+  "allowGPTBot": true,
+  "includeOptionalLlmsTxt": true,
+  "productBrandName": "CP PLUS",
+  "language": "hi",
+  "locale": "hi_IN"
+}

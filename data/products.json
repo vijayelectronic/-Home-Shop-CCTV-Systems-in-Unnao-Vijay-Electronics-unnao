@@ -1,0 +1,4189 @@
+[
+  {
+    "id": "cp_1",
+    "slug": "cp-unr-4k2041-v4",
+    "mainCategory": "nvr",
+    "subCategory": "4 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K2041-V4",
+    "name": "4 Ch. 4K Network Video Recorder",
+    "badge": "4 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "4 Channel IP कैमरा इनपुट सपोर्ट",
+      "80 Mbps Incoming / 80 Mbps Recording / 60 Mbps Outgoing बैंडविड्थ",
+      "Instastream, H.265, H.264+, H.264, MJPEG डिकोडिंग (4 × 1080p@30fps)",
+      "1 SATA HDD पोर्ट (20 TB तक सपोर्ट), 1 HDMI, 1 VGA, 2 USB, 1 RJ-45 (10/100 Mbps)",
+      "AI: 4 Ch. IMD (NVR द्वारा) व कैमरा द्वारा Perimeter Protection",
+      "मोबाइल ऐप: iCMOB / gCMOB, CMS: KVMS Pro Lite"
+    ],
+    "fullSpecs": {
+      "ब्रांड व मॉडल": "CP PLUS CP-UNR-4K2041-V4",
+      "कैटेगरी": "4 Ch. 4K Network Video Recorder (NVR)",
+      "IP कैमरा इनपुट": "4 चैनल तक",
+      "वीडियो कम्प्रेशन": "Instastream / H.265 / H.264+ / H.264 / MJPEG",
+      "बैंडविड्थ": "80 Mbps Incoming / 80 Mbps Recording / 60 Mbps Outgoing",
+      "डिकोडिंग क्षमता": "अधिकतम 4 × 1080p@30fps",
+      "हार्ड डिस्क (HDD)": "1 SATA पोर्ट (20 TB तक, तापमान अनुसार)",
+      "डिस्प्ले व पोर्ट": "1 HDMI, 1 VGA, 2 USB 2.0, 1 RCA Audio In/Out",
+      "नेटवर्क पोर्ट": "1 RJ-45 (10/100 Mbps Ethernet)",
+      "पावर सप्लाई": "12 VDC, 1.5 A (<10 W बिना HDD)",
+      "माप व वजन": "260.0 × 232.5 × 47.6 mm | 850 g",
+      "मोबाइल / CMS सपोर्ट": "gCMOB, iCMOB, KVMS Pro Lite"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K2041-V4.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": true,
+    "unnaoUseCase": "उन्नाव में छोटे घर, मेडिकल स्टोर, किराना दुकान या 4-कैमरा IP सेटअप के लिए उपयुक्त। PoE स्विच के साथ 4 IP कैमरे जोड़कर 1 SATA HDD में रिकॉर्डिंग व मोबाइल व्यू सेट किया जा सकता है।",
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/97e06d8e-0083-4cdc-a5d6-91c61f22866f.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_2",
+    "slug": "cp-unr-4k2041-4pg",
+    "mainCategory": "nvr",
+    "subCategory": "4 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K2041-4PG",
+    "name": "4 Ch. 4G Network Video Recorder",
+    "badge": "4 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-4K2041-4PG",
+      "सीरीज / प्रकार: 4 Ch. (Network NVR)",
+      "4 Ch. 4G Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-4K2041-4PG",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "4 Ch.",
+      "विवरण": "4 Ch. 4G Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K2041-4PG.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/0a63e733-a618-442c-b7f8-0e6806425f62.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_3",
+    "slug": "cp-unr-104f1",
+    "mainCategory": "nvr",
+    "subCategory": "4 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-104F1",
+    "name": "4Ch. Network Video Recorder",
+    "badge": "4 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-104F1",
+      "सीरीज / प्रकार: 4 Ch. (Network NVR)",
+      "4Ch. Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-104F1",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "4 Ch.",
+      "विवरण": "4Ch. Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-104F1.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/2a317d13-8aa0-44d4-b356-70174f5bc257.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_4",
+    "slug": "cp-unr-4k2081-v4",
+    "mainCategory": "nvr",
+    "subCategory": "8 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K2081-V4",
+    "name": "8 Ch. 4K Network Video Recorder",
+    "badge": "8 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "8 Channel IP कैमरा इनपुट सपोर्ट",
+      "80 Mbps Incoming / 80 Mbps Recording / 60 Mbps Outgoing बैंडविड्थ",
+      "Instastream, H.265, H.264+, H.264, MJPEG (अधिकतम 6 × 1080p@30fps डिकोडिंग)",
+      "1 SATA HDD पोर्ट (20 TB तक सपोर्ट), HDMI, VGA, 2 USB 2.0",
+      "AI: 4 Ch. IMD (NVR द्वारा) व कैमरा द्वारा Perimeter Protection"
+    ],
+    "fullSpecs": {
+      "ब्रांड व मॉडल": "CP PLUS CP-UNR-4K2081-V4",
+      "कैटेगरी": "8 Ch. 4K Network Video Recorder (NVR)",
+      "IP कैमरा इनपुट": "8 चैनल तक",
+      "वीडियो कम्प्रेशन": "Instastream / H.265 / H.264+ / H.264 / MJPEG",
+      "बैंडविड्थ": "80 Mbps Incoming / 80 Mbps Recording / 60 Mbps Outgoing",
+      "डिकोडिंग क्षमता": "अधिकतम 6 × 1080p@30fps",
+      "हार्ड डिस्क (HDD)": "1 SATA पोर्ट (20 TB तक)",
+      "इंटरफ़ेस": "1 HDMI, 1 VGA, 2 USB 2.0, 1 RCA Audio In/Out",
+      "पावर सप्लाई": "12 VDC, 1.5 A (<10 W बिना HDD)",
+      "माप व वजन": "260.0 × 232.5 × 47.6 mm | 850 g",
+      "मोबाइल / CMS सपोर्ट": "iCMOB, gCMOB, KVMS Pro Lite"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K2081-V4.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": true,
+    "unnaoUseCase": "उन्नाव में बड़े घर, शोरूम, क्लिनिक या छोटे स्कूल/कोचिंग के लिए जहाँ 5 से 8 IP कैमरे लगने हों।",
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/8c8f04cc-bdf6-4fd0-968c-db3999939778.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_5",
+    "slug": "cp-unr-4k4082-v4",
+    "mainCategory": "nvr",
+    "subCategory": "8 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K4082-V4",
+    "name": "8 Ch. 4K Network Video Recorder",
+    "badge": "8 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-4K4082-V4",
+      "सीरीज / प्रकार: 8 Ch. (Network NVR)",
+      "8 Ch. 4K Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-4K4082-V4",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "8 Ch.",
+      "विवरण": "8 Ch. 4K Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K4082-V4.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/36065d7d-6aa3-477a-bbde-05215712d6ab.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_6",
+    "slug": "cp-unr-4k5082-fi",
+    "mainCategory": "nvr",
+    "subCategory": "8 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K5082-FI",
+    "name": "8Ch. 4K AI Network Video Recorder",
+    "badge": "8 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-4K5082-FI",
+      "सीरीज / प्रकार: 8 Ch. (Network NVR)",
+      "8Ch. 4K AI Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-4K5082-FI",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "8 Ch.",
+      "विवरण": "8Ch. 4K AI Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K5082-FI.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/ed115063-ce8f-492e-9a0b-7cf4a77d5802.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_7",
+    "slug": "cp-unr-208f2-i2",
+    "mainCategory": "nvr",
+    "subCategory": "8 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-208F2-I2",
+    "name": "8Ch. AI Network Video Recorder",
+    "badge": "8 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-208F2-I2",
+      "सीरीज / प्रकार: 8 Ch. (Network NVR)",
+      "8Ch. AI Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-208F2-I2",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "8 Ch.",
+      "विवरण": "8Ch. AI Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-208F2-I2.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/26c5c963-bc68-499c-aa02-8dd56d3927cc.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_8",
+    "slug": "cp-unr-108f1",
+    "mainCategory": "nvr",
+    "subCategory": "8 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-108F1",
+    "name": "8Ch. Network Video Recorder",
+    "badge": "8 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-108F1",
+      "सीरीज / प्रकार: 8 Ch. (Network NVR)",
+      "8Ch. Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-108F1",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "8 Ch.",
+      "विवरण": "8Ch. Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-108F1.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/1eb53499-144f-4fd6-9a08-0007adc7c771.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_9",
+    "slug": "cp-unr-4k2082-v2",
+    "mainCategory": "nvr",
+    "subCategory": "8 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K2082-V2",
+    "name": "8 Ch. 4K Network Video Recorder",
+    "badge": "8 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-4K2082-V2",
+      "सीरीज / प्रकार: 8 Ch. (Network NVR)",
+      "8 Ch. 4K Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-4K2082-V2",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "8 Ch.",
+      "विवरण": "8 Ch. 4K Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K2082-V2.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/8e4b5db9-4922-44ec-bcd0-0123ae3315b2.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_10",
+    "slug": "cp-unr-4k4164-fi",
+    "mainCategory": "nvr",
+    "subCategory": "16 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K4164-FI",
+    "name": "16Ch. 4K AI Network Video Recorder",
+    "badge": "16 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-4K4164-FI",
+      "सीरीज / प्रकार: 16 Ch. (Network NVR)",
+      "16Ch. 4K AI Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-4K4164-FI",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "16 Ch.",
+      "विवरण": "16Ch. 4K AI Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K4164-FI.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/24d49781-a511-411f-8f37-7ad637ba700c.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_11",
+    "slug": "cp-unr-4k2162-v3",
+    "mainCategory": "nvr",
+    "subCategory": "16 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K2162-V3",
+    "name": "16Ch. 4K Network Video Recorder",
+    "badge": "16 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-4K2162-V3",
+      "सीरीज / प्रकार: 16 Ch. (Network NVR)",
+      "16Ch. 4K Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-4K2162-V3",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "16 Ch.",
+      "विवरण": "16Ch. 4K Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K2162-V3.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/9801c8f0-6d8b-4f7b-b199-c616819f8ae4.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_12",
+    "slug": "cp-unr-4k4162-v4",
+    "mainCategory": "nvr",
+    "subCategory": "16 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K4162-V4",
+    "name": "16 Ch. 4K 2HDDs Network Video Recorder",
+    "badge": "16 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "16 Channel IP कैमरा इनपुट, 12 MP तक प्रीव्यू व प्लेबैक",
+      "160 Mbps Incoming / 160 Mbps Recording / 80 Mbps Outgoing बैंडविड्थ",
+      "2 SATA HDD पोर्ट (प्रत्येक 20 TB तक सपोर्ट) लंबी रिकॉर्डिंग के लिए",
+      "Gigabit RJ-45 पोर्ट (10/100/1000 Mbps) व ONVIF 22.12 कन्फ़ॉर्मन्स",
+      "Smart Instastream / H.265 / H.264 / MJPEG (8 × 1080p@30fps या 2 × 8MP@30fps)"
+    ],
+    "fullSpecs": {
+      "ब्रांड व मॉडल": "CP PLUS CP-UNR-4K4162-V4",
+      "कैटेगरी": "16 Ch. 4K 2-HDD Network Video Recorder (NVR)",
+      "IP कैमरा इनपुट": "16 चैनल तक (ONVIF 2.4 / 22.12 Profile T/S/G)",
+      "प्रीव्यू व प्लेबैक": "12 MP तक सपोर्ट",
+      "बैंडविड्थ": "160 Mbps Incoming / 160 Mbps Recording / 80 Mbps Outgoing",
+      "डिकोडिंग क्षमता": "8 × 1080p@30fps या 2 × 8MP@30fps",
+      "हार्ड डिस्क (HDD)": "2 SATA पोर्ट्स (प्रत्येक 20 TB तक)",
+      "नेटवर्क पोर्ट": "1 RJ-45 Gigabit (10/100/1000 Mbps)",
+      "पोर्ट्स": "1 HDMI, 1 VGA, 2 USB 2.0",
+      "पावर सप्लाई": "12 VDC, 4 A (<10 W बिना HDD)",
+      "माप व वजन": "375.0 × 282.9 × 53.0 mm | 1.49 kg"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K4162-V4.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": true,
+    "unnaoUseCase": "उन्नाव में स्कूल कैंपस, गोदाम, हॉस्पिटल या बड़े कॉम्प्लेक्स के लिए जहाँ 9–16 IP कैमरे और डबल हार्ड डिस्क बैकअप चाहिए।",
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/781ef77c-a172-4c30-b345-3be425d40429.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_13",
+    "slug": "cp-unr-4k516r8-fi",
+    "mainCategory": "nvr",
+    "subCategory": "16 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K516R8-FI",
+    "name": "16Ch. 4K AI Network Video Recorder",
+    "badge": "16 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-4K516R8-FI",
+      "सीरीज / प्रकार: 16 Ch. (Network NVR)",
+      "16Ch. 4K AI Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-4K516R8-FI",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "16 Ch.",
+      "विवरण": "16Ch. 4K AI Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K516R8-FI.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/5a48ee2b-a934-4f93-92d1-a036b98ea813.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_14",
+    "slug": "cp-unr-4k5162-fi",
+    "mainCategory": "nvr",
+    "subCategory": "16 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K5162-FI",
+    "name": "16Ch. 4K AI Network Video Recorder",
+    "badge": "16 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-4K5162-FI",
+      "सीरीज / प्रकार: 16 Ch. (Network NVR)",
+      "16Ch. 4K AI Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-4K5162-FI",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "16 Ch.",
+      "विवरण": "16Ch. 4K AI Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K5162-FI.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/f28d4855-31a8-45fa-a890-7f9d2e8a900a.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_15",
+    "slug": "cp-unr-216f1-v3",
+    "mainCategory": "nvr",
+    "subCategory": "16 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-216F1-V3",
+    "name": "16Ch. AI Network Video Recorder",
+    "badge": "16 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-216F1-V3",
+      "सीरीज / प्रकार: 16 Ch. (Network NVR)",
+      "16Ch. AI Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-216F1-V3",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "16 Ch.",
+      "विवरण": "16Ch. AI Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-216F1-V3.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/0e6e5c5e-124e-4903-8719-adcf693bf039.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_16",
+    "slug": "cp-unr-4k4164-i",
+    "mainCategory": "nvr",
+    "subCategory": "16 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K4164-I",
+    "name": "16 Ch. 4K Network Video Recorder",
+    "badge": "16 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-4K4164-I",
+      "सीरीज / प्रकार: 16 Ch. (Network NVR)",
+      "16 Ch. 4K Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-4K4164-I",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "16 Ch.",
+      "विवरण": "16 Ch. 4K Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K4164-I.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/9cb17fd3-10db-4a85-b034-4e147fa8321a.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_17",
+    "slug": "cp-unr-216f2-i2",
+    "mainCategory": "nvr",
+    "subCategory": "16 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-216F2-I2",
+    "name": "16Ch. AI Network Video Recorder",
+    "badge": "16 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-216F2-I2",
+      "सीरीज / प्रकार: 16 Ch. (Network NVR)",
+      "16Ch. AI Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-216F2-I2",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "16 Ch.",
+      "विवरण": "16Ch. AI Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-216F2-I2.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/d713972c-b458-4ae7-8ae3-cfe196ac03fe.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_18",
+    "slug": "cp-unr-4k2162-v2",
+    "mainCategory": "nvr",
+    "subCategory": "16 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K2162-V2",
+    "name": "16 Ch. Network Video Recorder",
+    "badge": "16 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-4K2162-V2",
+      "सीरीज / प्रकार: 16 Ch. (Network NVR)",
+      "16 Ch. Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-4K2162-V2",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "16 Ch.",
+      "विवरण": "16 Ch. Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K2162-V2.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/48f081e9-c5b6-472c-a465-9441af28c120.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_19",
+    "slug": "cp-unr-4k4322-v4",
+    "mainCategory": "nvr",
+    "subCategory": "32 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K4322-V4",
+    "name": "32 Ch. 4K Network Video Recorder",
+    "badge": "32 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-4K4322-V4",
+      "सीरीज / प्रकार: 32 Ch. (Network NVR)",
+      "32 Ch. 4K Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-4K4322-V4",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "32 Ch.",
+      "विवरण": "32 Ch. 4K Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K4322-V4.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/dd6484c0-5c7a-49be-8c93-8103d785baf8.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_20",
+    "slug": "cp-unr-4k4324-fi",
+    "mainCategory": "nvr",
+    "subCategory": "32 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K4324-FI",
+    "name": "32 Ch. H.265 Network Video Recorder",
+    "badge": "32 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-4K4324-FI",
+      "सीरीज / प्रकार: 32 Ch. (Network NVR)",
+      "32 Ch. H.265 Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-4K4324-FI",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "32 Ch.",
+      "विवरण": "32 Ch. H.265 Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K4324-FI.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/6b89f611-9fde-465d-b50e-5b82262776de.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_21",
+    "slug": "cp-unr-4k5324-fi",
+    "mainCategory": "nvr",
+    "subCategory": "32 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K5324-FI",
+    "name": "32Ch. 4K AI Network Video Recorder",
+    "badge": "32 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-4K5324-FI",
+      "सीरीज / प्रकार: 32 Ch. (Network NVR)",
+      "32Ch. 4K AI Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-4K5324-FI",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "32 Ch.",
+      "विवरण": "32Ch. 4K AI Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K5324-FI.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/d7f82a7d-6f74-4b04-89b1-9adffff811f3.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_22",
+    "slug": "cp-unr-4k5322-fi",
+    "mainCategory": "nvr",
+    "subCategory": "32 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K5322-FI",
+    "name": "32Ch. 4K AI Network Video Recorder",
+    "badge": "32 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-4K5322-FI",
+      "सीरीज / प्रकार: 32 Ch. (Network NVR)",
+      "32Ch. 4K AI Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-4K5322-FI",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "32 Ch.",
+      "विवरण": "32Ch. 4K AI Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K5322-FI.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/01385e1a-5bcf-4f2a-b9c4-4c1d4c814e83.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_23",
+    "slug": "cp-unr-4k532r8-fi",
+    "mainCategory": "nvr",
+    "subCategory": "32 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K532R8-FI",
+    "name": "32Ch. 4K AI Network Video Recorder",
+    "badge": "32 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-4K532R8-FI",
+      "सीरीज / प्रकार: 32 Ch. (Network NVR)",
+      "32Ch. 4K AI Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-4K532R8-FI",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "32 Ch.",
+      "विवरण": "32Ch. 4K AI Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K532R8-FI.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/8f3b5dfb-6b30-488f-a8f1-c7e9a79e7948.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_24",
+    "slug": "cp-unr-4k4324-i",
+    "mainCategory": "nvr",
+    "subCategory": "32 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K4324-I",
+    "name": "32 Ch. 4K Network Video Recorder",
+    "badge": "32 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-4K4324-I",
+      "सीरीज / प्रकार: 32 Ch. (Network NVR)",
+      "32 Ch. 4K Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-4K4324-I",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "32 Ch.",
+      "विवरण": "32 Ch. 4K Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K4324-I.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/c57d9e5f-f049-4693-9546-3a91851adc1b.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_25",
+    "slug": "cp-unr-4k4322-v3",
+    "mainCategory": "nvr",
+    "subCategory": "32 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K4322-V3",
+    "name": "32Ch. 4K Network Video Recorder",
+    "badge": "32 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-4K4322-V3",
+      "सीरीज / प्रकार: 32 Ch. (Network NVR)",
+      "32Ch. 4K Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-4K4322-V3",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "32 Ch.",
+      "विवरण": "32Ch. 4K Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K4322-V3.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/1662e8c2-f529-48ac-8c73-68d8da624f0d.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_26",
+    "slug": "cp-unr-4k532r8-ei",
+    "mainCategory": "nvr",
+    "subCategory": "32 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K532R8-EI",
+    "name": "32Ch. 4K AI Network Video Recorder",
+    "badge": "32 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-4K532R8-EI",
+      "सीरीज / प्रकार: 32 Ch. (Network NVR)",
+      "32Ch. 4K AI Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-4K532R8-EI",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "32 Ch.",
+      "विवरण": "32Ch. 4K AI Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K532R8-EI.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/96c9faa9-a153-4e5b-b5fb-a961172ee723.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_27",
+    "slug": "cp-unr-4k564r8-fi",
+    "mainCategory": "nvr",
+    "subCategory": "64 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K564R8-FI",
+    "name": "64Ch. AI Network Video Recorder",
+    "badge": "64 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-4K564R8-FI",
+      "सीरीज / प्रकार: 64 Ch. (Network NVR)",
+      "64Ch. AI Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-4K564R8-FI",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "64 Ch.",
+      "विवरण": "64Ch. AI Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K564R8-FI.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/10f612f1-1c5a-415d-b066-5411b2ab8ebe.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_28",
+    "slug": "cp-unr-4k5644-fi",
+    "mainCategory": "nvr",
+    "subCategory": "64 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K5644-FI",
+    "name": "64Ch. 4K AI Network Video Recorder",
+    "badge": "64 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-4K5644-FI",
+      "सीरीज / प्रकार: 64 Ch. (Network NVR)",
+      "64Ch. 4K AI Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-4K5644-FI",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "64 Ch.",
+      "विवरण": "64Ch. 4K AI Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K5644-FI.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/b38b9e33-b4d9-471d-b844-156dcb2091aa.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_29",
+    "slug": "cp-unr-4k564r8-ei",
+    "mainCategory": "nvr",
+    "subCategory": "64 Ch.",
+    "formFactor": "nvr",
+    "model": "CP-UNR-4K564R8-EI",
+    "name": "64Ch. 4K AI Network Video Recorder",
+    "badge": "64 Ch. · Network NVR",
+    "localVisual": "assets/svg/nvr.svg",
+    "specs": [
+      "मॉडल: CP-UNR-4K564R8-EI",
+      "सीरीज / प्रकार: 64 Ch. (Network NVR)",
+      "64Ch. 4K AI Network Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNR-4K564R8-EI",
+      "कैटेगरी": "Network NVR",
+      "सीरीज / सब-टाइप": "64 Ch.",
+      "विवरण": "64Ch. 4K AI Network Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNR-4K564R8-EI.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/95c3171d-1c55-4487-9f4f-a3d7ffb76c76.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Network Video Recorder User Manual (NVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/a1d0b763-aaed-4ed9-97b5-0beb104eab24.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_30",
+    "slug": "cp-uvr-0401f1v-i",
+    "mainCategory": "dvr",
+    "subCategory": "4 Ch.",
+    "formFactor": "dvr",
+    "model": "CP-UVR-0401F1V-I",
+    "name": "4Ch. 5MP Digital Video Recorder",
+    "badge": "4 Ch. · Hybrid DVR",
+    "localVisual": "assets/svg/dvr.svg",
+    "specs": [
+      "4 Analog HD (HDCVI/AHD/TVI/CVBS) + 2 अतिरिक्त IP चैनल (कुल 6 IP तक सपोर्ट)",
+      "32 Mbps Incoming बैंडविड्थ",
+      "4 चैनल पर Two-way Talk Over Coaxial व IMD+ (Human/Vehicle)",
+      "1 SATA HDD पोर्ट (16 TB तक), 2 USB 2.0, 10/100 Mbps RJ-45",
+      "कम्पैक्ट साइज व कम पावर खपत (12 VDC 1.5 A, <4 W बिना HDD)"
+    ],
+    "fullSpecs": {
+      "ब्रांड व मॉडल": "CP PLUS CP-UVR-0401F1V-I",
+      "कैटेगरी": "4 Ch. 5MP Digital Video Recorder (DVR)",
+      "वीडियो इनपुट": "4 BNC (HDCVI / AHD / TVI / CVBS) + 2 IP (अधिकतम 6 IPC)",
+      "बैंडविड्थ": "32 Mbps Incoming",
+      "स्मार्ट फीचर्स": "4 Ch. IMD+ (Analog) / 6 Ch. IMD (Camera), AI Coding",
+      "ऑडियो": "4 चैनल Two-way Talk Over Coaxial",
+      "हार्ड डिस्क (HDD)": "1 SATA पोर्ट (16 TB तक)",
+      "इंटरफ़ेस": "2 USB 2.0, 1 RJ-45 (10/100 Mbps)",
+      "पावर सप्लाई": "12 VDC, 1.5 A (<4 W बिना HDD)",
+      "माप व वजन": "197.0 × 204.3 × 41.5 mm | 580 g"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UVR-0401F1V-I.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/e0e92063-1a59-4a74-8432-b8d58e6ff036.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Digital Video Recorder User Manual (DVR सामान्य मैनुअल)",
+    "hasStandalonePage": true,
+    "unnaoUseCase": "उन्नाव में 2 से 4 कैमरों वाले घर, ऑफिस केबिन या दुकान के लिए, जहाँ पुराने कोएक्सियल केबल पर 5MP तक के कैमरे चलाने हों।",
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/5af69ef4-7e58-42ab-ba09-fbabaf740f26.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_31",
+    "slug": "cp-uvr-0401e1v-i",
+    "mainCategory": "dvr",
+    "subCategory": "4 Ch.",
+    "formFactor": "dvr",
+    "model": "CP-UVR-0401E1V-I",
+    "name": "4Ch. 1080N Digital Video Recorder",
+    "badge": "4 Ch. · Hybrid DVR",
+    "localVisual": "assets/svg/dvr.svg",
+    "specs": [
+      "मॉडल: CP-UVR-0401E1V-I",
+      "सीरीज / प्रकार: 4 Ch. (Hybrid DVR)",
+      "4Ch. 1080N Digital Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UVR-0401E1V-I",
+      "कैटेगरी": "Hybrid DVR",
+      "सीरीज / सब-टाइप": "4 Ch.",
+      "विवरण": "4Ch. 1080N Digital Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UVR-0401E1V-I.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/e0e92063-1a59-4a74-8432-b8d58e6ff036.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Digital Video Recorder User Manual (DVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/0d77a4c9-7d76-45ae-bb05-842d100ddda4.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_32",
+    "slug": "cp-uvr-0801f1v-i",
+    "mainCategory": "dvr",
+    "subCategory": "8 Ch.",
+    "formFactor": "dvr",
+    "model": "CP-UVR-0801F1V-I",
+    "name": "8Ch. 5MP Digital Video Recorder",
+    "badge": "8 Ch. · Hybrid DVR",
+    "localVisual": "assets/svg/dvr.svg",
+    "specs": [
+      "8 Analog HD (HDCVI/AHD/TVI/CVBS) + 4 अतिरिक्त IP चैनल (कुल 12 IP तक)",
+      "64 Mbps Incoming बैंडविड्थ",
+      "8 चैनल Two-way Talk Over Coaxial व IMD+ अलर्ट",
+      "1 SATA HDD पोर्ट (16 TB तक), AI Coding व Instastream",
+      "12 VDC 1.5 A पावर सप्लाई (<7 W बिना HDD)"
+    ],
+    "fullSpecs": {
+      "ब्रांड व मॉडल": "CP PLUS CP-UVR-0801F1V-I",
+      "कैटेगरी": "8 Ch. 5MP Digital Video Recorder (DVR)",
+      "वीडियो इनपुट": "8 BNC (HDCVI / AHD / TVI / CVBS) + 4 IP (अधिकतम 12 IPC)",
+      "बैंडविड्थ": "64 Mbps Incoming",
+      "स्मार्ट फीचर्स": "8 Ch. IMD+ (Analog) / 12 Ch. IMD (Camera), AI Coding",
+      "ऑडियो": "8 चैनल Two-way Talk Over Coaxial",
+      "हार्ड डिस्क (HDD)": "1 SATA पोर्ट (16 TB तक)",
+      "इंटरफ़ेस": "2 USB 2.0, 1 RJ-45 (10/100 Mbps)",
+      "पावर सप्लाई": "12 VDC, 1.5 A (<7 W बिना HDD)",
+      "माप व वजन": "197.0 × 204.3 × 41.5 mm | 590 g"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UVR-0801F1V-I.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/e0e92063-1a59-4a74-8432-b8d58e6ff036.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Digital Video Recorder User Manual (DVR सामान्य मैनुअल)",
+    "hasStandalonePage": true,
+    "unnaoUseCase": "उन्नाव में दो-मंजिला मकान, मझोले शोरूम, क्लिनिक या 6–8 कैमरे वाले व्यवसाय के लिए उपयोगी।",
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/c7112ee1-444a-4fbe-bcc2-478b661cea4f.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_33",
+    "slug": "cp-uvr-0801e1v-i",
+    "mainCategory": "dvr",
+    "subCategory": "8 Ch.",
+    "formFactor": "dvr",
+    "model": "CP-UVR-0801E1V-I",
+    "name": "8Ch. 1080N Digital Video Recorder",
+    "badge": "8 Ch. · Hybrid DVR",
+    "localVisual": "assets/svg/dvr.svg",
+    "specs": [
+      "मॉडल: CP-UVR-0801E1V-I",
+      "सीरीज / प्रकार: 8 Ch. (Hybrid DVR)",
+      "8Ch. 1080N Digital Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UVR-0801E1V-I",
+      "कैटेगरी": "Hybrid DVR",
+      "सीरीज / सब-टाइप": "8 Ch.",
+      "विवरण": "8Ch. 1080N Digital Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UVR-0801E1V-I.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/e0e92063-1a59-4a74-8432-b8d58e6ff036.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Digital Video Recorder User Manual (DVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/3c593347-bd5f-4e01-8ffa-9dc2fc47d228.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_34",
+    "slug": "cp-uvr-0804k4-i3-v3",
+    "mainCategory": "dvr",
+    "subCategory": "8 Ch.",
+    "formFactor": "dvr",
+    "model": "CP-UVR-0804K4-I3-V3",
+    "name": "8Ch. 5MP Digital Video Recorder",
+    "badge": "8 Ch. · Hybrid DVR",
+    "localVisual": "assets/svg/dvr.svg",
+    "specs": [
+      "मॉडल: CP-UVR-0804K4-I3-V3",
+      "सीरीज / प्रकार: 8 Ch. (Hybrid DVR)",
+      "8Ch. 5MP Digital Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UVR-0804K4-I3-V3",
+      "कैटेगरी": "Hybrid DVR",
+      "सीरीज / सब-टाइप": "8 Ch.",
+      "विवरण": "8Ch. 5MP Digital Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UVR-0804K4-I3-V3.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/e0e92063-1a59-4a74-8432-b8d58e6ff036.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Digital Video Recorder User Manual (DVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/fe3cecb8-b344-4367-9da6-0b055295d0b3.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_35",
+    "slug": "cp-uvr-0801l1-4ki3-v2",
+    "mainCategory": "dvr",
+    "subCategory": "8 Ch.",
+    "formFactor": "dvr",
+    "model": "CP-UVR-0801L1-4KI3-V2",
+    "name": "8Ch. 5MP Digital Video Recorder",
+    "badge": "8 Ch. · Hybrid DVR",
+    "localVisual": "assets/svg/dvr.svg",
+    "specs": [
+      "मॉडल: CP-UVR-0801L1-4KI3-V2",
+      "सीरीज / प्रकार: 8 Ch. (Hybrid DVR)",
+      "8Ch. 5MP Digital Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UVR-0801L1-4KI3-V2",
+      "कैटेगरी": "Hybrid DVR",
+      "सीरीज / सब-टाइप": "8 Ch.",
+      "विवरण": "8Ch. 5MP Digital Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UVR-0801L1-4KI3-V2.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/e0e92063-1a59-4a74-8432-b8d58e6ff036.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Digital Video Recorder User Manual (DVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/4acc3009-6256-453d-963e-3daa2ec775f8.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_36",
+    "slug": "cp-uvr-1601f1v-i",
+    "mainCategory": "dvr",
+    "subCategory": "16 Ch.",
+    "formFactor": "dvr",
+    "model": "CP-UVR-1601F1V-I",
+    "name": "16Ch. 5MP Digital Video Recorder",
+    "badge": "16 Ch. · Hybrid DVR",
+    "localVisual": "assets/svg/dvr.svg",
+    "specs": [
+      "16 Analog HD (HDCVI/AHD/TVI/CVBS) व कुल 24 IP चैनल तक (6 MP प्रति चैनल)",
+      "128 Mbps Incoming बैंडविड्थ",
+      "16 चैनल Two-way Talk Over Coaxial व IMD+ Human/Vehicle अलर्ट",
+      "AI Instastream, H.265, H.264+ कम्प्रेशन",
+      "1 SATA HDD पोर्ट (16 TB तक), 1 HDMI, 1 VGA, 2 USB"
+    ],
+    "fullSpecs": {
+      "ब्रांड व मॉडल": "CP PLUS CP-UVR-1601F1V-I",
+      "कैटेगरी": "16 Ch. 5MP Digital Video Recorder (DVR)",
+      "वीडियो इनपुट": "16 BNC (HDCVI / AHD / TVI / CVBS) / 24 IP तक (6 MP तक)",
+      "बैंडविड्थ": "128 Mbps Incoming",
+      "स्मार्ट फीचर्स": "16 Ch. IMD+ (Analog) / 24 Ch. IMD (Camera), AI Instastream",
+      "ऑडियो": "16 चैनल Two-way Talk Over Coaxial",
+      "हार्ड डिस्क (HDD)": "1 SATA पोर्ट (16 TB तक)",
+      "इंटरफ़ेस": "1 HDMI, 1 VGA, 2 USB",
+      "मोबाइल / CMS सपोर्ट": "iCMOB, gCMOB, KVMS Pro Lite"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UVR-1601F1V-I%20.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf_fixed_space",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/e0e92063-1a59-4a74-8432-b8d58e6ff036.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Digital Video Recorder User Manual (DVR सामान्य मैनुअल)",
+    "hasStandalonePage": true,
+    "unnaoUseCase": "उन्नाव में बड़े गोदाम, स्कूल या 10–16 पुराने कोएक्सियल कैमरों वाले सिस्टम को अपग्रेड करने के लिए।",
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/38bd52ca-7a64-4380-bf3a-70beda8041e7.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_37",
+    "slug": "cp-uvr-1604k4-i3",
+    "mainCategory": "dvr",
+    "subCategory": "16 Ch.",
+    "formFactor": "dvr",
+    "model": "CP-UVR-1604K4-I3",
+    "name": "16Ch. 5M-N Digital Video Recorder",
+    "badge": "16 Ch. · Hybrid DVR",
+    "localVisual": "assets/svg/dvr.svg",
+    "specs": [
+      "मॉडल: CP-UVR-1604K4-I3",
+      "सीरीज / प्रकार: 16 Ch. (Hybrid DVR)",
+      "16Ch. 5M-N Digital Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UVR-1604K4-I3",
+      "कैटेगरी": "Hybrid DVR",
+      "सीरीज / सब-टाइप": "16 Ch.",
+      "विवरण": "16Ch. 5M-N Digital Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UVR-1604K4-I3.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/e0e92063-1a59-4a74-8432-b8d58e6ff036.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Digital Video Recorder User Manual (DVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/132119ab-f535-43ab-a7c8-84bfe0be2449.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_38",
+    "slug": "cp-uvr-1601e2v-i",
+    "mainCategory": "dvr",
+    "subCategory": "16 Ch.",
+    "formFactor": "dvr",
+    "model": "CP-UVR-1601E2V-I",
+    "name": "16Ch. 1080N Digital Video Recorder",
+    "badge": "16 Ch. · Hybrid DVR",
+    "localVisual": "assets/svg/dvr.svg",
+    "specs": [
+      "मॉडल: CP-UVR-1601E2V-I",
+      "सीरीज / प्रकार: 16 Ch. (Hybrid DVR)",
+      "16Ch. 1080N Digital Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UVR-1601E2V-I",
+      "कैटेगरी": "Hybrid DVR",
+      "सीरीज / सब-टाइप": "16 Ch.",
+      "विवरण": "16Ch. 1080N Digital Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UVR-1601E2V-I.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/e0e92063-1a59-4a74-8432-b8d58e6ff036.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Digital Video Recorder User Manual (DVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/6fa2a211-98b9-4450-b6c8-7facef4400c6.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_39",
+    "slug": "cp-uvr-1601e1v-i",
+    "mainCategory": "dvr",
+    "subCategory": "16 Ch.",
+    "formFactor": "dvr",
+    "model": "CP-UVR-1601E1V-I",
+    "name": "16Ch. 1080N Digital Video Recorder",
+    "badge": "16 Ch. · Hybrid DVR",
+    "localVisual": "assets/svg/dvr.svg",
+    "specs": [
+      "मॉडल: CP-UVR-1601E1V-I",
+      "सीरीज / प्रकार: 16 Ch. (Hybrid DVR)",
+      "16Ch. 1080N Digital Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UVR-1601E1V-I",
+      "कैटेगरी": "Hybrid DVR",
+      "सीरीज / सब-टाइप": "16 Ch.",
+      "विवरण": "16Ch. 1080N Digital Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UVR-1601E1V-I.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/e0e92063-1a59-4a74-8432-b8d58e6ff036.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Digital Video Recorder User Manual (DVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/f7bc309b-fa1d-432b-8cd4-5e50671776ab.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_40",
+    "slug": "cp-uvr-1616k8-i3",
+    "mainCategory": "dvr",
+    "subCategory": "16 Ch.",
+    "formFactor": "dvr",
+    "model": "CP-UVR-1616K8-I3",
+    "name": "16 Ch. 5M-N Digital Video Recorder",
+    "badge": "16 Ch. · Hybrid DVR",
+    "localVisual": "assets/svg/dvr.svg",
+    "specs": [
+      "मॉडल: CP-UVR-1616K8-I3",
+      "सीरीज / प्रकार: 16 Ch. (Hybrid DVR)",
+      "16 Ch. 5M-N Digital Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UVR-1616K8-I3",
+      "कैटेगरी": "Hybrid DVR",
+      "सीरीज / सब-टाइप": "16 Ch.",
+      "विवरण": "16 Ch. 5M-N Digital Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UVR-1616K8-I3.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/e0e92063-1a59-4a74-8432-b8d58e6ff036.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Digital Video Recorder User Manual (DVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/4fc8e53a-9ae1-4f1d-ab3e-3f4b4d371814.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_41",
+    "slug": "cp-uvr-1601f1-ic",
+    "mainCategory": "dvr",
+    "subCategory": "16 Ch.",
+    "formFactor": "dvr",
+    "model": "CP-UVR-1601F1-IC",
+    "name": "16Ch. 5M-N Digital Video Recorder",
+    "badge": "16 Ch. · Hybrid DVR",
+    "localVisual": "assets/svg/dvr.svg",
+    "specs": [
+      "मॉडल: CP-UVR-1601F1-IC",
+      "सीरीज / प्रकार: 16 Ch. (Hybrid DVR)",
+      "16Ch. 5M-N Digital Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UVR-1601F1-IC",
+      "कैटेगरी": "Hybrid DVR",
+      "सीरीज / सब-टाइप": "16 Ch.",
+      "विवरण": "16Ch. 5M-N Digital Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UVR-1601F1-IC.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/e0e92063-1a59-4a74-8432-b8d58e6ff036.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Digital Video Recorder User Manual (DVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/161285d4-5ae2-47bd-b8b0-6fa278327922.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_42",
+    "slug": "cp-uvr-3201k2v-i3",
+    "mainCategory": "dvr",
+    "subCategory": "32 Ch.",
+    "formFactor": "dvr",
+    "model": "CP-UVR-3201K2V-I3",
+    "name": "32Ch. 5MP Digital Video Recorder",
+    "badge": "32 Ch. · Hybrid DVR",
+    "localVisual": "assets/svg/dvr.svg",
+    "specs": [
+      "मॉडल: CP-UVR-3201K2V-I3",
+      "सीरीज / प्रकार: 32 Ch. (Hybrid DVR)",
+      "32Ch. 5MP Digital Video Recorder"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UVR-3201K2V-I3",
+      "कैटेगरी": "Hybrid DVR",
+      "सीरीज / सब-टाइप": "32 Ch.",
+      "विवरण": "32Ch. 5MP Digital Video Recorder"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UVR-3201K2V-I3%20.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf_fixed_space",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/e0e92063-1a59-4a74-8432-b8d58e6ff036.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "Digital Video Recorder User Manual (DVR सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/b1c210f6-67b3-445b-b554-499ac7e3379e.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_43",
+    "slug": "cp-unc-ta21l3c-q2",
+    "mainCategory": "ip",
+    "subCategory": "2 MP",
+    "formFactor": "camera-bullet",
+    "model": "CP-UNC-TA21L3C-Q2",
+    "name": "2MP Network IR Bullet Camera - 30Mtr.",
+    "badge": "2 MP · Network IP Camera",
+    "localVisual": "assets/svg/camera-bullet.svg",
+    "specs": [
+      "1/2.9\" 2MP PS CMOS सेंसर (1920 × 1080 @ 1–25/30fps)",
+      "3.6 mm Fixed लेंस, Built-in Mic व Triple Stream सपोर्ट",
+      "30 मीटर IR नाइट विज़न, DWDR, 3D NR, BLC, HLC, ROI",
+      "PoE व 12V DC सपोर्ट, IP67 वेदरप्रूफ मेटल+प्लास्टिक बॉडी",
+      "iCMOB, gCMOB व KVMS Pro Lite / EVMS Pro के साथ संगत"
+    ],
+    "fullSpecs": {
+      "ब्रांड व मॉडल": "CP PLUS CP-UNC-TA21L3C-Q2",
+      "कैटेगरी": "2MP Network IR Bullet Camera",
+      "इमेज सेंसर": "1/2.9\" 2MP PS CMOS",
+      "रिज़ॉल्यूशन": "1920 × 1080 @ 1–25/30fps",
+      "लेंस": "3.6 mm Fixed Lens",
+      "नाइट विज़न": "IR Range 30 मीटर तक",
+      "ऑडियो": "Built-in Mic",
+      "कम्प्रेशन": "Instastream, H.265, H.264, MJPEG (Triple Stream)",
+      "प्रोटेक्शन व बॉडी": "IP67 | Metal + Plastic",
+      "पावर": "PoE / 12 VDC",
+      "माप व वजन": "162.6 × 70 × 70 mm | 220 g"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNC-TA21L3C-Q2.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/aadb037e-3882-423b-b2e5-0be6e496863f.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "IP Camera User Manual v2.01 (IP कैमरा सामान्य मैनुअल)",
+    "hasStandalonePage": true,
+    "unnaoUseCase": "उन्नाव में बाहरी गेट, सड़क की ओर का दृश्य, पार्किंग और दुकान के बाहर लगाने के लिए 2MP IP बुलेट कैमरा।",
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/22c05e26-e287-4dfc-bda5-a9446e75839c.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_44",
+    "slug": "cp-unc-da21l3c-q2",
+    "mainCategory": "ip",
+    "subCategory": "2 MP",
+    "formFactor": "camera-dome",
+    "model": "CP-UNC-DA21L3C-Q2",
+    "name": "2MP Network IR Dome Camera - 30Mtr.",
+    "badge": "2 MP · Network IP Camera",
+    "localVisual": "assets/svg/camera-dome.svg",
+    "specs": [
+      "1/2.9\" 2MP PS CMOS सेंसर (1920 × 1080 @ 1–25/30fps)",
+      "3.6 mm लेंस (2.8 mm वैकल्पिक), Built-in Mic व Triple Stream",
+      "30 मीटर IR रेंज, DWDR, Day/Night (ICR), 3D NR",
+      "PoE (802.3af) व 12 VDC पावर (Max 4.7 W PoE / 3.9 W 12V)",
+      "IP67 सुरक्षा, Metal + Plastic बॉडी (85.5 × 109 mm, 250 g)"
+    ],
+    "fullSpecs": {
+      "ब्रांड व मॉडल": "CP PLUS CP-UNC-DA21L3C-Q2",
+      "कैटेगरी": "2MP Network IR Dome Camera",
+      "इमेज सेंसर": "1/2.9\" 2MP PS CMOS",
+      "रिज़ॉल्यूशन": "1920 × 1080 @ 1–25/30fps",
+      "लेंस": "3.6 mm (2.8 mm वैकल्पिक)",
+      "नाइट विज़न": "IR Range 30 मीटर तक",
+      "ऑडियो": "Built-in Mic",
+      "प्रोटेक्शन व बॉडी": "IP67 | Metal + Plastic",
+      "पावर व खपत": "PoE (802.3af) / 12 VDC (Max 4.7 W PoE)",
+      "माप व वजन": "85.5 × 109 mm | 250 g"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNC-DA21L3C-Q2.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/aadb037e-3882-423b-b2e5-0be6e496863f.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "IP Camera User Manual v2.01 (IP कैमरा सामान्य मैनुअल)",
+    "hasStandalonePage": true,
+    "unnaoUseCase": "उन्नाव में दुकान के अंदर, कैश काउंटर, ऑफिस रूम, लॉबी या क्लासरूम की छत पर लगाने के लिए इंडोर/सेमी-आउटडोर IP डोम कैमरा।",
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/cb82d38f-9ac6-4dc7-b399-d9031c4e4000.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_45",
+    "slug": "cp-unc-da21l3c-q",
+    "mainCategory": "ip",
+    "subCategory": "2 MP",
+    "formFactor": "camera-dome",
+    "model": "CP-UNC-DA21L3C-Q",
+    "name": "2MP Network IR Dome Camera - 30Mtr.",
+    "badge": "2 MP · Network IP Camera",
+    "localVisual": "assets/svg/camera-dome.svg",
+    "specs": [
+      "मॉडल: CP-UNC-DA21L3C-Q",
+      "सीरीज / प्रकार: 2 MP (Network IP Camera)",
+      "2MP Network IR Dome Camera - 30Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNC-DA21L3C-Q",
+      "कैटेगरी": "Network IP Camera",
+      "सीरीज / सब-टाइप": "2 MP",
+      "विवरण": "2MP Network IR Dome Camera - 30Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNC-DA21L3C-Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/aadb037e-3882-423b-b2e5-0be6e496863f.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "IP Camera User Manual v2.01 (IP कैमरा सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/96c63657-34f8-4a1c-96d1-ae41ae588f46.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_46",
+    "slug": "cp-unc-ta21l3c-q",
+    "mainCategory": "ip",
+    "subCategory": "2 MP",
+    "formFactor": "camera-bullet",
+    "model": "CP-UNC-TA21L3C-Q",
+    "name": "2MP Network IR Bullet Camera - 30Mtr.",
+    "badge": "2 MP · Network IP Camera",
+    "localVisual": "assets/svg/camera-bullet.svg",
+    "specs": [
+      "मॉडल: CP-UNC-TA21L3C-Q",
+      "सीरीज / प्रकार: 2 MP (Network IP Camera)",
+      "2MP Network IR Bullet Camera - 30Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNC-TA21L3C-Q",
+      "कैटेगरी": "Network IP Camera",
+      "सीरीज / सब-टाइप": "2 MP",
+      "विवरण": "2MP Network IR Bullet Camera - 30Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNC-TA21L3C-Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/aadb037e-3882-423b-b2e5-0be6e496863f.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "IP Camera User Manual v2.01 (IP कैमरा सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/3947a84c-b7e2-4924-a784-d7a404903d9a.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_47",
+    "slug": "cp-unc-ta21l6c-q",
+    "mainCategory": "ip",
+    "subCategory": "2 MP",
+    "formFactor": "camera-bullet",
+    "model": "CP-UNC-TA21L6C-Q",
+    "name": "2MP Network IR Bullet Camera - 60Mtr.",
+    "badge": "2 MP · Network IP Camera",
+    "localVisual": "assets/svg/camera-bullet.svg",
+    "specs": [
+      "मॉडल: CP-UNC-TA21L6C-Q",
+      "सीरीज / प्रकार: 2 MP (Network IP Camera)",
+      "2MP Network IR Bullet Camera - 60Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNC-TA21L6C-Q",
+      "कैटेगरी": "Network IP Camera",
+      "सीरीज / सब-टाइप": "2 MP",
+      "विवरण": "2MP Network IR Bullet Camera - 60Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNC-TA21L6C-Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/aadb037e-3882-423b-b2e5-0be6e496863f.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "IP Camera User Manual v2.01 (IP कैमरा सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/7dc87045-fdcc-44db-9348-db9a84831caa.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_48",
+    "slug": "cp-unc-we21l3c-mds-q",
+    "mainCategory": "ip",
+    "subCategory": "2 MP",
+    "formFactor": "camera-wedge",
+    "model": "CP-UNC-WE21L3C-MDS-Q",
+    "name": "2MP Network IR Wedge Camera - 30Mtr.",
+    "badge": "2 MP · Network IP Camera",
+    "localVisual": "assets/svg/camera-wedge.svg",
+    "specs": [
+      "मॉडल: CP-UNC-WE21L3C-MDS-Q",
+      "सीरीज / प्रकार: 2 MP (Network IP Camera)",
+      "2MP Network IR Wedge Camera - 30Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNC-WE21L3C-MDS-Q",
+      "कैटेगरी": "Network IP Camera",
+      "सीरीज / सब-टाइप": "2 MP",
+      "विवरण": "2MP Network IR Wedge Camera - 30Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNC-WE21L3C-MDS-Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/aadb037e-3882-423b-b2e5-0be6e496863f.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "IP Camera User Manual v2.01 (IP कैमरा सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/ad8b9575-ad63-455b-a280-947279ba69a3.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_49",
+    "slug": "cp-unc-te21zl6c-vmds-q",
+    "mainCategory": "ip",
+    "subCategory": "2 MP",
+    "formFactor": "camera-bullet",
+    "model": "CP-UNC-TE21ZL6C-VMDS-Q",
+    "name": "2MP Network IR Bullet Camera - 60Mtr.",
+    "badge": "2 MP · Network IP Camera",
+    "localVisual": "assets/svg/camera-bullet.svg",
+    "specs": [
+      "मॉडल: CP-UNC-TE21ZL6C-VMDS-Q",
+      "सीरीज / प्रकार: 2 MP (Network IP Camera)",
+      "2MP Network IR Bullet Camera - 60Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNC-TE21ZL6C-VMDS-Q",
+      "कैटेगरी": "Network IP Camera",
+      "सीरीज / सब-टाइप": "2 MP",
+      "विवरण": "2MP Network IR Bullet Camera - 60Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNC-TE21ZL6C-VMDS-Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/aadb037e-3882-423b-b2e5-0be6e496863f.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "IP Camera User Manual v2.01 (IP कैमरा सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/51b51205-a58a-447c-8e26-50a3229e338c.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_50",
+    "slug": "cp-unc-ve21zl4c-vmds-q",
+    "mainCategory": "ip",
+    "subCategory": "2 MP",
+    "formFactor": "camera-dome",
+    "model": "CP-UNC-VE21ZL4C-VMDS-Q",
+    "name": "2MP Network IR Vandal Dome Camera - 40Mtr.",
+    "badge": "2 MP · Network IP Camera",
+    "localVisual": "assets/svg/camera-dome.svg",
+    "specs": [
+      "मॉडल: CP-UNC-VE21ZL4C-VMDS-Q",
+      "सीरीज / प्रकार: 2 MP (Network IP Camera)",
+      "2MP Network IR Vandal Dome Camera - 40Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNC-VE21ZL4C-VMDS-Q",
+      "कैटेगरी": "Network IP Camera",
+      "सीरीज / सब-टाइप": "2 MP",
+      "विवरण": "2MP Network IR Vandal Dome Camera - 40Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNC-VE21ZL4C-VMDS-Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/aadb037e-3882-423b-b2e5-0be6e496863f.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "IP Camera User Manual v2.01 (IP कैमरा सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/4b6a4b71-f81a-48c5-a9ac-7716057d24c3.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_51",
+    "slug": "cp-unc-be21c-vmds-q",
+    "mainCategory": "ip",
+    "subCategory": "2 MP",
+    "formFactor": "camera-box",
+    "model": "CP-UNC-BE21C-VMDS-Q",
+    "name": "2MP Full HD WDR Network Box Camera",
+    "badge": "2 MP · Network IP Camera",
+    "localVisual": "assets/svg/camera-box.svg",
+    "specs": [
+      "मॉडल: CP-UNC-BE21C-VMDS-Q",
+      "सीरीज / प्रकार: 2 MP (Network IP Camera)",
+      "2MP Full HD WDR Network Box Camera"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNC-BE21C-VMDS-Q",
+      "कैटेगरी": "Network IP Camera",
+      "सीरीज / सब-टाइप": "2 MP",
+      "विवरण": "2MP Full HD WDR Network Box Camera"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNC-BE21C-VMDS-Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/aadb037e-3882-423b-b2e5-0be6e496863f.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "IP Camera User Manual v2.01 (IP कैमरा सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/f34b755c-342d-4af9-8aca-85283581c226.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": false
+    }
+  },
+  {
+    "id": "cp_52",
+    "slug": "cp-unc-da41l3c-d-q2",
+    "mainCategory": "ip",
+    "subCategory": "4 MP",
+    "formFactor": "camera-dome",
+    "model": "CP-UNC-DA41L3C-D-Q2",
+    "name": "4MP Network IR Dome Camera - 30Mtr.",
+    "badge": "4 MP · Network IP Camera",
+    "localVisual": "assets/svg/camera-dome.svg",
+    "specs": [
+      "मॉडल: CP-UNC-DA41L3C-D-Q2",
+      "सीरीज / प्रकार: 4 MP (Network IP Camera)",
+      "4MP Network IR Dome Camera - 30Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNC-DA41L3C-D-Q2",
+      "कैटेगरी": "Network IP Camera",
+      "सीरीज / सब-टाइप": "4 MP",
+      "विवरण": "4MP Network IR Dome Camera - 30Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNC-DA41L3C-D-Q2.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/aadb037e-3882-423b-b2e5-0be6e496863f.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "IP Camera User Manual v2.01 (IP कैमरा सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/5c2e7611-df72-4ad4-b48d-dab5fa1d1592.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_53",
+    "slug": "cp-unc-ta41l3c-d-q2",
+    "mainCategory": "ip",
+    "subCategory": "4 MP",
+    "formFactor": "camera-bullet",
+    "model": "CP-UNC-TA41L3C-D-Q2",
+    "name": "4MP IR Network Bullet Camera - 30Mtr.",
+    "badge": "4 MP · Network IP Camera",
+    "localVisual": "assets/svg/camera-bullet.svg",
+    "specs": [
+      "1/2.9\" 4MP PS CMOS सेंसर (2688 × 1520 @ 1–25/30fps)",
+      "WDR (120 dB) तेज़ धूप या बैक-लाइट में साफ तस्वीर के लिए",
+      "3.6 mm लेंस, Built-in Mic व 30 मीटर IR नाइट विज़न",
+      "PoE सपोर्ट व IP67 वेदरप्रूफ Metal + Plastic बॉडी",
+      "माप: 162.6 × 70 × 70 mm, वजन: 220 g"
+    ],
+    "fullSpecs": {
+      "ब्रांड व मॉडल": "CP PLUS CP-UNC-TA41L3C-D-Q2",
+      "कैटेगरी": "4MP IR Network Bullet Camera",
+      "इमेज सेंसर": "1/2.9\" 4MP PS CMOS",
+      "रिज़ॉल्यूशन": "2688 × 1520 / 2560 × 1440 @ 1–25/30fps",
+      "WDR": "True WDR (120 dB)",
+      "लेंस": "3.6 mm",
+      "नाइट विज़न": "IR Range 30 मीटर तक",
+      "ऑडियो": "Built-in Mic",
+      "प्रोटेक्शन व बॉडी": "IP67 | Metal + Plastic",
+      "माप व वजन": "162.6 × 70 × 70 mm | 220 g"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNC-TA41L3C-D-Q2.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/aadb037e-3882-423b-b2e5-0be6e496863f.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "IP Camera User Manual v2.01 (IP कैमरा सामान्य मैनुअल)",
+    "hasStandalonePage": true,
+    "unnaoUseCase": "जहाँ मुख्य गेट, पार्किंग या दुकान के बाहर तेज़ रोशनी/परछाई में भी 4MP हाई-डिटेल तस्वीर चाहिए।",
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/96bd65e3-5e7b-4cd5-856b-b98ad815a366.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_54",
+    "slug": "cp-unc-ta41l6c-d-q2",
+    "mainCategory": "ip",
+    "subCategory": "4 MP",
+    "formFactor": "camera-bullet",
+    "model": "CP-UNC-TA41L6C-D-Q2",
+    "name": "4MP Network IR Bullet Camera - 60Mtr.",
+    "badge": "4 MP · Network IP Camera",
+    "localVisual": "assets/svg/camera-bullet.svg",
+    "specs": [
+      "मॉडल: CP-UNC-TA41L6C-D-Q2",
+      "सीरीज / प्रकार: 4 MP (Network IP Camera)",
+      "4MP Network IR Bullet Camera - 60Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNC-TA41L6C-D-Q2",
+      "कैटेगरी": "Network IP Camera",
+      "सीरीज / सब-टाइप": "4 MP",
+      "विवरण": "4MP Network IR Bullet Camera - 60Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNC-TA41L6C-D-Q2.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/aadb037e-3882-423b-b2e5-0be6e496863f.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "IP Camera User Manual v2.01 (IP कैमरा सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/e5385132-09f0-4d5d-947b-be0166dd47c8.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_55",
+    "slug": "cp-unc-me41l3-mdj-q",
+    "mainCategory": "ip",
+    "subCategory": "4 MP",
+    "formFactor": "camera-mobile",
+    "model": "CP-UNC-ME41L3-MDJ-Q",
+    "name": "4MP Network IR Mobile Camera - 30 Mtr.",
+    "badge": "4 MP · Network IP Camera",
+    "localVisual": "assets/svg/camera-mobile.svg",
+    "specs": [
+      "मॉडल: CP-UNC-ME41L3-MDJ-Q",
+      "सीरीज / प्रकार: 4 MP (Network IP Camera)",
+      "4MP Network IR Mobile Camera - 30 Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNC-ME41L3-MDJ-Q",
+      "कैटेगरी": "Network IP Camera",
+      "सीरीज / सब-टाइप": "4 MP",
+      "विवरण": "4MP Network IR Mobile Camera - 30 Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNC-ME41L3-MDJ-Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/aadb037e-3882-423b-b2e5-0be6e496863f.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "IP Camera User Manual v2.01 (IP कैमरा सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/879a7eb8-134d-4955-a05a-9dbae89ac89f.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_56",
+    "slug": "cp-unc-da41l3c-d-q",
+    "mainCategory": "ip",
+    "subCategory": "4 MP",
+    "formFactor": "camera-dome",
+    "model": "CP-UNC-DA41L3C-D-Q",
+    "name": "4MP Network IR Dome Camera - 30Mtr.",
+    "badge": "4 MP · Network IP Camera",
+    "localVisual": "assets/svg/camera-dome.svg",
+    "specs": [
+      "मॉडल: CP-UNC-DA41L3C-D-Q",
+      "सीरीज / प्रकार: 4 MP (Network IP Camera)",
+      "4MP Network IR Dome Camera - 30Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNC-DA41L3C-D-Q",
+      "कैटेगरी": "Network IP Camera",
+      "सीरीज / सब-टाइप": "4 MP",
+      "विवरण": "4MP Network IR Dome Camera - 30Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNC-DA41L3C-D-Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/aadb037e-3882-423b-b2e5-0be6e496863f.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "IP Camera User Manual v2.01 (IP कैमरा सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/5f5eb1f2-51f3-4546-a00d-d5d65007afad.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_57",
+    "slug": "cp-unc-ta41l3c-d-q",
+    "mainCategory": "ip",
+    "subCategory": "4 MP",
+    "formFactor": "camera-bullet",
+    "model": "CP-UNC-TA41L3C-D-Q",
+    "name": "4MP IR Network Bullet Camera - 30Mtr.",
+    "badge": "4 MP · Network IP Camera",
+    "localVisual": "assets/svg/camera-bullet.svg",
+    "specs": [
+      "मॉडल: CP-UNC-TA41L3C-D-Q",
+      "सीरीज / प्रकार: 4 MP (Network IP Camera)",
+      "4MP IR Network Bullet Camera - 30Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNC-TA41L3C-D-Q",
+      "कैटेगरी": "Network IP Camera",
+      "सीरीज / सब-टाइप": "4 MP",
+      "विवरण": "4MP IR Network Bullet Camera - 30Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNC-TA41L3C-D-Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/aadb037e-3882-423b-b2e5-0be6e496863f.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "IP Camera User Manual v2.01 (IP कैमरा सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/fe7e82df-d68f-4c77-b860-a8e400a25b2d.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_58",
+    "slug": "cp-unc-ta41l3c-q",
+    "mainCategory": "ip",
+    "subCategory": "4 MP",
+    "formFactor": "camera-bullet",
+    "model": "CP-UNC-TA41L3C-Q",
+    "name": "4MP Network IR Bullet Camera - 30Mtr.",
+    "badge": "4 MP · Network IP Camera",
+    "localVisual": "assets/svg/camera-bullet.svg",
+    "specs": [
+      "मॉडल: CP-UNC-TA41L3C-Q",
+      "सीरीज / प्रकार: 4 MP (Network IP Camera)",
+      "4MP Network IR Bullet Camera - 30Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNC-TA41L3C-Q",
+      "कैटेगरी": "Network IP Camera",
+      "सीरीज / सब-टाइप": "4 MP",
+      "विवरण": "4MP Network IR Bullet Camera - 30Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNC-TA41L3C-Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/aadb037e-3882-423b-b2e5-0be6e496863f.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "IP Camera User Manual v2.01 (IP कैमरा सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/16197703-b757-4225-b045-89ee3c378bfc.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_59",
+    "slug": "cp-unc-te41zl6c-vmds-q",
+    "mainCategory": "ip",
+    "subCategory": "4 MP",
+    "formFactor": "camera-bullet",
+    "model": "CP-UNC-TE41ZL6C-VMDS-Q",
+    "name": "4MP Network IR Bullet Camera - 60Mtr.",
+    "badge": "4 MP · Network IP Camera",
+    "localVisual": "assets/svg/camera-bullet.svg",
+    "specs": [
+      "मॉडल: CP-UNC-TE41ZL6C-VMDS-Q",
+      "सीरीज / प्रकार: 4 MP (Network IP Camera)",
+      "4MP Network IR Bullet Camera - 60Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNC-TE41ZL6C-VMDS-Q",
+      "कैटेगरी": "Network IP Camera",
+      "सीरीज / सब-टाइप": "4 MP",
+      "विवरण": "4MP Network IR Bullet Camera - 60Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNC-TE41ZL6C-VMDS-Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/aadb037e-3882-423b-b2e5-0be6e496863f.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "IP Camera User Manual v2.01 (IP कैमरा सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/264cbd25-0420-4c69-8b37-c6b6426f3cdd.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_60",
+    "slug": "cp-unc-vc41zl5c-vmd-q",
+    "mainCategory": "ip",
+    "subCategory": "4 MP",
+    "formFactor": "camera-dome",
+    "model": "CP-UNC-VC41ZL5C-VMD-Q",
+    "name": "4MP Network IR Vandal Dome Camera - 50Mtr.",
+    "badge": "4 MP · Network IP Camera",
+    "localVisual": "assets/svg/camera-dome.svg",
+    "specs": [
+      "मॉडल: CP-UNC-VC41ZL5C-VMD-Q",
+      "सीरीज / प्रकार: 4 MP (Network IP Camera)",
+      "4MP Network IR Vandal Dome Camera - 50Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNC-VC41ZL5C-VMD-Q",
+      "कैटेगरी": "Network IP Camera",
+      "सीरीज / सब-टाइप": "4 MP",
+      "विवरण": "4MP Network IR Vandal Dome Camera - 50Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNC-VC41ZL5C-VMD-Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/aadb037e-3882-423b-b2e5-0be6e496863f.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "IP Camera User Manual v2.01 (IP कैमरा सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/3a6f4fa4-3b96-4904-8c9c-73d3b3123163.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_61",
+    "slug": "cp-unc-be51e-vmd-q",
+    "mainCategory": "ip",
+    "subCategory": "5 MP",
+    "formFactor": "camera-box",
+    "model": "CP-UNC-BE51E-VMD-Q",
+    "name": "5MP Network Box Camera",
+    "badge": "5 MP · Network IP Camera",
+    "localVisual": "assets/svg/camera-box.svg",
+    "specs": [
+      "मॉडल: CP-UNC-BE51E-VMD-Q",
+      "सीरीज / प्रकार: 5 MP (Network IP Camera)",
+      "5MP Network Box Camera"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNC-BE51E-VMD-Q",
+      "कैटेगरी": "Network IP Camera",
+      "सीरीज / सब-टाइप": "5 MP",
+      "विवरण": "5MP Network Box Camera"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNC-BE51E-VMD-Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/aadb037e-3882-423b-b2e5-0be6e496863f.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "IP Camera User Manual v2.01 (IP कैमरा सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/46e20822-7b09-4991-88fc-34ff084e561e.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_62",
+    "slug": "cp-unc-vc81zl5c-vmd-q",
+    "mainCategory": "ip",
+    "subCategory": "8 MP",
+    "formFactor": "camera-dome",
+    "model": "CP-UNC-VC81ZL5C-VMD-Q",
+    "name": "8MP Network IR Vandal Dome Camera - 50Mtr.",
+    "badge": "8 MP · Network IP Camera",
+    "localVisual": "assets/svg/camera-dome.svg",
+    "specs": [
+      "मॉडल: CP-UNC-VC81ZL5C-VMD-Q",
+      "सीरीज / प्रकार: 8 MP (Network IP Camera)",
+      "8MP Network IR Vandal Dome Camera - 50Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNC-VC81ZL5C-VMD-Q",
+      "कैटेगरी": "Network IP Camera",
+      "सीरीज / सब-टाइप": "8 MP",
+      "विवरण": "8MP Network IR Vandal Dome Camera - 50Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNC-VC81ZL5C-VMD-Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/aadb037e-3882-423b-b2e5-0be6e496863f.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "IP Camera User Manual v2.01 (IP कैमरा सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/c2376fcb-a25f-444e-a7f0-b7ffa1993759.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_63",
+    "slug": "cp-unc-te81zl6c-vmds-q",
+    "mainCategory": "ip",
+    "subCategory": "8 MP",
+    "formFactor": "camera-bullet",
+    "model": "CP-UNC-TE81ZL6C-VMDS-Q",
+    "name": "8MP Network IR Bullet Camera - 60Mtr.",
+    "badge": "8 MP · Network IP Camera",
+    "localVisual": "assets/svg/camera-bullet.svg",
+    "specs": [
+      "मॉडल: CP-UNC-TE81ZL6C-VMDS-Q",
+      "सीरीज / प्रकार: 8 MP (Network IP Camera)",
+      "8MP Network IR Bullet Camera - 60Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNC-TE81ZL6C-VMDS-Q",
+      "कैटेगरी": "Network IP Camera",
+      "सीरीज / सब-टाइप": "8 MP",
+      "विवरण": "8MP Network IR Bullet Camera - 60Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNC-TE81ZL6C-VMDS-Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/aadb037e-3882-423b-b2e5-0be6e496863f.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "IP Camera User Manual v2.01 (IP कैमरा सामान्य मैनुअल)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/3b626729-b322-425e-8bf4-3f368dc88883.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_64",
+    "slug": "cp-urc-tc24pl3",
+    "mainCategory": "analog",
+    "subCategory": "2.4 MP",
+    "formFactor": "camera-bullet",
+    "model": "CP-URC-TC24PL3",
+    "name": "2.4MP IR Bullet Camera - 30Mtr.",
+    "badge": "2.4 MP · Analog HD Camera",
+    "localVisual": "assets/svg/camera-bullet.svg",
+    "specs": [
+      "2.4MP PS CMOS इमेज सेंसर",
+      "3.6 mm Fixed लेंस (2.8 mm वैकल्पिक)",
+      "30 मीटर Smart IR नाइट विज़न",
+      "4-in-1 (CVI / CVBS / AHD / TVI) स्विचेबल आउटपुट एक ही BNC पोर्ट से",
+      "12 VDC ± 30% पावर (Max 2.3 W IR ऑन पर), प्लास्टिक बॉडी"
+    ],
+    "fullSpecs": {
+      "ब्रांड व मॉडल": "CP PLUS CP-URC-TC24PL3",
+      "कैटेगरी": "2.4MP Analog HD IR Bullet Camera",
+      "लेंस": "3.6 mm Fixed (2.8 mm वैकल्पिक)",
+      "नाइट विज़न": "Smart IR 30 मीटर तक",
+      "वीडियो आउटपुट": "CVI / TVI / AHD / CVBS स्विचेबल (1 BNC)",
+      "इमेज फीचर्स": "DWDR, Day/Night (ICR), 2D DNR, BLC, HLC",
+      "पावर व खपत": "12 VDC ± 30% | Max 2.3 W (IR ऑन)",
+      "माप व वजन": "146.1 × 70.0 × 69.8 mm | 0.15 kg"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-URC-TC24PL3.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": true,
+    "unnaoUseCase": "उन्नाव में किफायती 4-कैमरा DVR सिस्टम के बाहर गेट या गली की निगरानी के लिए।",
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/28001cff-ce24-4b8f-958e-3bfcbec7b174.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_65",
+    "slug": "cp-urc-tc24pl3c-l-v2",
+    "mainCategory": "analog",
+    "subCategory": "2.4 MP",
+    "formFactor": "camera-bullet",
+    "model": "CP-URC-TC24PL3C-L-V2",
+    "name": "2.4MP Dual Light Bullet Camera - 30Mtr.",
+    "badge": "2.4 MP · Analog HD Camera",
+    "localVisual": "assets/svg/camera-bullet.svg",
+    "specs": [
+      "मॉडल: CP-URC-TC24PL3C-L-V2",
+      "सीरीज / प्रकार: 2.4 MP (Analog HD Camera)",
+      "2.4MP Dual Light Bullet Camera - 30Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-URC-TC24PL3C-L-V2",
+      "कैटेगरी": "Analog HD Camera",
+      "सीरीज / सब-टाइप": "2.4 MP",
+      "विवरण": "2.4MP Dual Light Bullet Camera - 30Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-URC-TC24PL3C-L-V2.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/e1d9b0ba-3280-4d47-ad67-b07188222ebf.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_66",
+    "slug": "cp-urc-dc24pl3c-l-v2",
+    "mainCategory": "analog",
+    "subCategory": "2.4 MP",
+    "formFactor": "camera-dome",
+    "model": "CP-URC-DC24PL3C-L-V2",
+    "name": "2.4MP Dual Light Dome Camera - 30Mtr.",
+    "badge": "2.4 MP · Analog HD Camera",
+    "localVisual": "assets/svg/camera-dome.svg",
+    "specs": [
+      "मॉडल: CP-URC-DC24PL3C-L-V2",
+      "सीरीज / प्रकार: 2.4 MP (Analog HD Camera)",
+      "2.4MP Dual Light Dome Camera - 30Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-URC-DC24PL3C-L-V2",
+      "कैटेगरी": "Analog HD Camera",
+      "सीरीज / सब-टाइप": "2.4 MP",
+      "विवरण": "2.4MP Dual Light Dome Camera - 30Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-URC-DC24PL3C-L-V2.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/1a92ecf8-0add-47a9-b60d-c81f1db19ab3.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_67",
+    "slug": "cp-urc-tc24pl3c",
+    "mainCategory": "analog",
+    "subCategory": "2.4 MP",
+    "formFactor": "camera-bullet",
+    "model": "CP-URC-TC24PL3C",
+    "name": "2.4MP IR Bullet Camera - 30Mtr.",
+    "badge": "2.4 MP · Analog HD Camera",
+    "localVisual": "assets/svg/camera-bullet.svg",
+    "specs": [
+      "मॉडल: CP-URC-TC24PL3C",
+      "सीरीज / प्रकार: 2.4 MP (Analog HD Camera)",
+      "2.4MP IR Bullet Camera - 30Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-URC-TC24PL3C",
+      "कैटेगरी": "Analog HD Camera",
+      "सीरीज / सब-टाइप": "2.4 MP",
+      "विवरण": "2.4MP IR Bullet Camera - 30Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-URC-TC24PL3C.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/9893dba8-7c90-4c50-aea2-20367326c8fb.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_68",
+    "slug": "cp-urc-dc24pl3c",
+    "mainCategory": "analog",
+    "subCategory": "2.4 MP",
+    "formFactor": "camera-dome",
+    "model": "CP-URC-DC24PL3C",
+    "name": "2.4MP IR Dome Camera - 30Mtr.",
+    "badge": "2.4 MP · Analog HD Camera",
+    "localVisual": "assets/svg/camera-dome.svg",
+    "specs": [
+      "मॉडल: CP-URC-DC24PL3C",
+      "सीरीज / प्रकार: 2.4 MP (Analog HD Camera)",
+      "2.4MP IR Dome Camera - 30Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-URC-DC24PL3C",
+      "कैटेगरी": "Analog HD Camera",
+      "सीरीज / सब-टाइप": "2.4 MP",
+      "विवरण": "2.4MP IR Dome Camera - 30Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-URC-DC24PL3C.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/998cce59-bd78-4496-bd67-c9a52c61b363.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_69",
+    "slug": "cp-urc-dc24pl3",
+    "mainCategory": "analog",
+    "subCategory": "2.4 MP",
+    "formFactor": "camera-dome",
+    "model": "CP-URC-DC24PL3",
+    "name": "2.4MP IR Dome Camera - 30Mtr.",
+    "badge": "2.4 MP · Analog HD Camera",
+    "localVisual": "assets/svg/camera-dome.svg",
+    "specs": [
+      "2.4MP PS CMOS इमेज सेंसर",
+      "3.6 mm Fixed लेंस (2.8 mm वैकल्पिक)",
+      "30 मीटर Smart IR नाइट विज़न",
+      "CVI / CVBS / AHD / TVI स्विचेबल सिग्नल (पुराने DVR से भी मैच करने में आसान)",
+      "12 VDC ± 30% पावर (Max 2.3 W), हल्की प्लास्टिक डोम बॉडी (110 g)"
+    ],
+    "fullSpecs": {
+      "ब्रांड व मॉडल": "CP PLUS CP-URC-DC24PL3",
+      "कैटेगरी": "2.4MP Analog HD IR Dome Camera",
+      "लेंस": "3.6 mm Fixed (2.8 mm वैकल्पिक)",
+      "नाइट विज़न": "Smart IR 30 मीटर तक",
+      "वीडियो आउटपुट": "CVI / TVI / AHD / CVBS स्विचेबल (1 BNC)",
+      "इमेज फीचर्स": "DWDR, Day/Night (ICR), 2D DNR, BLC, HLC",
+      "पावर व खपत": "12 VDC ± 30% | Max 2.3 W (IR ऑन)",
+      "माप व वजन": "85.0 × 77.1 mm | 0.11 kg"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-URC-DC24PL3.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": true,
+    "unnaoUseCase": "उन्नाव में घर के कमरे, बरामदे या दुकान के अंदर छत पर लगने वाला सबसे आम इंडोर डोम कैमरा।",
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/03d08a01-fc82-40b4-97a7-7248c8d6f5ef.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_70",
+    "slug": "cp-uvc-tb24fl6-b",
+    "mainCategory": "analog",
+    "subCategory": "2.4 MP",
+    "formFactor": "camera-bullet",
+    "model": "CP-UVC-TB24FL6-B",
+    "name": "2.4MP Full HD HDCVI IR Bullet Camera - 60Mtr.",
+    "badge": "2.4 MP · Analog HD Camera",
+    "localVisual": "assets/svg/camera-bullet.svg",
+    "specs": [
+      "मॉडल: CP-UVC-TB24FL6-B",
+      "सीरीज / प्रकार: 2.4 MP (Analog HD Camera)",
+      "2.4MP Full HD HDCVI IR Bullet Camera - 60Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UVC-TB24FL6-B",
+      "कैटेगरी": "Analog HD Camera",
+      "सीरीज / सब-टाइप": "2.4 MP",
+      "विवरण": "2.4MP Full HD HDCVI IR Bullet Camera - 60Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UVC-TB24FL6-B.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/6c8278ba-8457-418f-9d65-7633d9841867.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_71",
+    "slug": "cp-uvc-vb24fl3-b",
+    "mainCategory": "analog",
+    "subCategory": "2.4 MP",
+    "formFactor": "camera-dome",
+    "model": "CP-UVC-VB24FL3-B",
+    "name": "2.4MP Full HD HDCVI IR Vandal Dome Camera - 30Mtr.",
+    "badge": "2.4 MP · Analog HD Camera",
+    "localVisual": "assets/svg/camera-dome.svg",
+    "specs": [
+      "मॉडल: CP-UVC-VB24FL3-B",
+      "सीरीज / प्रकार: 2.4 MP (Analog HD Camera)",
+      "2.4MP Full HD HDCVI IR Vandal Dome Camera - 30Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UVC-VB24FL3-B",
+      "कैटेगरी": "Analog HD Camera",
+      "सीरीज / सब-टाइप": "2.4 MP",
+      "विवरण": "2.4MP Full HD HDCVI IR Vandal Dome Camera - 30Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UVC-VB24FL3-B.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/23010f9a-61c1-48b1-b014-3aa3ad9cb438.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_72",
+    "slug": "cp-urc-dc51pl3c",
+    "mainCategory": "analog",
+    "subCategory": "5 MP",
+    "formFactor": "camera-dome",
+    "model": "CP-URC-DC51PL3C",
+    "name": "5MP IR Dome Camera - 30Mtr.",
+    "badge": "5 MP · Analog HD Camera",
+    "localVisual": "assets/svg/camera-dome.svg",
+    "specs": [
+      "मॉडल: CP-URC-DC51PL3C",
+      "सीरीज / प्रकार: 5 MP (Analog HD Camera)",
+      "5MP IR Dome Camera - 30Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-URC-DC51PL3C",
+      "कैटेगरी": "Analog HD Camera",
+      "सीरीज / सब-टाइप": "5 MP",
+      "विवरण": "5MP IR Dome Camera - 30Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-URC-DC51PL3C.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/48a98b45-d534-4790-9468-3dea0085960c.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_73",
+    "slug": "cp-urc-tc51pl3c",
+    "mainCategory": "analog",
+    "subCategory": "5 MP",
+    "formFactor": "camera-bullet",
+    "model": "CP-URC-TC51PL3C",
+    "name": "5MP IR Bullet Camera - 30Mtr.",
+    "badge": "5 MP · Analog HD Camera",
+    "localVisual": "assets/svg/camera-bullet.svg",
+    "specs": [
+      "मॉडल: CP-URC-TC51PL3C",
+      "सीरीज / प्रकार: 5 MP (Analog HD Camera)",
+      "5MP IR Bullet Camera - 30Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-URC-TC51PL3C",
+      "कैटेगरी": "Analog HD Camera",
+      "सीरीज / सब-टाइप": "5 MP",
+      "विवरण": "5MP IR Bullet Camera - 30Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-URC-TC51PL3C.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/61bee9b0-29d5-43c9-9225-23d1f2180634.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_74",
+    "slug": "cp-urc-tc51pl3c-l-v2",
+    "mainCategory": "analog",
+    "subCategory": "illumax",
+    "formFactor": "camera-bullet",
+    "model": "CP-URC-TC51PL3C-L-V2",
+    "name": "5MP Dual Light Bullet Camera - 30Mtr.",
+    "badge": "illumax · Analog HD Camera",
+    "localVisual": "assets/svg/camera-bullet.svg",
+    "specs": [
+      "1/2.7\" 5MP PS CMOS इमेज सेंसर",
+      "Smart Dual Light: 30 मीटर IR + 20 मीटर Warm Light रेंज",
+      "Built-in Mic (कोएक्सियल केबल पर ऑडियो सपोर्ट वाले DVR के साथ)",
+      "3.6 mm Fixed लेंस (2.8 / 6 mm वैकल्पिक), IP67 प्लास्टिक बॉडी",
+      "12 VDC ± 30%, Max 4.0 W (WLED ऑन पर), 170 g"
+    ],
+    "fullSpecs": {
+      "ब्रांड व मॉडल": "CP PLUS CP-URC-TC51PL3C-L-V2",
+      "कैटेगरी": "5MP Dual Light Analog Bullet Camera (illumax)",
+      "इमेज सेंसर": "1/2.7\" 5MP PS CMOS",
+      "नाइट विज़न": "IR 30 मीटर + Warm Light 20 मीटर (Smart Dual Light)",
+      "ऑडियो": "Built-in Mic",
+      "लेंस": "3.6 mm Fixed (2.8 mm, 6 mm वैकल्पिक)",
+      "प्रोटेक्शन व बॉडी": "IP67 | Plastic",
+      "पावर व खपत": "12 VDC ± 30% | Max 4.0 W",
+      "माप व वजन": "146.1 × 70.0 × 69.8 mm | 0.17 kg"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-URC-TC51PL3C-L-V2.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": true,
+    "unnaoUseCase": "बाहरी गेट पर 5MP स्पष्टता और जरूरत पड़ने पर Warm Light के साथ रंगीन रात की तस्वीर के लिए।",
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/77dbeec4-acb2-49c8-bfaa-eaa9a1d3a3fe.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_75",
+    "slug": "cp-urc-dc51pl3c-l",
+    "mainCategory": "analog",
+    "subCategory": "illumax",
+    "formFactor": "camera-dome",
+    "model": "CP-URC-DC51PL3C-L",
+    "name": "5MP Dual Light Dome Camera - 30Mtr.",
+    "badge": "illumax · Analog HD Camera",
+    "localVisual": "assets/svg/camera-dome.svg",
+    "specs": [
+      "मॉडल: CP-URC-DC51PL3C-L",
+      "सीरीज / प्रकार: illumax (Analog HD Camera)",
+      "5MP Dual Light Dome Camera - 30Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-URC-DC51PL3C-L",
+      "कैटेगरी": "Analog HD Camera",
+      "सीरीज / सब-टाइप": "illumax",
+      "विवरण": "5MP Dual Light Dome Camera - 30Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-URC-DC51PL3C-L.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/3dd318c7-3385-4645-8bd5-e100549516b6.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_76",
+    "slug": "cp-urc-dc51pl3c-l-v2",
+    "mainCategory": "analog",
+    "subCategory": "illumax",
+    "formFactor": "camera-dome",
+    "model": "CP-URC-DC51PL3C-L-V2",
+    "name": "5MP Dual Light Dome Camera - 30Mtr.",
+    "badge": "illumax · Analog HD Camera",
+    "localVisual": "assets/svg/camera-dome.svg",
+    "specs": [
+      "मॉडल: CP-URC-DC51PL3C-L-V2",
+      "सीरीज / प्रकार: illumax (Analog HD Camera)",
+      "5MP Dual Light Dome Camera - 30Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-URC-DC51PL3C-L-V2",
+      "कैटेगरी": "Analog HD Camera",
+      "सीरीज / सब-टाइप": "illumax",
+      "विवरण": "5MP Dual Light Dome Camera - 30Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-URC-DC51PL3C-L-V2.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/624a030e-a36c-4f55-aa52-a1387dbe674e.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_77",
+    "slug": "cp-urc-tc51pl3c-l",
+    "mainCategory": "analog",
+    "subCategory": "illumax",
+    "formFactor": "camera-bullet",
+    "model": "CP-URC-TC51PL3C-L",
+    "name": "5MP Dual Light Bullet Camera - 30Mtr.",
+    "badge": "illumax · Analog HD Camera",
+    "localVisual": "assets/svg/camera-bullet.svg",
+    "specs": [
+      "मॉडल: CP-URC-TC51PL3C-L",
+      "सीरीज / प्रकार: illumax (Analog HD Camera)",
+      "5MP Dual Light Bullet Camera - 30Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-URC-TC51PL3C-L",
+      "कैटेगरी": "Analog HD Camera",
+      "सीरीज / सब-टाइप": "illumax",
+      "विवरण": "5MP Dual Light Bullet Camera - 30Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-URC-TC51PL3C-L.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/2861afe2-264a-43c9-b9c1-4eb256a06b33.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_78",
+    "slug": "cp-umc-da24l4-l",
+    "mainCategory": "analog",
+    "subCategory": "illumax",
+    "formFactor": "camera-dome",
+    "model": "CP-UMC-DA24L4-L",
+    "name": "2.4MP Dual Light Dome Camera - 40Mtr.",
+    "badge": "illumax · Analog HD Camera",
+    "localVisual": "assets/svg/camera-dome.svg",
+    "specs": [
+      "मॉडल: CP-UMC-DA24L4-L",
+      "सीरीज / प्रकार: illumax (Analog HD Camera)",
+      "2.4MP Dual Light Dome Camera - 40Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UMC-DA24L4-L",
+      "कैटेगरी": "Analog HD Camera",
+      "सीरीज / सब-टाइप": "illumax",
+      "विवरण": "2.4MP Dual Light Dome Camera - 40Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UMC-DA24L4-L.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/47d1c40b-1751-41f2-bff8-5af420ee8bd2.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_79",
+    "slug": "cp-umc-ta24l3-l",
+    "mainCategory": "analog",
+    "subCategory": "illumax",
+    "formFactor": "camera-bullet",
+    "model": "CP-UMC-TA24L3-L",
+    "name": "2.4MP Dual Light Bullet Camera - 30Mtr.",
+    "badge": "illumax · Analog HD Camera",
+    "localVisual": "assets/svg/camera-bullet.svg",
+    "specs": [
+      "मॉडल: CP-UMC-TA24L3-L",
+      "सीरीज / प्रकार: illumax (Analog HD Camera)",
+      "2.4MP Dual Light Bullet Camera - 30Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UMC-TA24L3-L",
+      "कैटेगरी": "Analog HD Camera",
+      "सीरीज / सब-टाइप": "illumax",
+      "विवरण": "2.4MP Dual Light Bullet Camera - 30Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UMC-TA24L3-L.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/1a4ccc19-b248-4a16-97a8-de7b135a3216.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_80",
+    "slug": "cp-gpc-da24pl2c-se-v2",
+    "mainCategory": "analog",
+    "subCategory": "Guard+",
+    "formFactor": "camera-dome",
+    "model": "CP-GPC-DA24PL2C-SE-V2",
+    "name": "2.4MP Full-color Guard+ Dome Camera - 20Mtr.",
+    "badge": "Guard+ · Analog HD Camera",
+    "localVisual": "assets/svg/camera-dome.svg",
+    "specs": [
+      "मॉडल: CP-GPC-DA24PL2C-SE-V2",
+      "सीरीज / प्रकार: Guard+ (Analog HD Camera)",
+      "2.4MP Full-color Guard+ Dome Camera - 20Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-GPC-DA24PL2C-SE-V2",
+      "कैटेगरी": "Analog HD Camera",
+      "सीरीज / सब-टाइप": "Guard+",
+      "विवरण": "2.4MP Full-color Guard+ Dome Camera - 20Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-GPC-DA24PL2C-SE-V2.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/25190bea-aa1a-4ca4-8bd7-482e88d8a376.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_81",
+    "slug": "cp-gpc-ta24pl2c-se-v2",
+    "mainCategory": "analog",
+    "subCategory": "Guard+",
+    "formFactor": "camera-bullet",
+    "model": "CP-GPC-TA24PL2C-SE-V2",
+    "name": "2.4MP Full-color Guard+ Bullet Camera - 20Mtr.",
+    "badge": "Guard+ · Analog HD Camera",
+    "localVisual": "assets/svg/camera-bullet.svg",
+    "specs": [
+      "1/2.8\" 2.4MP PS CMOS सेंसर (25/30 fps)",
+      "24/7 Full-Color इमेजिंग व 20 मीटर रेंज",
+      "Built-in Mic व CVI / CVBS / AHD / TVI स्विचेबल आउटपुट",
+      "IP67 प्लास्टिक बॉडी, ±30% वोल्टेज टॉलरेंस",
+      "12 VDC ± 30% (Max 3.3 W LED ऑन पर), वजन 180 g"
+    ],
+    "fullSpecs": {
+      "ब्रांड व मॉडल": "CP PLUS CP-GPC-TA24PL2C-SE-V2",
+      "कैटेगरी": "2.4MP Full-color Guard+ Bullet Camera",
+      "इमेज सेंसर": "1/2.8\" 2.4MP PS CMOS",
+      "वीडियो आउटपुट": "CVI / CVBS / AHD / TVI स्विचेबल",
+      "नाइट मोड": "Full-Color Imaging (20 मीटर रेंज)",
+      "ऑडियो": "Built-in Mic",
+      "प्रोटेक्शन व बॉडी": "IP67 | Plastic",
+      "पावर व खपत": "12 VDC ± 30% | Max 3.3 W",
+      "माप व वजन": "163.4 × 69.7 × 70.0 mm | 180 g"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-GPC-TA24PL2C-SE-V2.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": true,
+    "unnaoUseCase": "दुकान के बाहर या गली में जहाँ रात में भी रंगीन इमेज और कम रोशनी में स्पष्टता चाहिए।",
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/79d6b710-695f-4db7-b6fd-3e0155d80042.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_82",
+    "slug": "cp-gpc-ta50pl2c-se",
+    "mainCategory": "analog",
+    "subCategory": "Guard+",
+    "formFactor": "camera-bullet",
+    "model": "CP-GPC-TA50PL2C-SE",
+    "name": "5MP Full-Color Guard+ Bullet Camera - 20Mtr.",
+    "badge": "Guard+ · Analog HD Camera",
+    "localVisual": "assets/svg/camera-bullet.svg",
+    "specs": [
+      "मॉडल: CP-GPC-TA50PL2C-SE",
+      "सीरीज / प्रकार: Guard+ (Analog HD Camera)",
+      "5MP Full-Color Guard+ Bullet Camera - 20Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-GPC-TA50PL2C-SE",
+      "कैटेगरी": "Analog HD Camera",
+      "सीरीज / सब-टाइप": "Guard+",
+      "विवरण": "5MP Full-Color Guard+ Bullet Camera - 20Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-GPC-TA50PL2C-SE.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/833c175e-5656-4e86-b3f0-945afa6dc2b3.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_83",
+    "slug": "cp-gpc-da50pl2c-se",
+    "mainCategory": "analog",
+    "subCategory": "Guard+",
+    "formFactor": "camera-dome",
+    "model": "CP-GPC-DA50PL2C-SE",
+    "name": "5MP Full-Color Guard+ Dome Camera - 20Mtr.",
+    "badge": "Guard+ · Analog HD Camera",
+    "localVisual": "assets/svg/camera-dome.svg",
+    "specs": [
+      "मॉडल: CP-GPC-DA50PL2C-SE",
+      "सीरीज / प्रकार: Guard+ (Analog HD Camera)",
+      "5MP Full-Color Guard+ Dome Camera - 20Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-GPC-DA50PL2C-SE",
+      "कैटेगरी": "Analog HD Camera",
+      "सीरीज / सब-टाइप": "Guard+",
+      "विवरण": "5MP Full-Color Guard+ Dome Camera - 20Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-GPC-DA50PL2C-SE.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/a6a7aad8-340d-4597-a1e0-bbe3f77375c2.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_84",
+    "slug": "cp-gpc-ta24pl2c-se",
+    "mainCategory": "analog",
+    "subCategory": "Guard+",
+    "formFactor": "camera-bullet",
+    "model": "CP-GPC-TA24PL2C-SE",
+    "name": "2.4MP Full-color Guard+ Bullet Camera - 20Mtr.",
+    "badge": "Guard+ · Analog HD Camera",
+    "localVisual": "assets/svg/camera-bullet.svg",
+    "specs": [
+      "मॉडल: CP-GPC-TA24PL2C-SE",
+      "सीरीज / प्रकार: Guard+ (Analog HD Camera)",
+      "2.4MP Full-color Guard+ Bullet Camera - 20Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-GPC-TA24PL2C-SE",
+      "कैटेगरी": "Analog HD Camera",
+      "सीरीज / सब-टाइप": "Guard+",
+      "विवरण": "2.4MP Full-color Guard+ Bullet Camera - 20Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-GPC-TA24PL2C-SE.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/9ab1582a-e44f-424a-bc23-4c2cc9417720.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_85",
+    "slug": "cp-gpc-da24pl2c-se",
+    "mainCategory": "analog",
+    "subCategory": "Guard+",
+    "formFactor": "camera-dome",
+    "model": "CP-GPC-DA24PL2C-SE",
+    "name": "2.4MP Full-color Guard+ Dome Camera - 20Mtr.",
+    "badge": "Guard+ · Analog HD Camera",
+    "localVisual": "assets/svg/camera-dome.svg",
+    "specs": [
+      "मॉडल: CP-GPC-DA24PL2C-SE",
+      "सीरीज / प्रकार: Guard+ (Analog HD Camera)",
+      "2.4MP Full-color Guard+ Dome Camera - 20Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-GPC-DA24PL2C-SE",
+      "कैटेगरी": "Analog HD Camera",
+      "सीरीज / सब-टाइप": "Guard+",
+      "विवरण": "2.4MP Full-color Guard+ Dome Camera - 20Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-GPC-DA24PL2C-SE.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/df045e2b-affe-42db-8ced-d5d90cc92d01.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_86",
+    "slug": "cp-z45q",
+    "mainCategory": "ezyhome",
+    "subCategory": "Wi-Fi 360°",
+    "formFactor": "camera-wifi",
+    "model": "CP-Z45Q",
+    "name": "4MP Wi-Fi Full Color PT Camera",
+    "badge": "Wi-Fi 360° · Smart Wi-Fi / 4G",
+    "localVisual": "assets/svg/camera-wifi.svg",
+    "specs": [
+      "4MP Quad HD Wi-Fi Pan & Tilt (PT) स्मार्ट कैमरा",
+      "Full-Color Night Vision और Built-in Siren",
+      "Human Body Detection व ऑटो Motion Tracking",
+      "Two-way View & Talk व Private Mode सपोर्ट",
+      "केवल 2.4 GHz Wi-Fi नेटवर्क और ezyKam+ ऐप (Android 10+ / iOS 12+) के साथ काम करता है"
+    ],
+    "fullSpecs": {
+      "ब्रांड व मॉडल": "CP PLUS CP-Z45Q",
+      "कैटेगरी": "4MP Wi-Fi Full Color PT Camera (ezyKam+)",
+      "कनेक्टिविटी": "2.4 GHz Wi-Fi (5 GHz समर्थित नहीं)",
+      "नाइट विज़न": "Full-Color Night Vision",
+      "स्मार्ट फीचर्स": "Human Body Detection, Motion Tracking, Built-in Siren, Private Mode",
+      "ऑडियो": "Two-way View & Talk",
+      "स्टोरेज": "MicroSD कार्ड व Cloud विकल्प",
+      "मोबाइल ऐप": "ezyKam+ (Android 10.0+ / iOS 12.0+)"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-Z45Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/a8db7863-bcb3-48e2-a31d-0ed7d55bc69a.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "CP-Z45Q ezyKam+ Quick Installation Guide (ezyKam+ सीरीज हेतु)",
+    "hasStandalonePage": true,
+    "unnaoUseCase": "बिना लंबी वायरिंग के घर के कमरे, बच्चों/बुजुर्गों की देखरेख या छोटे ऑफिस काउंटर के लिए Wi-Fi प्लग-एंड-प्ले कैमरा (स्थायी 2.4 GHz Wi-Fi आवश्यक)।",
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/83eb874e-6c54-4736-a821-5078d56eebb0.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_87",
+    "slug": "cp-z43q",
+    "mainCategory": "ezyhome",
+    "subCategory": "Wi-Fi 360°",
+    "formFactor": "camera-wifi",
+    "model": "CP-Z43Q",
+    "name": "4MP Wi-Fi Full Color PT Camera",
+    "badge": "Wi-Fi 360° · Smart Wi-Fi / 4G",
+    "localVisual": "assets/svg/camera-wifi.svg",
+    "specs": [
+      "मॉडल: CP-Z43Q",
+      "सीरीज / प्रकार: Wi-Fi 360° (Smart Wi-Fi / 4G)",
+      "4MP Wi-Fi Full Color PT Camera"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-Z43Q",
+      "कैटेगरी": "Smart Wi-Fi / 4G",
+      "सीरीज / सब-टाइप": "Wi-Fi 360°",
+      "विवरण": "4MP Wi-Fi Full Color PT Camera"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-Z43Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/a8db7863-bcb3-48e2-a31d-0ed7d55bc69a.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "ezyKam+ Quick Installation Guide (CP-Z45Q मॉडल आधारित गाइड)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/505700e3-bab5-4cfa-beb8-7c2534814062.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_88",
+    "slug": "cp-e48q",
+    "mainCategory": "ezyhome",
+    "subCategory": "Wi-Fi 360°",
+    "formFactor": "camera-wifi",
+    "model": "CP-E48Q",
+    "name": "4MP Wi-Fi PT Camera",
+    "badge": "Wi-Fi 360° · Smart Wi-Fi / 4G",
+    "localVisual": "assets/svg/camera-wifi.svg",
+    "specs": [
+      "मॉडल: CP-E48Q",
+      "सीरीज / प्रकार: Wi-Fi 360° (Smart Wi-Fi / 4G)",
+      "4MP Wi-Fi PT Camera"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-E48Q",
+      "कैटेगरी": "Smart Wi-Fi / 4G",
+      "सीरीज / सब-टाइप": "Wi-Fi 360°",
+      "विवरण": "4MP Wi-Fi PT Camera"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-E48Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/a8db7863-bcb3-48e2-a31d-0ed7d55bc69a.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "ezyKam+ Quick Installation Guide (CP-Z45Q मॉडल आधारित गाइड)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/436a720f-e163-476b-b2b9-e2cb80ca95f1.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_89",
+    "slug": "cp-e38q",
+    "mainCategory": "ezyhome",
+    "subCategory": "Wi-Fi 360°",
+    "formFactor": "camera-wifi",
+    "model": "CP-E38Q",
+    "name": "3MP Wi-Fi PT Camera",
+    "badge": "Wi-Fi 360° · Smart Wi-Fi / 4G",
+    "localVisual": "assets/svg/camera-wifi.svg",
+    "specs": [
+      "मॉडल: CP-E38Q",
+      "सीरीज / प्रकार: Wi-Fi 360° (Smart Wi-Fi / 4G)",
+      "3MP Wi-Fi PT Camera"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-E38Q",
+      "कैटेगरी": "Smart Wi-Fi / 4G",
+      "सीरीज / सब-टाइप": "Wi-Fi 360°",
+      "विवरण": "3MP Wi-Fi PT Camera"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-E38Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/a8db7863-bcb3-48e2-a31d-0ed7d55bc69a.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "ezyKam+ Quick Installation Guide (CP-Z45Q मॉडल आधारित गाइड)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/d8b57efc-c0c2-4ec2-aa8c-6752d7a15ea0.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_90",
+    "slug": "cp-e28q",
+    "mainCategory": "ezyhome",
+    "subCategory": "Wi-Fi 360°",
+    "formFactor": "camera-wifi",
+    "model": "CP-E28Q",
+    "name": "2MP Wi-Fi PT Camera",
+    "badge": "Wi-Fi 360° · Smart Wi-Fi / 4G",
+    "localVisual": "assets/svg/camera-wifi.svg",
+    "specs": [
+      "मॉडल: CP-E28Q",
+      "सीरीज / प्रकार: Wi-Fi 360° (Smart Wi-Fi / 4G)",
+      "2MP Wi-Fi PT Camera"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-E28Q",
+      "कैटेगरी": "Smart Wi-Fi / 4G",
+      "सीरीज / सब-टाइप": "Wi-Fi 360°",
+      "विवरण": "2MP Wi-Fi PT Camera"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-E28Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/a8db7863-bcb3-48e2-a31d-0ed7d55bc69a.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "ezyKam+ Quick Installation Guide (CP-Z45Q मॉडल आधारित गाइड)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/a38f8442-071a-421f-bfee-7fe8f7a6d30a.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_91",
+    "slug": "cp-e45q",
+    "mainCategory": "ezyhome",
+    "subCategory": "Wi-Fi 360°",
+    "formFactor": "camera-wifi",
+    "model": "CP-E45Q",
+    "name": "4MP Wi-Fi PT Camera",
+    "badge": "Wi-Fi 360° · Smart Wi-Fi / 4G",
+    "localVisual": "assets/svg/camera-wifi.svg",
+    "specs": [
+      "मॉडल: CP-E45Q",
+      "सीरीज / प्रकार: Wi-Fi 360° (Smart Wi-Fi / 4G)",
+      "4MP Wi-Fi PT Camera"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-E45Q",
+      "कैटेगरी": "Smart Wi-Fi / 4G",
+      "सीरीज / सब-टाइप": "Wi-Fi 360°",
+      "विवरण": "4MP Wi-Fi PT Camera"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-E45Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/a8db7863-bcb3-48e2-a31d-0ed7d55bc69a.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "ezyKam+ Quick Installation Guide (CP-Z45Q मॉडल आधारित गाइड)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/00150a6a-9b72-44fb-8abb-9c36b9bb3c01.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_92",
+    "slug": "cp-e35q",
+    "mainCategory": "ezyhome",
+    "subCategory": "Wi-Fi 360°",
+    "formFactor": "camera-wifi",
+    "model": "CP-E35Q",
+    "name": "3MP Wi-Fi PT Camera",
+    "badge": "Wi-Fi 360° · Smart Wi-Fi / 4G",
+    "localVisual": "assets/svg/camera-wifi.svg",
+    "specs": [
+      "मॉडल: CP-E35Q",
+      "सीरीज / प्रकार: Wi-Fi 360° (Smart Wi-Fi / 4G)",
+      "3MP Wi-Fi PT Camera"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-E35Q",
+      "कैटेगरी": "Smart Wi-Fi / 4G",
+      "सीरीज / सब-टाइप": "Wi-Fi 360°",
+      "विवरण": "3MP Wi-Fi PT Camera"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-E35Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/a8db7863-bcb3-48e2-a31d-0ed7d55bc69a.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "ezyKam+ Quick Installation Guide (CP-Z45Q मॉडल आधारित गाइड)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/ed2bb4da-3e7f-4716-be85-07f5e89bcce5.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_93",
+    "slug": "cp-e25q",
+    "mainCategory": "ezyhome",
+    "subCategory": "Wi-Fi 360°",
+    "formFactor": "camera-wifi",
+    "model": "CP-E25Q",
+    "name": "2MP Wi-Fi PT Camera",
+    "badge": "Wi-Fi 360° · Smart Wi-Fi / 4G",
+    "localVisual": "assets/svg/camera-wifi.svg",
+    "specs": [
+      "मॉडल: CP-E25Q",
+      "सीरीज / प्रकार: Wi-Fi 360° (Smart Wi-Fi / 4G)",
+      "2MP Wi-Fi PT Camera"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-E25Q",
+      "कैटेगरी": "Smart Wi-Fi / 4G",
+      "सीरीज / सब-टाइप": "Wi-Fi 360°",
+      "विवरण": "2MP Wi-Fi PT Camera"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-E25Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/a8db7863-bcb3-48e2-a31d-0ed7d55bc69a.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "ezyKam+ Quick Installation Guide (CP-Z45Q मॉडल आधारित गाइड)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/7b739b81-e709-469f-8c1e-f3b18c265b71.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_94",
+    "slug": "cp-e34q",
+    "mainCategory": "ezyhome",
+    "subCategory": "Wi-Fi 360°",
+    "formFactor": "camera-wifi",
+    "model": "CP-E34Q",
+    "name": "3MP Wi-Fi PT Camera",
+    "badge": "Wi-Fi 360° · Smart Wi-Fi / 4G",
+    "localVisual": "assets/svg/camera-wifi.svg",
+    "specs": [
+      "मॉडल: CP-E34Q",
+      "सीरीज / प्रकार: Wi-Fi 360° (Smart Wi-Fi / 4G)",
+      "3MP Wi-Fi PT Camera"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-E34Q",
+      "कैटेगरी": "Smart Wi-Fi / 4G",
+      "सीरीज / सब-टाइप": "Wi-Fi 360°",
+      "विवरण": "3MP Wi-Fi PT Camera"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-E34Q.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": "https://cpplusworld.com/prodassets/usermannual/a8db7863-bcb3-48e2-a31d-0ed7d55bc69a.pdf",
+    "userManualCompatible": true,
+    "userManualLabel": "ezyKam+ Quick Installation Guide (CP-Z45Q मॉडल आधारित गाइड)",
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/4fde01fc-5072-45c0-a182-6936ba0a7208.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_95",
+    "slug": "ez-s35t",
+    "mainCategory": "ezyhome",
+    "subCategory": "4G SIM Solar",
+    "formFactor": "camera-4g",
+    "model": "EZ-S35T",
+    "name": "3MP 4G PT Camera",
+    "badge": "4G SIM Solar · Smart Wi-Fi / 4G",
+    "localVisual": "assets/svg/camera-4g.svg",
+    "specs": [
+      "3MP 4G LTE SIM Pan & Tilt आउटडोर कैमरा (Wi-Fi की जरूरत नहीं)",
+      "Pan: 266°, Tilt: 90° रोटेशन व Human Body Detection + Motion Tracking",
+      "IR 20–30 मीटर (6 IR LEDs) व White LED 15–20 मीटर (6 White LEDs)",
+      "Two-way Talk (Half-duplex), Built-in Mic, Speaker व Siren",
+      "MicroSD कार्ड (256 GB तक), IP66 वेदरप्रूफ, DC 12V 1A पावर (ezyLiv+ ऐप)"
+    ],
+    "fullSpecs": {
+      "ब्रांड व मॉडल": "CP PLUS EZ-S35T",
+      "कैटेगरी": "3MP 4G LTE Pan & Tilt Camera",
+      "नेटवर्क": "4G LTE-FDD / LTE-TDD SIM व Ethernet सपोर्ट",
+      "पैन / टिल्ट": "Pan 266°, Tilt 90°",
+      "नाइट विज़न": "IR 20–30 मीटर + White LED 15–20 मीटर",
+      "स्टोरेज": "MicroSD Card (256 GB तक) व Cloud विकल्प",
+      "प्रोटेक्शन व बॉडी": "IP66 | PC + ABS Plastic",
+      "पावर सप्लाई": "DC 12V, 1A (≤12 W)",
+      "माप व वजन": "165 × 132.8 × 191.5 mm | 850 g",
+      "मोबाइल ऐप": "ezyLiv+ (Android / iOS)"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/EZ-S35T.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": true,
+    "unnaoUseCase": "उन्नाव के बाहरी प्लॉट, खेत, निर्माणाधीन साइट या गोदाम जहाँ ब्रॉडबैंड Wi-Fi नहीं है लेकिन 4G नेटवर्क और 12V पावर उपलब्ध है।",
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/1f2142f3-1125-4933-9249-1f1bef953f07.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_96",
+    "slug": "ez-r33t",
+    "mainCategory": "ezyhome",
+    "subCategory": "4G SIM Solar",
+    "formFactor": "camera-4g",
+    "model": "EZ-R33T",
+    "name": "3MP 4G Camera",
+    "badge": "4G SIM Solar · Smart Wi-Fi / 4G",
+    "localVisual": "assets/svg/camera-4g.svg",
+    "specs": [
+      "मॉडल: EZ-R33T",
+      "सीरीज / प्रकार: 4G SIM Solar (Smart Wi-Fi / 4G)",
+      "3MP 4G Camera"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "EZ-R33T",
+      "कैटेगरी": "Smart Wi-Fi / 4G",
+      "सीरीज / सब-टाइप": "4G SIM Solar",
+      "विवरण": "3MP 4G Camera"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/EZ-R33T.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/2cb84b5b-c1c5-4079-a4fd-4310a69ccd5c.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_97",
+    "slug": "ez-m32t",
+    "mainCategory": "ezyhome",
+    "subCategory": "4G SIM Solar",
+    "formFactor": "camera-4g",
+    "model": "EZ-M32T",
+    "name": "3MP 4G Camera",
+    "badge": "4G SIM Solar · Smart Wi-Fi / 4G",
+    "localVisual": "assets/svg/camera-4g.svg",
+    "specs": [
+      "मॉडल: EZ-M32T",
+      "सीरीज / प्रकार: 4G SIM Solar (Smart Wi-Fi / 4G)",
+      "3MP 4G Camera"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "EZ-M32T",
+      "कैटेगरी": "Smart Wi-Fi / 4G",
+      "सीरीज / सब-टाइप": "4G SIM Solar",
+      "विवरण": "3MP 4G Camera"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/EZ-M32T.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/0d9c8591-dad2-4e96-a9a7-70593d53abc3.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_98",
+    "slug": "cp-unp-f4551l30-dpq",
+    "mainCategory": "ptz",
+    "subCategory": "PTZ Network",
+    "formFactor": "camera-ptz",
+    "model": "CP-UNP-F4551L30-DPQ",
+    "name": "5MP WDR 45x IR Network PTZ Camera- 300 Mtr.",
+    "badge": "PTZ Network · Speed Dome PTZ",
+    "localVisual": "assets/svg/camera-ptz.svg",
+    "specs": [
+      "मॉडल: CP-UNP-F4551L30-DPQ",
+      "सीरीज / प्रकार: PTZ Network (Speed Dome PTZ)",
+      "5MP WDR 45x IR Network PTZ Camera- 300 Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNP-F4551L30-DPQ",
+      "कैटेगरी": "Speed Dome PTZ",
+      "सीरीज / सब-टाइप": "PTZ Network",
+      "विवरण": "5MP WDR 45x IR Network PTZ Camera- 300 Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNP-F4551L30-DPQ.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/c1ca22e4-e091-4556-b41a-478df6776a24.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_99",
+    "slug": "cp-unp-e3221l18-daq",
+    "mainCategory": "ptz",
+    "subCategory": "PTZ Network",
+    "formFactor": "camera-ptz",
+    "model": "CP-UNP-E3221L18-DAQ",
+    "name": "2MP WDR 32x IR Network PTZ Camera- 180 Mtr.",
+    "badge": "PTZ Network · Speed Dome PTZ",
+    "localVisual": "assets/svg/camera-ptz.svg",
+    "specs": [
+      "मॉडल: CP-UNP-E3221L18-DAQ",
+      "सीरीज / प्रकार: PTZ Network (Speed Dome PTZ)",
+      "2MP WDR 32x IR Network PTZ Camera- 180 Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNP-E3221L18-DAQ",
+      "कैटेगरी": "Speed Dome PTZ",
+      "सीरीज / सब-टाइप": "PTZ Network",
+      "विवरण": "2MP WDR 32x IR Network PTZ Camera- 180 Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNP-E3221L18-DAQ.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/404c86e9-4fd7-41bd-8859-a33e728ceccc.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_100",
+    "slug": "cp-unp-h4521l50-dpq",
+    "mainCategory": "ptz",
+    "subCategory": "PTZ Network",
+    "formFactor": "camera-ptz",
+    "model": "CP-UNP-H4521L50-DPQ",
+    "name": "2MP WDR 45x IR Network PTZ Camera- 500 Mtr.",
+    "badge": "PTZ Network · Speed Dome PTZ",
+    "localVisual": "assets/svg/camera-ptz.svg",
+    "specs": [
+      "मॉडल: CP-UNP-H4521L50-DPQ",
+      "सीरीज / प्रकार: PTZ Network (Speed Dome PTZ)",
+      "2MP WDR 45x IR Network PTZ Camera- 500 Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNP-H4521L50-DPQ",
+      "कैटेगरी": "Speed Dome PTZ",
+      "सीरीज / सब-टाइप": "PTZ Network",
+      "विवरण": "2MP WDR 45x IR Network PTZ Camera- 500 Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNP-H4521L50-DPQ.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/2f651410-9dfd-467c-bbc0-9455bd5f2f44.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_101",
+    "slug": "cp-unp-e3241l18-daq",
+    "mainCategory": "ptz",
+    "subCategory": "PTZ Network",
+    "formFactor": "camera-ptz",
+    "model": "CP-UNP-E3241L18-DAQ",
+    "name": "4MP WDR 32x IR Network PTZ Camera- 180 Mtr.",
+    "badge": "PTZ Network · Speed Dome PTZ",
+    "localVisual": "assets/svg/camera-ptz.svg",
+    "specs": [
+      "मॉडल: CP-UNP-E3241L18-DAQ",
+      "सीरीज / प्रकार: PTZ Network (Speed Dome PTZ)",
+      "4MP WDR 32x IR Network PTZ Camera- 180 Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNP-E3241L18-DAQ",
+      "कैटेगरी": "Speed Dome PTZ",
+      "सीरीज / सब-टाइप": "PTZ Network",
+      "विवरण": "4MP WDR 32x IR Network PTZ Camera- 180 Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNP-E3241L18-DAQ.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/0acb33ae-72dc-49f3-a2c8-34611cdad428.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_102",
+    "slug": "cp-unp-d2521l10-daq",
+    "mainCategory": "ptz",
+    "subCategory": "PTZ Network",
+    "formFactor": "camera-ptz",
+    "model": "CP-UNP-D2521L10-DAQ",
+    "name": "2MP WDR 25x IR Network PTZ Camera- 100 Mtr.",
+    "badge": "PTZ Network · Speed Dome PTZ",
+    "localVisual": "assets/svg/camera-ptz.svg",
+    "specs": [
+      "1/2.8\" 2MP PS CMOS (1920 × 1080 @ 1–25fps) Starlight टेक्नोलॉजी",
+      "25x Optical Zoom + 16x Digital Zoom",
+      "100 मीटर तक IR रेंज, WDR (120 dB), 2D/3D NR, Defog",
+      "300 Presets, 5 Scan, 8 Tour, 5 Pattern",
+      "IP66 + TVS 6000V लाइटनिंग प्रोटेक्शन, MicroSD (512 GB तक), PoE / 12 VDC 3A"
+    ],
+    "fullSpecs": {
+      "ब्रांड व मॉडल": "CP PLUS CP-UNP-D2521L10-DAQ",
+      "कैटेगरी": "2MP 25x IR Network PTZ Camera",
+      "इमेज सेंसर": "1/2.8\" 2MP PS CMOS (Starlight)",
+      "ज़ूम": "25x Optical + 16x Digital Zoom",
+      "IR रेंज": "100 मीटर तक",
+      "WDR / इमेज": "WDR (120 dB), Defog, 2D/3D NR",
+      "प्रीसेट व टूर": "300 Presets, 5 Scan, 8 Tour, 5 Pattern",
+      "स्टोरेज व सुरक्षा": "MicroSD (512 GB तक), IP66, TVS 6000V",
+      "पावर": "12 VDC (PoE) 3 A ±10% (Basic 6.5 W / Max 17.25 W)",
+      "माप व वजन": "270.4 × 160.0 mm | 2400 g"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNP-D2521L10-DAQ.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": true,
+    "unnaoUseCase": "बड़े स्कूल मैदान, फैक्ट्री यार्ड, वेयरहाउस या लंबे गेट/पार्किंग एरिया में दूर तक ऑप्टिकल ज़ूम निगरानी के लिए।",
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/e0bc8f34-7bef-48a9-8139-2f791a6df3b0.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_103",
+    "slug": "cp-unp-f4521l30-dpq",
+    "mainCategory": "ptz",
+    "subCategory": "PTZ Network",
+    "formFactor": "camera-ptz",
+    "model": "CP-UNP-F4521L30-DPQ",
+    "name": "2MP 45x Full HD Network IR PTZ Camera– 300 Mtr.",
+    "badge": "PTZ Network · Speed Dome PTZ",
+    "localVisual": "assets/svg/camera-ptz.svg",
+    "specs": [
+      "मॉडल: CP-UNP-F4521L30-DPQ",
+      "सीरीज / प्रकार: PTZ Network (Speed Dome PTZ)",
+      "2MP 45x Full HD Network IR PTZ Camera– 300 Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNP-F4521L30-DPQ",
+      "कैटेगरी": "Speed Dome PTZ",
+      "सीरीज / सब-टाइप": "PTZ Network",
+      "विवरण": "2MP 45x Full HD Network IR PTZ Camera– 300 Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNP-F4521L30-DPQ.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/2eeb8b25-23ab-4e84-a5d0-730e2adb8565.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_104",
+    "slug": "cp-unp-f4541l30-dpq",
+    "mainCategory": "ptz",
+    "subCategory": "PTZ Network",
+    "formFactor": "camera-ptz",
+    "model": "CP-UNP-F4541L30-DPQ",
+    "name": "4MP WDR 45x IR Network PTZ Camera- 300 Mtr.",
+    "badge": "PTZ Network · Speed Dome PTZ",
+    "localVisual": "assets/svg/camera-ptz.svg",
+    "specs": [
+      "मॉडल: CP-UNP-F4541L30-DPQ",
+      "सीरीज / प्रकार: PTZ Network (Speed Dome PTZ)",
+      "4MP WDR 45x IR Network PTZ Camera- 300 Mtr."
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UNP-F4541L30-DPQ",
+      "कैटेगरी": "Speed Dome PTZ",
+      "सीरीज / सब-टाइप": "PTZ Network",
+      "विवरण": "4MP WDR 45x IR Network PTZ Camera- 300 Mtr."
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UNP-F4541L30-DPQ.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/16ca50ef-cd73-48b0-8490-10bb4b3f0d77.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_105",
+    "slug": "cp-uvk-711m",
+    "mainCategory": "vdp",
+    "subCategory": "Villa VDP",
+    "formFactor": "vdp",
+    "model": "CP-UVK-711M",
+    "name": "IP Villa Door Station & Indoor Monitor",
+    "badge": "Villa VDP · Video Door Phone",
+    "localVisual": "assets/svg/vdp.svg",
+    "specs": [
+      "IP Villa Door Station व Indoor Monitor कॉम्बो सिस्टम",
+      "आउटडोर यूनिट: HD कैमरा, WDR, Auto IR, IP65 (Silicone Sealant आवश्यक), 10,000 कार्ड सपोर्ट",
+      "इनडोर मॉनिटर: Hands-free टू-वे कॉल, 6 Alarm Input / 1 Alarm Output, SOS अलार्म",
+      "Card / App / Indoor Monitor से डोर अनलॉक (2 लॉक कंट्रोल सपोर्ट)",
+      "PoE या DC 12V पावर, MicroSD (32 GB तक, 8 GB स्टैंडर्ड)"
+    ],
+    "fullSpecs": {
+      "ब्रांड व मॉडल": "CP PLUS CP-UVK-711M",
+      "कैटेगरी": "IP Villa Video Door Phone (VDP) Kit",
+      "आउटडोर स्टेशन": "HD कैमरा, WDR, Auto IR, IP65, 10,000 कार्ड",
+      "इनडोर मॉनिटर": "Hands-free टू-वे कॉल, DND मोड, 9 Sub-station सपोर्ट",
+      "अलार्म व लॉक": "6 Alarm In / 1 Out, Tamper व SOS Alarm, 2 Lock Control",
+      "पावर": "PoE या DC 12V (Standby ≤4 W, Work ≤6 W)",
+      "स्टोरेज": "MicroSD (Max 32 GB, Standard 8 GB)",
+      "माप व वजन": "119.6 × 221.5 × 21.5 mm | 0.35 kg"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UVK-711M.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": true,
+    "unnaoUseCase": "उन्नाव में घर, कोठी, क्लिनिक या ऑफिस के मुख्य दरवाजे पर विज़िटर की वीडियो पहचान और इलेक्ट्रिक लॉक कंट्रोल के लिए।",
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/c81167e7-6786-42dc-a75b-4207446b99e9.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_106",
+    "slug": "cp-uvk-701mta",
+    "mainCategory": "vdp",
+    "subCategory": "Villa VDP",
+    "formFactor": "vdp",
+    "model": "CP-UVK-701MTA",
+    "name": "Video Intercom Kit with Memory",
+    "badge": "Villa VDP · Video Door Phone",
+    "localVisual": "assets/svg/vdp.svg",
+    "specs": [
+      "मॉडल: CP-UVK-701MTA",
+      "सीरीज / प्रकार: Villa VDP (Video Door Phone)",
+      "Video Intercom Kit with Memory"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UVK-701MTA",
+      "कैटेगरी": "Video Door Phone",
+      "सीरीज / सब-टाइप": "Villa VDP",
+      "विवरण": "Video Intercom Kit with Memory"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UVK-701MTA.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/673f0b00-321c-43a8-8f60-bd99722c1cda.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_107",
+    "slug": "cp-uvk-701a",
+    "mainCategory": "vdp",
+    "subCategory": "Villa VDP",
+    "formFactor": "vdp",
+    "model": "CP-UVK-701A",
+    "name": "Video Intercom Kit",
+    "badge": "Villa VDP · Video Door Phone",
+    "localVisual": "assets/svg/vdp.svg",
+    "specs": [
+      "मॉडल: CP-UVK-701A",
+      "सीरीज / प्रकार: Villa VDP (Video Door Phone)",
+      "Video Intercom Kit"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-UVK-701A",
+      "कैटेगरी": "Video Door Phone",
+      "सीरीज / सब-टाइप": "Villa VDP",
+      "विवरण": "Video Intercom Kit"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-UVK-701A.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/1423800c-dc64-49a3-9409-5d6df2c4f942.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_108",
+    "slug": "cp-vta-m1143",
+    "mainCategory": "attendance",
+    "subCategory": "Biometric",
+    "formFactor": "attendance",
+    "model": "CP-VTA-M1143",
+    "name": "Face & Fingerprint Based Time Attendance Terminal",
+    "badge": "Biometric · Time & Attendance",
+    "localVisual": "assets/svg/attendance.svg",
+    "specs": [
+      "Face व Fingerprint आधारित Time Attendance Terminal (Linux OS)",
+      "2.8\" HVGA डिस्प्ले व 4×4 कीपैड",
+      "क्षमता: 1,000 Face, 10,000 Fingerprint, 1,000 ID Card, 2,00,000 लॉग स्टोरेज",
+      "पहचान गति: Face ≤1 सेकंड, Fingerprint 0.7 सेकंड (30–80 cm दूरी)",
+      "USB Host, TCP/IP, Access Control, Built-in Battery व DC 12V पावर"
+    ],
+    "fullSpecs": {
+      "ब्रांड व मॉडल": "CP PLUS CP-VTA-M1143",
+      "कैटेगरी": "Face & Fingerprint Time Attendance Terminal",
+      "डिस्प्ले व कीपैड": "2.8\" HVGA Display | 4×4 Keypad",
+      "क्षमता": "1,000 Face | 10,000 Fingerprint | 1,000 ID Card",
+      "लॉग स्टोरेज": "2,00,000 रिकॉर्ड्स",
+      "कनेक्टिविटी": "USB 2.0 Host, TCP/IP Push Data, Access Control",
+      "बैटरी व पावर": "Built-in Battery | DC 12V",
+      "माप": "165 × 90 × 65 mm"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-VTA-M1143.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": true,
+    "unnaoUseCase": "उन्नाव में स्कूल स्टाफ, कोचिंग, ऑफिस, क्लिनिक या वर्कशॉप में फेस व फिंगरप्रिंट हाज़िरी रिकॉर्ड करने के लिए।",
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/d59b9525-fd7a-4a74-bceb-fa984af5aca1.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_109",
+    "slug": "cp-vta-f1043",
+    "mainCategory": "attendance",
+    "subCategory": "Biometric",
+    "formFactor": "attendance",
+    "model": "CP-VTA-F1043",
+    "name": "Fingerprint Based Time Attendance Terminal",
+    "badge": "Biometric · Time & Attendance",
+    "localVisual": "assets/svg/attendance.svg",
+    "specs": [
+      "मॉडल: CP-VTA-F1043",
+      "सीरीज / प्रकार: Biometric (Time & Attendance)",
+      "Fingerprint Based Time Attendance Terminal"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-VTA-F1043",
+      "कैटेगरी": "Time & Attendance",
+      "सीरीज / सब-टाइप": "Biometric",
+      "विवरण": "Fingerprint Based Time Attendance Terminal"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-VTA-F1043.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/be8fb6db-be44-45d9-830d-3ed6ac5eea49.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_110",
+    "slug": "cp-vta-t2324-u",
+    "mainCategory": "attendance",
+    "subCategory": "Biometric",
+    "formFactor": "attendance",
+    "model": "CP-VTA-T2324-U",
+    "name": "Fingerprint Time Attendance",
+    "badge": "Biometric · Time & Attendance",
+    "localVisual": "assets/svg/attendance.svg",
+    "specs": [
+      "मॉडल: CP-VTA-T2324-U",
+      "सीरीज / प्रकार: Biometric (Time & Attendance)",
+      "Fingerprint Time Attendance"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "CP-VTA-T2324-U",
+      "कैटेगरी": "Time & Attendance",
+      "सीरीज / सब-टाइप": "Biometric",
+      "विवरण": "Fingerprint Time Attendance"
+    },
+    "datasheetUrl": "https://cpplusworld.com/prodassets/datasheet/CP-VTA-T2324-U.pdf",
+    "datasheetVerified": true,
+    "datasheetAuditStatus": "200_pdf",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/product/small/8c6eefa4-6bfe-4415-9497-f74dd39cd9fa.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_111",
+    "slug": "10-100-poe-switches",
+    "mainCategory": "switches",
+    "subCategory": "PoE Switches",
+    "formFactor": "switch",
+    "model": "10/100 PoE Switches",
+    "name": "10/100 PoE Switches",
+    "badge": "PoE Switches · PoE Switch Series",
+    "localVisual": "assets/svg/switch.svg",
+    "specs": [
+      "मॉडल: 10/100 PoE Switches",
+      "सीरीज / प्रकार: PoE Switches (PoE Switch Series)",
+      "10/100 PoE Switches"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "10/100 PoE Switches",
+      "कैटेगरी": "PoE Switch Series",
+      "सीरीज / सब-टाइप": "PoE Switches",
+      "विवरण": "10/100 PoE Switches"
+    },
+    "datasheetUrl": null,
+    "datasheetVerified": false,
+    "datasheetAuditStatus": "404_category_placeholder",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/category/76c9ed75-7525-47cf-8202-7afc6f4c1762.png",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_112",
+    "slug": "10-100-1000-poe-switches",
+    "mainCategory": "switches",
+    "subCategory": "PoE Switches",
+    "formFactor": "switch",
+    "model": "10/100/1000 PoE Switches",
+    "name": "10/100/1000 PoE Switches",
+    "badge": "PoE Switches · PoE Switch Series",
+    "localVisual": "assets/svg/switch.svg",
+    "specs": [
+      "मॉडल: 10/100/1000 PoE Switches",
+      "सीरीज / प्रकार: PoE Switches (PoE Switch Series)",
+      "10/100/1000 PoE Switches"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "10/100/1000 PoE Switches",
+      "कैटेगरी": "PoE Switch Series",
+      "सीरीज / सब-टाइप": "PoE Switches",
+      "विवरण": "10/100/1000 PoE Switches"
+    },
+    "datasheetUrl": null,
+    "datasheetVerified": false,
+    "datasheetAuditStatus": "404_category_placeholder",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/category/2d307822-3fb3-4b1d-937b-53690541db0d.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  },
+  {
+    "id": "cp_113",
+    "slug": "10-100-1000-managed-poe-switches",
+    "mainCategory": "switches",
+    "subCategory": "PoE Switches",
+    "formFactor": "switch",
+    "model": "10/100/1000 Managed PoE Switches",
+    "name": "10/100/1000 Managed PoE Switches",
+    "badge": "PoE Switches · PoE Switch Series",
+    "localVisual": "assets/svg/switch.svg",
+    "specs": [
+      "मॉडल: 10/100/1000 Managed PoE Switches",
+      "सीरीज / प्रकार: PoE Switches (PoE Switch Series)",
+      "10/100/1000 Managed PoE Switches"
+    ],
+    "fullSpecs": {
+      "ब्रांड": "CP PLUS",
+      "मॉडल नंबर": "10/100/1000 Managed PoE Switches",
+      "कैटेगरी": "PoE Switch Series",
+      "सीरीज / सब-टाइप": "PoE Switches",
+      "विवरण": "10/100/1000 Managed PoE Switches"
+    },
+    "datasheetUrl": null,
+    "datasheetVerified": false,
+    "datasheetAuditStatus": "404_category_placeholder",
+    "userManualUrl": null,
+    "userManualCompatible": false,
+    "userManualLabel": null,
+    "hasStandalonePage": false,
+    "unnaoUseCase": null,
+    "audit": {
+      "externalImgUrl": "https://cpplusworld.com/prodassets/category/9d9fce35-c9ff-4d09-8850-46a1a80bfc59.jpg",
+      "externalImgHttp": 200,
+      "externalImgLiveModelMatch": true
+    }
+  }
+]
