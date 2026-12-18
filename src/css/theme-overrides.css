@@ -146,15 +146,20 @@ textarea:focus-visible {
   max-width: calc(100% - 52px);
   margin: 0 !important;
   padding: 0 !important;
+  float: none !important;
 }
-.brand-header-box {
-  display: inline-flex;
-  align-items: center;
+#header .brand-header-box {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
   gap: 10px;
   max-width: 100%;
+  text-align: left !important;
 }
-.brand-badge {
-  flex-shrink: 0;
+#header .brand-badge {
+  display: inline-block !important;
+  width: auto !important;
+  flex: 0 0 auto !important;
   padding: 5px 9px;
   font-size: 15px;
 }
@@ -171,8 +176,8 @@ textarea:focus-visible {
   line-height: 1.25;
 }
 
-.navbar-toggle {
-  display: inline-flex;
+#header #menuToggle.navbar-toggle {
+  display: inline-flex !important;
   flex-direction: column;
   justify-content: center;
   align-items: center;
@@ -185,6 +190,8 @@ textarea:focus-visible {
   background: #f8f9fa;
   cursor: pointer;
   flex-shrink: 0;
+  margin: 0 !important;
+  position: static !important;
 }
 .navbar-toggle .icon-bar {
   display: block;
@@ -313,8 +320,8 @@ textarea:focus-visible {
 }
 
 @media (min-width: 1120px) {
-  .navbar-toggle {
-    display: none;
+  #header #menuToggle.navbar-toggle {
+    display: none !important;
   }
   #header .header-container {
     flex-wrap: nowrap;
@@ -527,6 +534,18 @@ textarea:focus-visible {
 }
 .carousel-arrow.prev { left: 12px; }
 .carousel-arrow.next { right: 12px; }
+@media (max-width: 991px) {
+  .carousel-arrow {
+    top: auto;
+    bottom: 8px;
+    transform: none;
+    width: 30px;
+    height: 30px;
+    font-size: 13px;
+  }
+  .carousel-arrow.prev { left: 10px; }
+  .carousel-arrow.next { right: 10px; }
+}
 .carousel-dots {
   position: absolute;
   left: 50%;
@@ -600,11 +619,20 @@ textarea:focus-visible {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 12px;
+  align-items: center;
 }
-@media (min-width: 768px) {
+@media (min-width: 640px) and (max-width: 991px) {
   .promotions-grid {
-    grid-template-columns: 2fr 1fr 1fr;
-    align-items: stretch;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .promotions-grid > :first-child {
+    grid-column: 1 / -1;
+  }
+}
+@media (min-width: 992px) {
+  .promotions-grid {
+    grid-template-columns: 1.75fr 1fr 1fr;
+    align-items: center;
   }
 }
 .promo-banner-btn {
@@ -624,8 +652,7 @@ textarea:focus-visible {
 }
 .promo-banner-btn img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto !important;
   display: block;
 }
 
@@ -678,23 +705,32 @@ textarea:focus-visible {
 
 /* 6. Category Browser (#mobile-list) */
 .category-container {
-  display: grid;
+  display: grid !important;
   grid-template-columns: minmax(0, 1fr);
   gap: 18px;
   height: auto !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+.category-container::before,
+.category-container::after {
+  display: none !important;
+  content: none !important;
 }
 @media (min-width: 900px) {
   .category-container {
-    grid-template-columns: 270px minmax(0, 1fr);
+    grid-template-columns: 270px minmax(0, 1fr) !important;
   }
 }
 .category-sidebar {
   width: 100% !important;
   float: none !important;
+  grid-column: 1;
   background: #ffffff;
   border: 1px solid #e2e7eb;
   border-radius: 6px;
   overflow: hidden;
+  align-self: start;
 }
 .category-list {
   list-style: none;
@@ -828,20 +864,23 @@ textarea:focus-visible {
   border-color: #ed3237;
 }
 .ve-solution-icon {
-  width: 56px;
-  height: 56px;
+  width: 60px;
+  height: 54px;
+  overflow: hidden;
   flex-shrink: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  position: relative;
 }
 .ve-solution-icon img {
-  max-height: 52px;
-  width: auto;
-  transition: transform 0.35s ease;
+  width: 180px !important;
+  max-width: none !important;
+  height: auto !important;
+  display: block !important;
+  position: relative;
+  left: 0;
+  transition: left 0.3s ease;
 }
 .ve-solution-card:hover .ve-solution-icon img {
-  transform: scale(1.08);
+  left: -120px;
 }
 
 .ve-policy-grid {
