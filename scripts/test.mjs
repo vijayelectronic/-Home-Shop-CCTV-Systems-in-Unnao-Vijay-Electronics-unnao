@@ -125,6 +125,7 @@ async function verifyBuiltSite(origin, basePath) {
       '₹'
     ];
     const currentBiz = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/business.json'), 'utf8'));
+    const currentSiteCfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/site.json'), 'utf8'));
 
     for (const expectedCanonical of locs) {
       assert.ok(expectedCanonical.startsWith(`${origin}${basePath}`), `Canonical prefix match: ${expectedCanonical}`);
@@ -169,6 +170,13 @@ async function verifyBuiltSite(origin, basePath) {
         assert.ok(html.includes(currentBiz.streetAddress), `Storefront streetAddress rendered on ${rel}`);
         assert.ok(html.includes(currentBiz.email), `Verified email rendered on ${rel}`);
         assert.ok(html.includes('"ElectronicsStore"'), `ElectronicsStore JSON-LD present on ${rel}`);
+      }
+      if (currentSiteCfg.googleSiteVerification) {
+        assert.equal(
+          $('meta[name="google-site-verification"]').attr('content'),
+          currentSiteCfg.googleSiteVerification,
+          `Google Search Console verification meta tag matches on ${rel}`
+        );
       }
       assert.equal($('link[rel="canonical"]').attr('href'), expectedCanonical, `Canonical matches on ${rel}`);
       assert.equal($('meta[property="og:url"]').attr('content'), expectedCanonical, `og:url matches on ${rel}`);

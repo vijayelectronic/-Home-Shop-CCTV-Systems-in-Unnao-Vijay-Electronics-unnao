@@ -179,14 +179,14 @@ for (const product of standaloneProducts) {
 
 const indexableUrls = [];
 for (const pg of pages) {
-  const html = renderLayout({ biz, origin, basePath, ...pg });
+  const html = renderLayout({ biz, siteCfg, origin, basePath, ...pg });
   writePage(pg.relPath, html);
   indexableUrls.push(joinUrl(origin, basePath, pg.relPath));
 }
 
 // 404.html (noindex)
 const page404 = render404Page({ biz, basePath });
-writePage('404.html', renderLayout({ biz, origin, basePath, ...page404 }));
+writePage('404.html', renderLayout({ biz, siteCfg, origin, basePath, ...page404 }));
 
 // sitemap.xml (ONLY canonical indexable URLs)
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>

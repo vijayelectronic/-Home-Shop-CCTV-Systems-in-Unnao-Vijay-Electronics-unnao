@@ -130,6 +130,7 @@ export function buildOrganizationSchema(biz, origin, basePath) {
 
 export function renderLayout({
   biz,
+  siteCfg = {},
   origin,
   basePath,
   relPath,
@@ -218,6 +219,7 @@ export function renderLayout({
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}" />
   <meta name="robots" content="${noindex ? 'noindex, follow' : 'index, follow'}" />
+  ${!noindex && siteCfg?.googleSiteVerification ? `<meta name="google-site-verification" content="${esc(siteCfg.googleSiteVerification)}" />` : ''}
   ${noindex ? '' : `<link rel="canonical" href="${esc(canonicalUrl)}" />`}
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="hi_IN" />
