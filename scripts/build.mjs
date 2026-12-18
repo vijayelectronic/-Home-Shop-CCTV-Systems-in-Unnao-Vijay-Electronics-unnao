@@ -117,7 +117,12 @@ fs.mkdirSync(DIST, { recursive: true });
 
 // Copy CSS, JS, and Assets
 fs.mkdirSync(path.join(DIST, 'css'), { recursive: true });
-fs.copyFileSync(path.join(ROOT, 'src/css/main.css'), path.join(DIST, 'css/main.css'));
+for (const cssFile of ['fa.min.css', 'orig_app.min.css', 'orig_custom.css', 'orig_responsive.css', 'orig_style.css', 'theme-overrides.css']) {
+  const srcCss = path.join(ROOT, 'src/css', cssFile);
+  if (fs.existsSync(srcCss)) {
+    fs.copyFileSync(srcCss, path.join(DIST, 'css', cssFile));
+  }
+}
 
 fs.mkdirSync(path.join(DIST, 'js'), { recursive: true });
 fs.copyFileSync(path.join(ROOT, 'src/js/site.js'), path.join(DIST, 'js/site.js'));
@@ -131,6 +136,12 @@ fs.writeFileSync(path.join(DIST, 'js/products_data.js'), productsJsContent, 'utf
 // Copy assets
 copyDir(path.join(ROOT, 'assets/images'), path.join(DIST, 'assets/images'));
 copyDir(path.join(ROOT, 'assets/svg'), path.join(DIST, 'assets/svg'));
+if (fs.existsSync(path.join(ROOT, 'assets/orig'))) {
+  copyDir(path.join(ROOT, 'assets/orig'), path.join(DIST, 'assets/orig'));
+}
+if (fs.existsSync(path.join(ROOT, 'assets/webfonts'))) {
+  copyDir(path.join(ROOT, 'assets/webfonts'), path.join(DIST, 'assets/webfonts'));
+}
 for (const iconName of ['favicon.ico', 'favicon.svg', 'apple-touch-icon.png']) {
   const srcIcon = path.join(ROOT, 'assets', iconName);
   if (fs.existsSync(srcIcon)) {

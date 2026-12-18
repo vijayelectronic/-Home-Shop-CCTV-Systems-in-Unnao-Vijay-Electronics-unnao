@@ -218,9 +218,11 @@ async function verifyBuiltSite(origin, basePath) {
         const bodyText = $('main').text();
         assert.ok(bodyText.includes('मेरे यहाँ कितने कैमरे लगेंगे?'), 'Home CTA 1 present');
         assert.ok(bodyText.includes('फिटिंग का खर्च पूछें'), 'Home CTA 2 present');
-        const heroImg = $('.hero img');
+        const heroImg = $('#main-carousel .carousel-item.active img');
+        assert.equal($('#main-carousel .carousel-item').length, 6, 'Animated hero carousel must preserve all 6 original banners');
         assert.equal(heroImg.attr('loading'), 'eager', 'Hero image must NOT be lazy-loaded');
         assert.ok(heroImg.attr('width') && heroImg.attr('height'), 'Hero image must specify width and height');
+        assert.equal($('#trending-items .trending-item-card').length, 6, 'Home must preserve 6 Trending CP PLUS cards');
       }
 
       if (rel === 'service-areas/') {

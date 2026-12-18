@@ -55,8 +55,8 @@ with sync_playwright() as p:
 
             if rel == '':
                 cta_box = page.evaluate('''() => {
-                    const call = document.querySelector('.hero-actions a[href^="tel:"]');
-                    const wa = document.querySelector('.hero-actions a[href*="wa.me"]');
+                    const call = document.querySelector('.ve-hero-ctas a[href^="tel:"]');
+                    const wa = document.querySelector('.ve-hero-ctas a[href*="wa.me"]');
                     return {
                         callBottom: call ? call.getBoundingClientRect().bottom : 9999,
                         waBottom: wa ? wa.getBoundingClientRect().bottom : 9999
@@ -69,7 +69,7 @@ with sync_playwright() as p:
             page.keyboard.press('Tab')
             focused_class = page.evaluate('() => document.activeElement?.className || ""')
             assert 'skip-link' in focused_class, f'First Tab on fresh page should reach skip-link, got {focused_class}'
-            assert page.locator('#catalogGrid .product-card').count() == 113, 'Expected 113 initial cards'
+            assert page.locator('#category-products-container .product-card-item').count() == 113, 'Expected 113 initial cards'
             assert not page.locator('#comparePanel').is_visible(), '#comparePanel must be hidden when 0 models selected'
             assert page.locator('button[data-toggle-compare="cp_1"]').count() == 1, 'Flagship cp_1 must support Compare'
             page.click('button[data-toggle-compare="cp_1"]')
@@ -77,8 +77,8 @@ with sync_playwright() as p:
             assert page.locator('#comparePanel').is_visible(), '#comparePanel must appear when models selected'
             page.click('#clearCompareBtn')
             assert not page.locator('#comparePanel').is_visible(), '#comparePanel must hide again after clearing'
-            page.fill('#catalogSearch', 'CP-Z45Q')
-            assert page.locator('#catalogGrid .product-card').count() == 1, 'Search CP-Z45Q should match 1 card'
+            page.fill('#catalogSearchInput', 'CP-Z45Q')
+            assert page.locator('#category-products-container .product-card-item').count() == 1, 'Search CP-Z45Q should match 1 card'
             page.click('button[data-open-modal="cp_86"]')
             assert page.locator('#productDetailModal.active').count() == 1, 'Modal should open'
             page.go_back(wait_until='load')
@@ -92,7 +92,7 @@ with sync_playwright() as p:
         if vp == 360:
             page.goto(base_url, wait_until='load')
             hdr_check = page.evaluate('''() => {
-                const b = document.querySelector('.brand-link').getBoundingClientRect();
+                const b = document.querySelector('.brand-header-box').getBoundingClientRect();
                 const m = document.querySelector('#menuToggle').getBoundingClientRect();
                 return { menuTop: m.top, brandBottom: b.bottom };
             }''')
@@ -105,8 +105,12 @@ with sync_playwright() as p:
 
         if vp == 1366:
             page.goto(base_url, wait_until='load')
-            nav_h = page.evaluate('() => document.querySelector(".nav-list")?.getBoundingClientRect().height || 999')
+            nav_h = page.evaluate('() => document.querySelector(".nav-main-list")?.getBoundingClientRect().height || 999')
             assert nav_h <= 46, f'Header nav should fit cleanly without ugly multi-row wrap at 1366px (height={nav_h})'
+            page.click('#carouselNextBtn')
+            assert page.locator('#main-carousel .carousel-item').nth(1).evaluate('el => el.classList.contains("active")'), 'Carousel Next button should advance to slide 2'
+            assert page.locator('#trending-items .trending-item-card').count() == 6, 'Home trending section should render 6 items'
+            assert page.locator('#category-products-container .product-card-item').count() == 29, 'Home default BindTopCategory(4) should render 29 NVR models'
             page.goto(base_url + 'contact/', wait_until='load')
             page.fill('#qLocality', 'सिविल लाइंस')
             page.evaluate('() => { window.open = () => null; }')
@@ -126,7 +130,7 @@ with sync_playwright() as p:
         assert nojs_page.locator('a[href="tel:+918090090051"]').count() >= 1, f'No-JS tel link missing on {rel}'
         assert nojs_page.locator('a[href^="https://wa.me/918090090051?text="]').count() >= 1, f'No-JS WhatsApp link missing on {rel}'
         if rel == 'cp-plus-cameras/':
-            assert nojs_page.locator('#staticCatalogFallback .product-card').count() == 113, 'No-JS fallback must show 113 products'
+            assert nojs_page.locator('#staticCatalogFallback .product-card-item').count() == 113, 'No-JS fallback must show 113 products'
     nojs_ctx.close()
     print('  [Playwright] Verified JS-disabled mobile view (360px) core info, call & WhatsApp links cleanly', flush=True)
 
