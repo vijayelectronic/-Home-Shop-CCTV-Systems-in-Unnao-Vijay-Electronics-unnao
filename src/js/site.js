@@ -15,8 +15,7 @@
   // Contact page WhatsApp Estimate Builder (never puts shop phone as customer phone)
   const quoteForm = document.getElementById('whatsappQuoteForm');
   if (quoteForm) {
-    quoteForm.addEventListener('submit', (e) => {
-      e.preventDefault();
+    function buildQuoteUrl() {
       const siteMeta = window.VE_BUSINESS || { whatsappNumber: '918090090051' };
       const propType = (document.getElementById('qProperty')?.value || 'घर / दुकान').trim();
       const camCount = (document.getElementById('qCameras')?.value || '4 कैमरे').trim();
@@ -31,13 +30,23 @@
       if (notes) {
         msg += ` विवरण: ${notes}`;
       }
+      return `https://wa.me/${siteMeta.whatsappNumber}?text=${encodeURIComponent(msg)}`;
+    }
 
-      const url = `https://wa.me/${siteMeta.whatsappNumber}?text=${encodeURIComponent(msg)}`;
+    function syncPreviewLink(reveal) {
       const previewLink = document.getElementById('quoteGeneratedLink');
       if (previewLink) {
-        previewLink.href = url;
-        previewLink.hidden = false;
+        previewLink.href = buildQuoteUrl();
+        if (reveal) previewLink.hidden = false;
       }
+    }
+
+    quoteForm.addEventListener('input', () => syncPreviewLink(true));
+    quoteForm.addEventListener('change', () => syncPreviewLink(true));
+    quoteForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const url = buildQuoteUrl();
+      syncPreviewLink(true);
       window.open(url, '_blank', 'noopener,noreferrer');
     });
   }

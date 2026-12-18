@@ -151,7 +151,7 @@
     const items = compareSet.map((id) => products.find((p) => p.id === id)).filter(Boolean);
     compareBody.innerHTML = `
       <div class="table-wrap">
-        <table class="spec-table">
+        <table class="spec-table compare-table">
           <thead>
             <tr>
               <th>विवरण</th>
@@ -231,14 +231,15 @@
             <div class="product-actions">
               <div class="product-action-row">
                 <button type="button" class="btn btn-secondary btn-sm" data-open-modal="${esc(p.id)}">डेटा व गाइड</button>
-                ${
-                  p.hasStandalonePage
-                    ? `<a class="btn btn-outline btn-sm" href="${esc(detailHref)}">पूरा पेज</a>`
-                    : `<button type="button" class="btn btn-outline btn-sm" data-toggle-compare="${esc(p.id)}">${
-                        isCompared ? 'तुलना से हटाएँ' : 'तुलना करें'
-                      }</button>`
-                }
+                <button type="button" class="btn btn-outline btn-sm" data-toggle-compare="${esc(p.id)}">${
+                  isCompared ? 'तुलना से हटाएँ' : 'तुलना करें'
+                }</button>
               </div>
+              ${
+                p.hasStandalonePage
+                  ? `<a class="btn btn-outline btn-sm btn-block" href="${esc(detailHref)}">पूरा उत्पाद पेज देखें</a>`
+                  : ''
+              }
               <a class="btn btn-whatsapp btn-sm btn-block" href="${esc(wa)}" target="_blank" rel="noopener noreferrer">WhatsApp पर अनुमान पूछें</a>
             </div>
           </article>
@@ -418,6 +419,7 @@
   // Enhance page cleanly while keeping static HTML intact for JS-off crawlers
   if (staticFallback) {
     staticFallback.hidden = true;
+    staticFallback.innerHTML = '';
   }
   const interactiveShell = document.getElementById('interactiveCatalog');
   if (interactiveShell) {

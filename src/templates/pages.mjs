@@ -85,7 +85,7 @@ export function renderHomePage({ biz, origin, basePath, products }) {
           <p>किसी भी 4-कैमरा सेटअप का कुल खर्च एक जैसी तय कीमत नहीं होता — यह इन 7 हिस्सों और आपकी जगह की दूरी पर निर्भर करता है। सही अनुमान के लिए हर हिस्सा अलग-अलग समझना जरूरी है:</p>
         </div>
 
-        <div class="grid-2" style="align-items:center; margin-bottom:24px;">
+        <div class="grid-2-desktop" style="align-items:center; margin-bottom:24px;">
           <div class="table-wrap">
             <table class="spec-table">
               <thead>
@@ -219,7 +219,7 @@ export function renderHomePage({ biz, origin, basePath, products }) {
           <h2>प्रमुख CP PLUS मॉडल (सत्यापित डेटाशीट विवरण सहित)</h2>
           <p>पूरे 113 मॉडलों की सूची व फ़िल्टर के लिए <a href="${esc(joinPath(basePath, 'cp-plus-cameras/'))}">CP PLUS कैटलॉग पेज</a> देखें। नीचे प्रमुख श्रेणियों के चुनिंदा मॉडल हैं:</p>
         </div>
-        <div class="product-grid">
+        <div class="product-grid product-grid-3">
           ${featured
             .map(
               (p) => `<article class="product-card">
@@ -623,7 +623,7 @@ export function renderCatalogPage({ biz, origin, basePath, products }) {
         <section class="section" id="cat-${esc(catKey)}" style="padding:24px 0; border-bottom:1px solid #e2e8f0;">
           <h2>${esc(meta.name)} (${list.length} मॉडल)</h2>
           <p>${esc(meta.desc)}</p>
-          <div class="product-grid">
+          <div class="product-grid product-grid-3">
             ${list
               .map(
                 (p) => `
@@ -776,7 +776,7 @@ export function renderProductPage({ biz, origin, basePath, product }) {
       <div class="container">
         <div class="grid-2" style="align-items:start;">
           <div class="card" style="align-items:center; text-align:center;">
-            <div class="product-thumb" style="width:100%; max-width:340px;">
+            <div class="product-thumb product-thumb-plain" style="width:100%; max-width:340px;">
               ${renderProductPicture(basePath, product, true)}
             </div>
             <p style="font-size:13px;">नोट: यह श्रेणी-आधारित प्रतीकात्मक चित्र है। वास्तविक केबलिंग व मॉडल मिलान के लिए आधिकारिक डेटाशीट PDF देखें।</p>
@@ -898,7 +898,7 @@ export function renderContactPage({ biz, basePath }) {
           ${renderLocationSummary(biz)}
           <p><strong>फ़ोन / WhatsApp:</strong> <a href="${esc(biz.phone.telHref)}">${esc(biz.phone.display)}</a></p>
           <p>उन्नाव जिले के अन्य कस्बों या गाँवों में विज़िट की उपलब्धता और यात्रा खर्च पूछने के लिए <a href="${esc(joinPath(basePath, 'service-areas/'))}">उन्नाव सेवा क्षेत्र पेज</a> देखें।</p>
-          <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:8px;">
+          <div class="btn-grid-2" style="margin-top:8px;">
             <a class="btn btn-primary" href="${esc(biz.phone.telHref)}">${ICONS.phone} कॉल: ${esc(biz.phone.display)}</a>
             <a class="btn btn-whatsapp" href="${esc(waHref(biz, biz.whatsapp.fourCamQuoteMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} फिटिंग का खर्च पूछें</a>
             <a class="btn btn-secondary btn-sm" href="${esc(waHref(biz, biz.whatsapp.repairMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} रिपेयर संदेश</a>
@@ -1068,7 +1068,7 @@ export function renderServiceAreasPage({ biz, origin, basePath }) {
           <p>नीचे जिले के 6 प्रशासनिक तहसील और 16 ब्लॉक सूचीबद्ध हैं, ताकि ग्राहक अपने सही कस्बे/ब्लॉक का नाम भेजकर जांच कर सकें:</p>
         </div>
 
-        <div class="grid-2" style="margin-bottom:20px;">
+        <div class="grid-tehsil-block" style="margin-bottom:20px;">
           <article class="card">
             <h3>जिले की 6 तहसीलें</h3>
             <ul>
@@ -1077,7 +1077,7 @@ export function renderServiceAreasPage({ biz, origin, basePath }) {
           </article>
           <article class="card">
             <h3>जिले के 16 ब्लॉक (Checklist)</h3>
-            <ul style="columns:2; column-gap:18px;">
+            <ul class="block-checklist">
               ${dc.blocks.map((b) => `<li>${esc(b)}</li>`).join('')}
             </ul>
           </article>

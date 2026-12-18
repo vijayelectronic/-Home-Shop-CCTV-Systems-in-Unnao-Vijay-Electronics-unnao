@@ -70,6 +70,13 @@ with sync_playwright() as p:
             focused_class = page.evaluate('() => document.activeElement?.className || ""')
             assert 'skip-link' in focused_class, f'First Tab on fresh page should reach skip-link, got {focused_class}'
             assert page.locator('#catalogGrid .product-card').count() == 113, 'Expected 113 initial cards'
+            assert not page.locator('#comparePanel').is_visible(), '#comparePanel must be hidden when 0 models selected'
+            assert page.locator('button[data-toggle-compare="cp_1"]').count() == 1, 'Flagship cp_1 must support Compare'
+            page.click('button[data-toggle-compare="cp_1"]')
+            page.click('button[data-toggle-compare="cp_2"]')
+            assert page.locator('#comparePanel').is_visible(), '#comparePanel must appear when models selected'
+            page.click('#clearCompareBtn')
+            assert not page.locator('#comparePanel').is_visible(), '#comparePanel must hide again after clearing'
             page.fill('#catalogSearch', 'CP-Z45Q')
             assert page.locator('#catalogGrid .product-card').count() == 1, 'Search CP-Z45Q should match 1 card'
             page.click('button[data-open-modal="cp_86"]')
@@ -84,8 +91,17 @@ with sync_playwright() as p:
 
         if vp == 360:
             page.goto(base_url, wait_until='load')
+            hdr_check = page.evaluate('''() => {
+                const b = document.querySelector('.brand-link').getBoundingClientRect();
+                const m = document.querySelector('#menuToggle').getBoundingClientRect();
+                return { menuTop: m.top, brandBottom: b.bottom };
+            }''')
+            assert hdr_check['menuTop'] < hdr_check['brandBottom'], f'Menu toggle must stay on same row as brand at 360px: {hdr_check}'
             page.click('#menuToggle')
             assert page.locator('#mainNav.open').count() == 1, 'Mobile menu should open on toggle'
+            page.goto(base_url + 'service-areas/', wait_until='load')
+            col_count = page.evaluate('() => getComputedStyle(document.querySelector(".block-checklist")).columnCount')
+            assert col_count == '1', f'Expected 1 column checklist at 360px, got {col_count}'
 
         if vp == 1366:
             page.goto(base_url, wait_until='load')
