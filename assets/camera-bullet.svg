@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <rect width="200" height="200" fill="#f8f9fa" rx="12"/>
+  <defs>
+    <linearGradient id="camGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e2e6ea"/>
+    </linearGradient>
+    <linearGradient id="lensGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b1e23"/>
+      <stop offset="100%" stop-color="#343a40"/>
+    </linearGradient>
+  </defs>
+  <!-- Mount / Base -->
+  <path d="M 40 135 L 55 135 L 65 110 L 40 110 Z" fill="#6c757d"/>
+  <rect x="35" y="130" width="22" height="15" rx="3" fill="#495057"/>
+  <!-- Arm -->
+  <path d="M 60 110 L 85 95 L 90 102 L 65 115 Z" fill="#adb5bd"/>
+  <!-- Sunshield / Hood -->
+  <path d="M 70 65 L 165 72 L 160 82 L 68 75 Z" fill="#ed3237"/>
+  <!-- Bullet Body -->
+  <rect x="75" y="75" width="80" height="42" rx="6" fill="url(#camGrad)" stroke="#ced4da" stroke-width="2"/>
+  <rect x="145" y="73" width="16" height="46" rx="4" fill="url(#lensGrad)"/>
+  <!-- Lens Rings -->
+  <ellipse cx="153" cy="96" rx="4" ry="16" fill="#111"/>
+  <circle cx="151" cy="96" r="6" fill="#000" stroke="#ed3237" stroke-width="1.5"/>
+  <circle cx="152" cy="95" r="2" fill="#60a5fa"/>
+  <!-- CP PLUS Label -->
+  <text x="95" y="100" font-family="Arial, sans-serif" font-weight="900" font-size="9" fill="#ed3237">CP PLUS</text>
+  <text x="100" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="11" fill="#495057">HD Bullet Camera</text>
+</svg>

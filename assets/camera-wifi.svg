@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <rect width="200" height="200" fill="#f8f9fa" rx="12"/>
+  <defs>
+    <radialGradient id="ballGrad" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="75%" stop-color="#dee2e6"/>
+      <stop offset="100%" stop-color="#ced4da"/>
+    </radialGradient>
+  </defs>
+  <!-- Wi-Fi Signals -->
+  <path d="M 80 35 A 30 30 0 0 1 120 35" fill="none" stroke="#ed3237" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 70 25 A 45 45 0 0 1 130 25" fill="none" stroke="#ed3237" stroke-width="3" stroke-linecap="round"/>
+  <!-- Pedestal Base -->
+  <ellipse cx="100" cy="145" rx="42" ry="15" fill="#ced4da"/>
+  <path d="M 62 143 C 62 125, 75 115, 100 115 C 125 115, 138 125, 138 143 Z" fill="#ffffff" stroke="#ced4da" stroke-width="1.5"/>
+  <!-- Rotating Ball Head -->
+  <circle cx="100" cy="85" r="38" fill="url(#ballGrad)" stroke="#adb5bd" stroke-width="1.5"/>
+  <!-- Black Face Visor -->
+  <rect x="74" y="65" width="52" height="40" rx="14" fill="#1b1e23"/>
+  <!-- Camera Eye -->
+  <circle cx="100" cy="85" r="12" fill="#000" stroke="#ed3237" stroke-width="2"/>
+  <circle cx="98" cy="83" r="4" fill="#60a5fa"/>
+  <circle cx="100" cy="98" r="2" fill="#25D366"/>
+  <!-- Brand text -->
+  <text x="100" y="136" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="8" fill="#ed3237">CP PLUS EzyKam</text>
+  <text x="100" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="11" fill="#495057">360° Wi-Fi PT Camera</text>
+</svg>

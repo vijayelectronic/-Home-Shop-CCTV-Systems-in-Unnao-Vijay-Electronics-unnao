@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <rect width="200" height="200" fill="#f8f9fa" rx="12"/>
+  <defs>
+    <radialGradient id="domeGrad" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#e2e6ea"/>
+      <stop offset="100%" stop-color="#ced4da"/>
+    </radialGradient>
+    <radialGradient id="glassGrad" cx="45%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#495057"/>
+      <stop offset="70%" stop-color="#212529"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </radialGradient>
+  </defs>
+  <!-- Base Ring -->
+  <ellipse cx="100" cy="115" rx="65" ry="25" fill="#dee2e6" stroke="#ced4da" stroke-width="2"/>
+  <ellipse cx="100" cy="112" rx="60" ry="22" fill="#ffffff"/>
+  <!-- Outer Dome Shell -->
+  <path d="M 45 110 A 55 50 0 0 1 155 110 Z" fill="url(#domeGrad)" stroke="#adb5bd" stroke-width="1.5"/>
+  <!-- Inner Ball / Lens Housing -->
+  <circle cx="100" cy="98" r="32" fill="url(#glassGrad)"/>
+  <!-- Lens Core -->
+  <circle cx="100" cy="98" r="14" fill="#0b0f14" stroke="#ed3237" stroke-width="2"/>
+  <circle cx="98" cy="96" r="5" fill="#60a5fa" opacity="0.8"/>
+  <circle cx="96" cy="94" r="2" fill="#ffffff"/>
+  <!-- IR Ring dots -->
+  <circle cx="82" cy="98" r="2" fill="#ed3237" opacity="0.7"/>
+  <circle cx="118" cy="98" r="2" fill="#ed3237" opacity="0.7"/>
+  <circle cx="100" cy="80" r="2" fill="#ed3237" opacity="0.7"/>
+  <circle cx="100" cy="116" r="2" fill="#ed3237" opacity="0.7"/>
+  <!-- Label -->
+  <text x="100" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="11" fill="#495057">IR Dome Camera</text>
+  <text x="100" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="10" fill="#ed3237">CP PLUS</text>
+</svg>
