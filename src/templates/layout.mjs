@@ -190,7 +190,8 @@ export function renderLayout({
     { key: 'repair', label: 'रिपेयर', rel: 'cctv-repair-unnao/' },
     { key: 'dvr', label: 'DVR / NVR', rel: 'dvr-nvr-service/' },
     { key: 'amc', label: 'AMC', rel: 'cctv-amc/' },
-    { key: 'catalog', label: 'CP PLUS कैटलॉग', rel: 'cp-plus-cameras/' },
+    { key: 'areas', label: 'सेवा क्षेत्र', rel: 'service-areas/' },
+    { key: 'catalog', label: 'कैटलॉग', rel: 'cp-plus-cameras/' },
     { key: 'about', label: 'हमारे बारे में', rel: 'about/' },
     { key: 'contact', label: 'संपर्क', rel: 'contact/' }
   ];
@@ -243,7 +244,7 @@ export function renderLayout({
   <meta property="og:image" content="${esc(ogImageUrl)}" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Vijay Electronics Unnao CCTV Installation & Repair" />
+  <meta property="og:image:alt" content="विजय इलेक्ट्रॉनिक्स उन्नाव — CCTV कैमरा सेटअप और रिपेयर सेवा कार्ड" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${esc(title)}" />
   <meta name="twitter:description" content="${esc(description)}" />
@@ -328,6 +329,7 @@ export function renderLayout({
             <li><a href="${esc(joinPath(basePath, 'dvr-nvr-service/'))}">DVR / NVR रिकॉर्डिंग व लाइव व्यू</a></li>
             <li><a href="${esc(joinPath(basePath, 'cctv-amc/'))}">CCTV वार्षिक मेंटेनेंस (AMC)</a></li>
             <li><a href="${esc(joinPath(basePath, 'cp-plus-cameras/'))}">CP PLUS 113 मॉडल कैटलॉग</a></li>
+            <li><a href="${esc(joinPath(basePath, 'service-areas/'))}">उन्नाव जिला सेवा क्षेत्र</a></li>
           </ul>
         </div>
 
@@ -335,6 +337,7 @@ export function renderLayout({
           <h3>जरूरी पेज</h3>
           <ul>
             <li><a href="${esc(joinPath(basePath, ''))}">होम पेज</a></li>
+            <li><a href="${esc(joinPath(basePath, 'service-areas/'))}">सेवा क्षेत्र व तहसील सूची</a></li>
             <li><a href="${esc(joinPath(basePath, 'about/'))}">हमारे बारे में</a></li>
             <li><a href="${esc(joinPath(basePath, 'contact/'))}">संपर्क व अनुमान फॉर्म</a></li>
             <li><a href="${esc(joinPath(basePath, 'privacy/'))}">प्राइवेसी नीति (Privacy Policy)</a></li>

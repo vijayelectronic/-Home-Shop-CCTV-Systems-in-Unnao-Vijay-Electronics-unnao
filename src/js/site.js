@@ -24,7 +24,10 @@
       const locality = (document.getElementById('qLocality')?.value || 'उन्नाव').trim();
       const notes = (document.getElementById('qNotes')?.value || '').trim();
 
-      let msg = `नमस्ते विजय इलेक्ट्रॉनिक्स, मुझे उन्नाव (${locality}) में ${propType} के लिए ${camCount} (${serviceType}) के बारे में अनुमान व जानकारी चाहिए।`;
+      const isRepairOrService = /रिपेयर|DVR|NVR|AMC|रीवायरिंग|अपग्रेड/i.test(serviceType);
+      let msg = isRepairOrService
+        ? `नमस्ते, मेरा इलाका ${locality} है। मुझे ${propType} में ${serviceType} (${camCount}) करानी है। कृपया जांच व रिपेयर का अलग-अलग खर्च बताइए।`
+        : `नमस्ते, मेरा इलाका ${locality} है। मुझे ${propType} में ${camCount} लगवाने हैं। कैमरे, रिकॉर्डिंग और फिटिंग का अलग-अलग खर्च बताइए।`;
       if (notes) {
         msg += ` विवरण: ${notes}`;
       }

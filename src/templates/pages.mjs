@@ -14,7 +14,8 @@ export const CATEGORY_META = {
 
 function renderProductPicture(basePath, p, eager = false) {
   const ff = p.formFactor || 'nvr';
-  const alt = `${p.model} — ${p.name}`;
+  const catShort = CATEGORY_META[p.mainCategory]?.short || ff;
+  const alt = `${p.model} (${p.name}) — ${catShort} उत्पाद चित्र`;
   return `<picture>
     <source type="image/avif" srcset="${esc(joinPath(basePath, `assets/images/products/${ff}.avif`))}" />
     <source type="image/webp" srcset="${esc(joinPath(basePath, `assets/images/products/${ff}.webp`))}" />
@@ -52,25 +53,26 @@ export function renderHomePage({ biz, origin, basePath, products }) {
       <div class="container hero-grid">
         <div>
           <span class="hero-badge">${esc(biz.businessName)} • ${esc(biz.serviceAreaDisplay)}</span>
-          <h1>उन्नाव में CCTV कैमरा लगवाएँ या पुराने कैमरे ठीक कराएँ</h1>
+          <h1>उन्नाव में घर और दुकान के लिए CP PLUS कैमरा सेट</h1>
           <p class="hero-lead">
-            घर, दुकान, ऑफिस और स्कूल के लिए साफ वायरिंग के साथ CP PLUS CCTV कैमरे लगवाने, बंद कैमरे व DVR/NVR रिपेयर कराने और मोबाइल पर लाइव व्यू सेट करने के लिए सीधे संपर्क करें।
+            उन्नाव में 2, 4 या 8 कैमरों का सेट चुनें — घर, दुकान, स्कूल या गोदाम के लिए। कैमरे, DVR या NVR, हार्ड डिस्क, वायरिंग और फिटिंग का अलग-अलग खर्च पूछें या पुराने CCTV कैमरे व DVR ठीक कराएँ।
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="${esc(biz.phone.telHref)}">${ICONS.phone} कॉल करें: ${esc(biz.phone.display)}</a>
-            <a class="btn btn-whatsapp" href="${esc(waHref(biz, biz.whatsapp.fourCamQuoteMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} WhatsApp पर अनुमान पूछें</a>
+            <a class="btn btn-whatsapp" href="${esc(waHref(biz, biz.whatsapp.fourCamQuoteMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} फिटिंग का खर्च पूछें</a>
+            <a class="btn btn-secondary" href="${esc(waHref(biz, biz.whatsapp.cameraCountMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} मेरे यहाँ कितने कैमरे लगेंगे?</a>
           </div>
           <div class="hero-meta">
-            <span>साइट सर्वे के बाद स्पष्ट अनुमान</span>
-            <span>नए सेटअप व पुराने सिस्टम दोनों की सर्विस</span>
-            <span>113 CP PLUS मॉडल की जानकारी उपलब्ध</span>
+            <span>नया इंस्टॉलेशन व पुराने कैमरे की रिपेयर</span>
+            <span>कैमरे, रिकॉर्डिंग, केबल व फिटिंग का अलग अनुमान</span>
+            <span>113 CP PLUS मॉडल की सत्यापित जानकारी</span>
           </div>
         </div>
         <div class="hero-media">
           <picture>
             <source type="image/avif" srcset="${esc(joinPath(basePath, 'assets/images/hero-unnao-cctv.avif'))}" />
             <source type="image/webp" srcset="${esc(joinPath(basePath, 'assets/images/hero-unnao-cctv.webp'))}" />
-            <img src="${esc(joinPath(basePath, 'assets/images/hero-unnao-cctv.webp'))}" alt="विजय इलेक्ट्रॉनिक्स उन्नाव — CCTV कैमरा इंस्टॉलेशन, DVR/NVR और रिपेयर सेवा" width="960" height="640" loading="eager" fetchpriority="high" decoding="async" />
+            <img src="${esc(joinPath(basePath, 'assets/images/hero-unnao-cctv.webp'))}" alt="CCTV बुलेट और डोम कैमरा सेटअप, DVR/NVR रिकॉर्डर, हार्ड डिस्क और मोबाइल लाइव व्यू चित्र" width="960" height="640" loading="eager" fetchpriority="high" decoding="async" />
           </picture>
         </div>
       </div>
@@ -104,39 +106,67 @@ export function renderHomePage({ biz, origin, basePath, products }) {
             <picture>
               <source type="image/avif" srcset="${esc(joinPath(basePath, 'assets/images/cctv-4cam-architecture.avif'))}" />
               <source type="image/webp" srcset="${esc(joinPath(basePath, 'assets/images/cctv-4cam-architecture.webp'))}" />
-              <img src="${esc(joinPath(basePath, 'assets/images/cctv-4cam-architecture.webp'))}" alt="4-कैमरा CCTV सिस्टम की संरचना — कैमरे, केबल, SMPS/PoE, DVR/NVR और मोबाइल सेटअप" width="960" height="540" loading="lazy" decoding="async" style="border-radius:12px; border:1px solid #cbd5e1;" />
+              <img src="${esc(joinPath(basePath, 'assets/images/cctv-4cam-architecture.webp'))}" alt="चार कैमरों वाले CCTV सिस्टम का चित्र: कैमरे, केबल कनेक्शन, SMPS या PoE पावर सप्लाई, DVR/NVR रिकॉर्डर और मोबाइल ऐप" width="960" height="540" loading="lazy" decoding="async" style="border-radius:12px; border:1px solid #cbd5e1;" />
             </picture>
           </div>
         </div>
 
         <div class="callout">
-          <h3>अपने घर या दुकान के लिए अलग-अलग हिस्सावार अनुमान मँगवाएँ</h3>
-          <p>WhatsApp पर बस जगह का नाम (घर/दुकान/स्कूल) और लगभग दूरी बताएं — हम कैमरे, रिकॉर्डिंग, केबल और फिटिंग का अलग-अलग अनुमान साझा करेंगे।</p>
-          <p style="margin-top:10px;">
-            <a class="btn btn-whatsapp btn-sm" href="${esc(waHref(biz, biz.whatsapp.fourCamQuoteMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} 4-कैमरा अनुमान के लिए WhatsApp करें</a>
+          <h3>अपने घर या दुकान के लिए हिस्सावार खर्च व सेटअप अनुमान मँगवाएँ</h3>
+          <p>WhatsApp पर अपना इलाका और जगह (घर / दुकान / स्कूल) बताएं — हम कैमरे, रिकॉर्डिंग (DVR/NVR व HDD), केबल और फिटिंग का अलग-अलग अनुमान साझा करेंगे।</p>
+          <p style="margin-top:10px; display:flex; flex-wrap:wrap; gap:10px;">
+            <a class="btn btn-whatsapp btn-sm" href="${esc(waHref(biz, biz.whatsapp.fourCamQuoteMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} फिटिंग का खर्च पूछें</a>
+            <a class="btn btn-outline btn-sm" href="${esc(joinPath(basePath, 'cctv-installation-unnao/'))}">2, 4 व 8 कैमरे के उदाहरण देखें</a>
           </p>
         </div>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section" id="camera-count-guide">
       <div class="container">
         <div class="section-head">
+          <h2>मेरे यहाँ कितने कैमरे लगेंगे? (2, 4 या 8 कैमरों का चुनाव)</h2>
+          <p>सही कैमरा संख्या जगह के एंट्री गेट, काउंटर, पार्किंग और ब्लाइंड कॉर्नर देखकर तय होती है:</p>
+        </div>
+        <div class="grid-3" style="margin-bottom:20px;">
+          <article class="card">
+            <h3>2 कैमरे का सेटअप</h3>
+            <p>छोटी दुकान, एक एंट्री गेट और कैश काउंटर या घर के मुख्य द्वार व पोर्च के लिए व्यावहारिक।</p>
+          </article>
+          <article class="card">
+            <h3>4 कैमरे का सेटअप</h3>
+            <p>मध्यम घर, शोरूम या ऑफिस के लिए — 2 आउटडोर Bullet (गेट व सड़क/पार्किंग) और 2 इंडोर Dome कैमरे।</p>
+          </article>
+          <article class="card">
+            <h3>8 कैमरे का सेटअप</h3>
+            <p>दो-मंजिला मकान, स्कूल, हॉस्पिटल या बड़े गोदाम के लिए जहाँ कई कॉरिडोर, सीढ़ियाँ और स्टॉक क्षेत्र हों।</p>
+          </article>
+        </div>
+        <div class="callout callout-info">
+          <h3>कमरे, दूरी या बिना Wi-Fi वाली जगह के लिए सही मॉडल कैसे चुनें?</h3>
+          <p>Wi-Fi कैमरे, बिना वाईफाई वाले 4G SIM कैमरे, Full Colour नाइट विज़न, आउटडोर Bullet, इंडोर Dome, Analog HD या IP सिस्टम की तुलना के लिए <a href="${esc(joinPath(basePath, 'cp-plus-cameras/'))}">CP PLUS 113 मॉडल कैटलॉग</a> देखें या सलाह लें:</p>
+          <p style="margin-top:10px; display:flex; flex-wrap:wrap; gap:10px;">
+            <a class="btn btn-whatsapp btn-sm" href="${esc(waHref(biz, biz.whatsapp.cameraCountMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} मेरे यहाँ कितने कैमरे लगेंगे?</a>
+            <a class="btn btn-outline btn-sm" href="${esc(waHref(biz, biz.whatsapp.repairMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} पुराने कैमरे की रिपेयर पूछें</a>
+          </p>
+        </div>
+
+        <div class="section-head" style="margin-top:34px;">
           <h2>आम सवालों के छोटे और सटीक जवाब</h2>
           <p>नया CCTV लगवाने या पुराना सिस्टम ठीक कराने से पहले सबसे ज्यादा पूछे जाने वाले व्यावहारिक सवाल:</p>
         </div>
         <div class="faq-list">
           <article class="faq-item">
             <h3>1. क्या पुराने कैमरे और पुरानी केबल दोबारा चल सकते हैं?</h3>
-            <p>हाँ, अगर पुरानी Coaxial या CAT6 केबल कहीं से कटी नहीं है और तांबे (Copper) की गुणवत्ता सही है, तो सिर्फ खराब एडॉप्टर, BNC/DC पिन, हार्ड डिस्क या खराब कैमरे बदलकर पुराना सिस्टम चल सकता है। नई तकनीक (AHD/TVI/CVI/IP) के हिसाब से DVR/NVR की संगतता साइट जांच के बाद तय होती है।</p>
+            <p>हाँ, अगर पुरानी Coaxial या CAT6 केबल कहीं से कटी नहीं है और तांबे (Copper) की गुणवत्ता सही है, तो केवल खराब एडॉप्टर, BNC/DC पिन, हार्ड डिस्क या खराब कैमरे बदलकर पुराना सिस्टम चल सकता है। नई तकनीक (AHD/TVI/CVI/IP) के हिसाब से DVR/NVR की संगतता साइट जांच के बाद तय होती है (<a href="${esc(joinPath(basePath, 'cctv-repair-unnao/'))}">रिपेयर व रीवायरिंग विवरण</a>)।</p>
           </article>
           <article class="faq-item">
             <h3>2. क्या बिना इंटरनेट के भी CCTV रिकॉर्डिंग होती रहती है?</h3>
-            <p>हाँ। DVR या NVR के अंदर लगी Hard Disk में रिकॉर्डिंग पूरी तरह लोकल (ऑफलाइन) होती है और इंटरनेट न होने पर भी चलती रहती है। इंटरनेट की जरूरत केवल तब पड़ती है जब आपको घर या दुकान से बाहर रहकर अपने मोबाइल फोन पर लाइव या पुरानी रिकॉर्डिंग देखनी हो।</p>
+            <p>हाँ। DVR या NVR के अंदर लगी Hard Disk में रिकॉर्डिंग पूरी तरह लोकल (ऑफलाइन) होती है और इंटरनेट न होने पर भी चलती रहती है। इंटरनेट की जरूरत केवल तब पड़ती है जब आपको घर या दुकान से बाहर रहकर मोबाइल ऐप (gCMOB / iCMOB) पर लाइव या पुरानी रिकॉर्डिंग देखनी हो।</p>
           </article>
           <article class="faq-item">
             <h3>3. एक हार्ड डिस्क में कितने दिन की Storage (रिकॉर्डिंग) मिलती है?</h3>
-            <p>रिकॉर्डिंग के दिन कैमरों की संख्या, रिज़ॉल्यूशन (2MP / 4MP / 5MP), कम्प्रेशन (H.265 / H.264) और Continuous बनाम Motion रिकॉर्डिंग सेटिंग पर निर्भर करते हैं। उदाहरण के लिए 4 कैमरों के 2MP H.265 सेटअप में 1TB हार्ड डिस्क आम तौर पर लगभग 15 से 25 दिनों का अनुमानित बैकअप दे सकती है (यह वास्तविक बिटरेट और गतिविधि के हिसाब से कम-ज्यादा होता है)।</p>
+            <p>रिकॉर्डिंग के दिन कोई एक तय संख्या नहीं होते — यह कैमरों की संख्या, रिज़ॉल्यूशन (2MP / 4MP / 5MP), वीडियो कम्प्रेशन (H.265 / H.264), हार्ड डिस्क क्षमता (जैसे 500GB, 1TB, 2TB) और Continuous बनाम Motion रिकॉर्डिंग सेटिंग पर निर्भर करता है। आपकी जरूरत देखकर सही HDD क्षमता सुझाई जाती है।</p>
           </article>
         </div>
       </div>
@@ -175,9 +205,9 @@ export function renderHomePage({ biz, origin, basePath, products }) {
             <a class="card-footer-link" href="${esc(joinPath(basePath, 'cp-plus-cameras/'))}">कैटलॉग खोलें &rarr;</a>
           </article>
           <article class="card">
-            <h3>संपर्क व अनुमान अनुरोध</h3>
-            <p>अपने स्थान की जरूरत चुनें और बिना किसी भ्रम के सीधे WhatsApp या कॉल से बात करें।</p>
-            <a class="card-footer-link" href="${esc(joinPath(basePath, 'contact/'))}">संपर्क पेज पर जाएँ &rarr;</a>
+            <h3>उन्नाव जिले में सेवा क्षेत्र</h3>
+            <p>उन्नाव शहर सहित जिले के कस्बों, 6 तहसीलों और 16 ब्लॉकों में विज़िट उपलब्धता की स्पष्ट जानकारी।</p>
+            <a class="card-footer-link" href="${esc(joinPath(basePath, 'service-areas/'))}">सेवा क्षेत्र देखें &rarr;</a>
           </article>
         </div>
       </div>
@@ -225,7 +255,9 @@ export function renderHomePage({ biz, origin, basePath, products }) {
           <p><strong>कॉल व WhatsApp नंबर:</strong> <a href="${esc(biz.phone.telHref)}">${esc(biz.phone.display)}</a></p>
           <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:8px;">
             <a class="btn btn-primary btn-sm" href="${esc(biz.phone.telHref)}">${ICONS.phone} कॉल करें: ${esc(biz.phone.display)}</a>
-            <a class="btn btn-whatsapp btn-sm" href="${esc(waHref(biz, biz.whatsapp.defaultMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} WhatsApp संदेश भेजें</a>
+            <a class="btn btn-whatsapp btn-sm" href="${esc(waHref(biz, biz.whatsapp.defaultMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} इंस्टॉलेशन WhatsApp</a>
+            <a class="btn btn-secondary btn-sm" href="${esc(waHref(biz, biz.whatsapp.repairMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} रिपेयर WhatsApp</a>
+            <a class="btn btn-outline btn-sm" href="${esc(joinPath(basePath, 'service-areas/'))}">जिले के सेवा क्षेत्र देखें</a>
             <a class="btn btn-outline btn-sm" href="${esc(joinPath(basePath, 'contact/'))}">अनुमान फॉर्म खोलें</a>
           </div>
         </div>
@@ -234,8 +266,8 @@ export function renderHomePage({ biz, origin, basePath, products }) {
   `;
 
   return {
-    title: 'CCTV Camera Installation & Repair in Unnao | Vijay Electronics',
-    description: 'उन्नाव में घर, दुकान और स्कूल के लिए CP PLUS CCTV कैमरे, फिटिंग, DVR/NVR रिपेयर और मोबाइल पर लाइव व्यू सेटअप। विजय इलेक्ट्रॉनिक्स को 8090090051 पर कॉल करें।',
+    title: 'Home-Shop-CCTV-Systems-in-Unnao-Vijay-Electronics-unnao',
+    description: 'उन्नाव में 2, 4 या 8 कैमरों का सेट चुनें। कैमरे, DVR या NVR, हार्ड डिस्क, वायरिंग और फिटिंग का अलग-अलग खर्च पूछें। विजय इलेक्ट्रॉनिक्स 8090090051।',
     relPath: '',
     currentNav: 'home',
     breadcrumbs: [],
@@ -261,7 +293,8 @@ export function renderInstallationPage({ biz, origin, basePath }) {
         <p>सही कैमरा तभी उपयोगी होता है जब उसकी जगह, लेंस, नाइट विज़न और केबल रूटिंग सही हो। हम लगाने से पहले साइट सर्वे और एंगल प्लान करते हैं।</p>
         <div style="display:flex; flex-wrap:wrap; gap:10px;">
           <a class="btn btn-primary btn-sm" href="${esc(biz.phone.telHref)}">${ICONS.phone} साइट सर्वे कॉल: ${esc(biz.phone.display)}</a>
-          <a class="btn btn-whatsapp btn-sm" href="${esc(waHref(biz, biz.whatsapp.fourCamQuoteMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} 4-कैमरा अनुमान पूछें</a>
+          <a class="btn btn-whatsapp btn-sm" href="${esc(waHref(biz, biz.whatsapp.fourCamQuoteMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} फिटिंग का खर्च पूछें</a>
+          <a class="btn btn-secondary btn-sm" href="${esc(waHref(biz, biz.whatsapp.cameraCountMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} मेरे यहाँ कितने कैमरे लगेंगे?</a>
         </div>
       </div>
     </section>
@@ -287,11 +320,11 @@ export function renderInstallationPage({ biz, origin, basePath }) {
           </ul>
         </article>
         <article class="card">
-          <h2>स्कूल, कोचिंग व ऑफिस</h2>
+          <h2>स्कूल, कोचिंग, ऑफिस व गोदाम</h2>
           <ul>
-            <li>मेन एंट्री गेट, कॉरिडोर, सीढ़ियाँ और रिसेप्शन कवरेज</li>
-            <li>लंबे कैंपस व बड़ी दूरी के लिए CAT6 आधारित PoE IP कैमरा सिस्टम</li>
-            <li>प्रिंसिपल/ऑफिस डेस्क पर सेंट्रल स्क्रीन और पर्याप्त HDD बैकअप</li>
+            <li>मेन एंट्री गेट, कॉरिडोर, सीढ़ियाँ, स्टॉक क्षेत्र और रिसेप्शन कवरेज</li>
+            <li>लंबे कैंपस, बड़े गोदाम (Warehouse) व ज्यादा दूरी के लिए CAT6 आधारित PoE IP कैमरा सिस्टम</li>
+            <li>प्रिंसिपल/ऑफिस डेस्क पर सेंट्रल स्क्रीन और जरूरत के हिसाब से HDD बैकअप</li>
             <li>सुरक्षित रैक बॉक्स में NVR व UPS पावर सप्लाई कनेक्शन</li>
           </ul>
         </article>
@@ -315,13 +348,18 @@ export function renderInstallationPage({ biz, origin, basePath }) {
             </ul>
           </div>
           <div class="card">
-            <h3>2 / 4 / 8 कैमरे के व्यावहारिक उदाहरण</h3>
+            <h3>2 / 4 / 8 कैमरे के व्यावहारिक उदाहरण व लागत के हिस्से</h3>
             <ul>
               <li><strong>2-कैमरा सेटअप:</strong> छोटी दुकान या घर का मेन गेट + अंदरूनी हॉल/काउंटर (4-Ch DVR/NVR भविष्य में विस्तार के लिए)।</li>
-              <li><strong>4-कैमरा सेटअप:</strong> सामान्य घर या शोरूम (2 आउटडोर Bullet + 2 इंडोर Dome, 4-Ch DVR/NVR + 1TB HDD अनुमानित)।</li>
-              <li><strong>8-कैमरा सेटअप:</strong> दो-मंजिला मकान, स्कूल या बड़ा गोदाम (8-Ch DVR/NVR + 1TB/2TB HDD + PoE या SMPS पावर)।</li>
+              <li><strong>4-कैमरा सेटअप:</strong> सामान्य घर या शोरूम (2 आउटडोर Bullet + 2 इंडोर Dome, 4-Ch DVR/NVR, HDD, केबल व SMPS/PoE)।</li>
+              <li><strong>8-कैमरा सेटअप:</strong> दो-मंजिला मकान, स्कूल या बड़ा गोदाम (8-Ch DVR/NVR + पर्याप्त HDD + PoE या SMPS पावर)।</li>
             </ul>
+            <p style="margin-top:8px;">हर कोटेशन में <strong>कैमरा प्रकार, रिकॉर्डर (DVR/NVR), HDD, केबल की लंबाई (मीटर में), पावर सप्लाई/PoE, लेबर व फिटिंग और मोबाइल लाइव व्यू सेटअप</strong> का अलग-अलग विवरण दिया जाता है।</p>
           </div>
+        </div>
+        <div class="callout" style="margin-top:20px;">
+          <h3>संबंधित सेवा और मॉडल सहायता</h3>
+          <p>सिस्टम के मॉडल देखने के लिए <a href="${esc(joinPath(basePath, 'cp-plus-cameras/'))}">CP PLUS कैटलॉग</a>, रिकॉर्डिंग/मोबाइल सेटअप के लिए <a href="${esc(joinPath(basePath, 'dvr-nvr-service/'))}">DVR/NVR पेज</a>, और आस-पास के इलाकों की जांच के लिए <a href="${esc(joinPath(basePath, 'service-areas/'))}">उन्नाव सेवा क्षेत्र</a> देखें।</p>
         </div>
       </div>
     </section>
@@ -359,7 +397,7 @@ export function renderRepairPage({ biz, origin, basePath }) {
         <div style="display:flex; flex-wrap:wrap; gap:10px;">
           <a class="btn btn-primary btn-sm" href="${esc(biz.phone.telHref)}">${ICONS.phone} रिपेयर कॉल: ${esc(biz.phone.display)}</a>
           <a class="btn btn-whatsapp btn-sm" href="${esc(
-            waHref(biz, 'नमस्ते विजय इलेक्ट्रॉनिक्स, मुझे उन्नाव में अपने पुराने CCTV सिस्टम की रिपेयर/चेकिंग करानी है।')
+            waHref(biz, biz.whatsapp.repairMessage)
           )}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} रिपेयर के लिए WhatsApp करें</a>
         </div>
       </div>
@@ -371,7 +409,7 @@ export function renderRepairPage({ biz, origin, basePath }) {
           <picture>
             <source type="image/avif" srcset="${esc(joinPath(basePath, 'assets/images/cctv-repair-diagnostics.avif'))}" />
             <source type="image/webp" srcset="${esc(joinPath(basePath, 'assets/images/cctv-repair-diagnostics.webp'))}" />
-            <img src="${esc(joinPath(basePath, 'assets/images/cctv-repair-diagnostics.webp'))}" alt="CCTV व DVR/NVR फॉल्ट जांच प्रक्रिया — विजय इलेक्ट्रॉनिक्स उन्नाव" width="800" height="500" loading="lazy" decoding="async" style="border-radius:12px; border:1px solid #cbd5e1;" />
+            <img src="${esc(joinPath(basePath, 'assets/images/cctv-repair-diagnostics.webp'))}" alt="CCTV कैमरा केबल, 12V पावर सप्लाई, BNC कनेक्टर और DVR/NVR जांच का चित्र" width="800" height="500" loading="lazy" decoding="async" style="border-radius:12px; border:1px solid #cbd5e1;" />
           </picture>
         </div>
         <div class="grid-2">
@@ -390,6 +428,22 @@ export function renderRepairPage({ biz, origin, basePath }) {
           <article class="card">
             <h3>पुराने सिस्टम का अपग्रेड</h3>
             <p>सही केबल उपलब्ध होने पर पुराने लो-रिज़ॉल्यूशन कैमरों की जगह HD या हाइब्रिड DVR/NVR अपग्रेड विकल्प।</p>
+          </article>
+        </div>
+      </div>
+      <div class="container" style="margin-top:24px;">
+        <div class="grid-3">
+          <article class="card">
+            <h3>1. कैमरा व DVR/NVR संगतता (Compatibility)</h3>
+            <p>पुराना कैमरा Analog/CVBS है या AHD/TVI/CVI/IP — इसकी जाँच करके पता किया जाता है कि मौजूदा DVR/NVR या कैमरे बिना पूरा बदले चलेंगे या नहीं।</p>
+          </article>
+          <article class="card">
+            <h3>2. केबल व पावर जाँच</h3>
+            <p>Coaxial / CAT6 में कट, कार्बन, नमी से खराब BNC/DC जॉइंट और 12V SMPS वोल्टेज ड्रॉप की जाँच की जाती है।</p>
+          </article>
+          <article class="card">
+            <h3>3. रिकॉर्डिंग व लाइव व्यू जाँच</h3>
+            <p>हार्ड डिस्क हेल्थ, तारीख-समय और ऐप कनेक्टिविटी जाँची जाती है। देखें <a href="${esc(joinPath(basePath, 'dvr-nvr-service/'))}">DVR/NVR सेवा</a> और <a href="${esc(joinPath(basePath, 'service-areas/'))}">सेवा क्षेत्र</a>।</p>
           </article>
         </div>
       </div>
@@ -463,6 +517,12 @@ export function renderDvrNvrPage({ biz, origin, basePath }) {
           </ul>
         </article>
       </div>
+      <div class="container" style="margin-top:20px;">
+        <div class="callout callout-info">
+          <h3>संबंधित पेज</h3>
+          <p>यदि केबल या कैमरे में नो-वीडियो समस्या है तो <a href="${esc(joinPath(basePath, 'cctv-repair-unnao/'))}">CCTV रिपेयर पेज</a>, नए मॉडल चुनने के लिए <a href="${esc(joinPath(basePath, 'cp-plus-cameras/'))}">CP PLUS कैटलॉग</a>, या विज़िट के लिए <a href="${esc(joinPath(basePath, 'service-areas/'))}">उन्नाव सेवा क्षेत्र</a> देखें।</p>
+        </div>
+      </div>
     </section>
   `;
 
@@ -529,7 +589,7 @@ export function renderAmcPage({ biz, origin, basePath }) {
       <div class="container" style="margin-top:20px;">
         <div class="callout callout-info">
           <h3>नोट: कोटेशन साइट जांच व कैमरों की संख्या पर निर्भर</h3>
-          <p>AMC शुल्क कैमरों की कुल संख्या, सिस्टम प्रकार (Analog/IP) और विज़िट आवृत्ति देखकर लिखित/WhatsApp अनुमान में तय किया जाता है।</p>
+          <p>AMC शुल्क कैमरों की कुल संख्या (दुकान, स्कूल, ऑफिस या फैक्ट्री/वर्कशॉप), सिस्टम प्रकार (Analog/IP) और विज़िट आवृत्ति देखकर लिखित/WhatsApp अनुमान में तय किया जाता है। <a href="${esc(joinPath(basePath, 'cctv-repair-unnao/'))}">CCTV रिपेयर</a>, <a href="${esc(joinPath(basePath, 'dvr-nvr-service/'))}">DVR/NVR सर्विस</a> और <a href="${esc(joinPath(basePath, 'service-areas/'))}">उन्नाव सेवा क्षेत्र</a> भी देखें।</p>
         </div>
       </div>
     </section>
@@ -605,10 +665,11 @@ export function renderCatalogPage({ biz, origin, basePath, products }) {
     <section class="page-hero">
       <div class="container">
         <h1>CP PLUS CCTV उत्पाद कैटलॉग (सभी 113 मॉडल व 9 श्रेणियाँ)</h1>
-        <p>मॉडल नंबर खोजें, श्रेणियाँ फ़िल्टर करें, अधिकतम 3 मॉडलों की तुलना करें, डेटाशीट PDF देखें और सही SKU के साथ WhatsApp पर अनुमान पूछें।</p>
+        <p>मॉडल नंबर खोजें — Analog HD, IP कैमरा, Wi-Fi, बिना वाईफाई वाले 4G SIM कैमरे, Full Colour व Night Vision मॉडल फ़िल्टर करें, अधिकतम 3 की तुलना करें, डेटाशीट PDF देखें और सही SKU के साथ WhatsApp पर अनुमान पूछें।</p>
         <div style="display:flex; flex-wrap:wrap; gap:10px;">
           <a class="btn btn-primary btn-sm" href="${esc(biz.phone.telHref)}">${ICONS.phone} कॉल: ${esc(biz.phone.display)}</a>
-          <a class="btn btn-whatsapp btn-sm" href="${esc(waHref(biz, biz.whatsapp.fourCamQuoteMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} 4-कैमरा अनुमान</a>
+          <a class="btn btn-whatsapp btn-sm" href="${esc(waHref(biz, biz.whatsapp.fourCamQuoteMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} फिटिंग का खर्च पूछें</a>
+          <a class="btn btn-outline btn-sm" href="${esc(joinPath(basePath, 'cctv-installation-unnao/'))}">2/4/8 कैमरे के सेट देखें</a>
         </div>
       </div>
     </section>
@@ -836,9 +897,12 @@ export function renderContactPage({ biz, basePath }) {
           <h2>सीधा संपर्क विवरण</h2>
           ${renderLocationSummary(biz)}
           <p><strong>फ़ोन / WhatsApp:</strong> <a href="${esc(biz.phone.telHref)}">${esc(biz.phone.display)}</a></p>
+          <p>उन्नाव जिले के अन्य कस्बों या गाँवों में विज़िट की उपलब्धता और यात्रा खर्च पूछने के लिए <a href="${esc(joinPath(basePath, 'service-areas/'))}">उन्नाव सेवा क्षेत्र पेज</a> देखें।</p>
           <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:8px;">
             <a class="btn btn-primary" href="${esc(biz.phone.telHref)}">${ICONS.phone} कॉल: ${esc(biz.phone.display)}</a>
-            <a class="btn btn-whatsapp" href="${esc(waHref(biz, biz.whatsapp.fourCamQuoteMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} 4-कैमरा अनुमान</a>
+            <a class="btn btn-whatsapp" href="${esc(waHref(biz, biz.whatsapp.fourCamQuoteMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} फिटिंग का खर्च पूछें</a>
+            <a class="btn btn-secondary btn-sm" href="${esc(waHref(biz, biz.whatsapp.repairMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} रिपेयर संदेश</a>
+            <a class="btn btn-outline btn-sm" href="${esc(waHref(biz, biz.whatsapp.areaCheckMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} गाँव / कस्बा उपलब्धता पूछें</a>
           </div>
         </article>
 
@@ -867,7 +931,7 @@ export function renderContactPage({ biz, basePath }) {
             <div class="form-field">
               <label for="qService">आवश्यक सेवा</label>
               <select id="qService">
-                <option value="नया CCTV इंस्टॉलेशन (कैमरे, रिकॉर्डिंग, केबल और फिटिंग का अलग-अलग अनुमान)">नया CCTV इंस्टॉलेशन</option>
+                <option value="नया CCTV इंस्टॉलेशन">नया CCTV इंस्टॉलेशन</option>
                 <option value="CCTV कैमरा / वायरिंग रिपेयर">CCTV कैमरा / वायरिंग रिपेयर</option>
                 <option value="DVR / NVR / HDD / मोबाइल लाइव व्यू सेटअप">DVR / NVR / मोबाइल लाइव व्यू</option>
                 <option value="CCTV वार्षिक मेंटेनेंस (AMC)">वार्षिक मेंटेनेंस (AMC)</option>
@@ -946,6 +1010,107 @@ export function renderPrivacyPage({ biz, basePath }) {
   };
 }
 
+export function renderServiceAreasPage({ biz, origin, basePath }) {
+  const dc = biz.districtCoverage;
+  const serviceSchema = {
+    '@type': 'Service',
+    '@id': `${joinUrl(origin, basePath, 'service-areas/')}#service`,
+    name: 'CCTV Camera Fitting & Repair Coverage Information in Unnao District',
+    serviceType: 'CCTV Camera Installation and Repair',
+    provider: { '@id': `${joinUrl(origin, basePath, '')}#organization` },
+    areaServed: {
+      '@type': 'City',
+      name: biz.primaryCity,
+      containedInPlace: { '@type': 'State', name: biz.state }
+    },
+    description: 'उन्नाव शहर में CCTV फिटिंग व रिपेयर सेवा तथा उन्नाव जिले के अन्य कस्बों, तहसीलों व गाँवों के लिए विज़िट उपलब्धता पूछताछ जानकारी।'
+  };
+
+  const content = `
+    <section class="page-hero">
+      <div class="container">
+        <h1>उन्नाव जिले में CCTV फिटिंग और सर्विस के क्षेत्र</h1>
+        <p>यह पेज केवल उन्नाव जिले की स्पष्ट और वास्तविक जानकारी दिखाता है। बिना पुष्टि के किसी कस्बे में ब्रांच/दुकान का दावा नहीं किया जाता।</p>
+        <div style="display:flex; flex-wrap:wrap; gap:10px;">
+          <a class="btn btn-whatsapp btn-sm" href="${esc(waHref(biz, biz.whatsapp.areaCheckMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} अपने गाँव या कस्बे का नाम WhatsApp पर भेजें</a>
+          <a class="btn btn-primary btn-sm" href="${esc(biz.phone.telHref)}">${ICONS.phone} कॉल: ${esc(biz.phone.display)}</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <article class="card">
+          <h2>1. मुख्य प्रमाणित सेवा क्षेत्र</h2>
+          <p><strong>${esc(dc.confirmedPrimary)}, उत्तर प्रदेश</strong> — विजय इलेक्ट्रॉनिक्स की प्राथमिक सेवा ${esc(biz.serviceAreaDisplay)} केंद्रित है। सार्वजनिक दुकान के पूरे पते के मालिक-सत्यापन तक केवल यही प्रमाणित सेवा क्षेत्र स्कीमा व संपर्क में दिखाया जाता है।</p>
+          <p>इस सूची में केवल उन्नाव जिले की प्रशासनिक इकाइयों की संदर्भ जानकारी दी गई है।</p>
+        </article>
+
+        <article class="card">
+          <h2>2. पहले से उल्लिखित कस्बे (पुष्टि प्रतीक्षित)</h2>
+          <p>उन्नाव जिले में पूर्व उल्लेख के अनुसार नीचे दिए गए क्षेत्र संदर्भ में आते हैं — इनमें उन्नाव शहर के बाहर विज़िट की उपलब्धता और यात्रा/लेबर खर्च कार्य व दूरी के अनुसार WhatsApp या कॉल पर पहले कन्फर्म किया जाता है:</p>
+          <ul>
+            ${dc.previouslyMentionedAreas
+              .map((area) => {
+                const tag = area === dc.confirmedPrimary ? 'प्रमाणित प्राथमिक क्षेत्र' : 'विज़िट उपलब्धता व खर्च पुष्टि पर निर्भर';
+                return `<li><strong>${esc(area)}</strong> — ${esc(tag)}</li>`;
+              })
+              .join('')}
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>उन्नाव जिले की तहसील और ब्लॉक संदर्भ सूची</h2>
+          <p>नीचे जिले के 6 प्रशासनिक तहसील और 16 ब्लॉक सूचीबद्ध हैं, ताकि ग्राहक अपने सही कस्बे/ब्लॉक का नाम भेजकर जांच कर सकें:</p>
+        </div>
+
+        <div class="grid-2" style="margin-bottom:20px;">
+          <article class="card">
+            <h3>जिले की 6 तहसीलें</h3>
+            <ul>
+              ${dc.tehsils.map((t) => `<li>${esc(t)}</li>`).join('')}
+            </ul>
+          </article>
+          <article class="card">
+            <h3>जिले के 16 ब्लॉक (Checklist)</h3>
+            <ul style="columns:2; column-gap:18px;">
+              ${dc.blocks.map((b) => `<li>${esc(b)}</li>`).join('')}
+            </ul>
+          </article>
+        </div>
+
+        <div class="callout">
+          <h3>महत्वपूर्ण स्पष्टीकरण — अपने गाँव या कस्बे का नाम WhatsApp पर भेजकर विजिट की उपलब्धता और खर्च पूछें</h3>
+          <p>सरकारी प्रशासनिक सूची (तहसील या ब्लॉक का नाम) अपने आप सेवा उपलब्धता साबित नहीं करती, और जहाँ दुकान नहीं है वहाँ हम कोई नकली ब्रांच नहीं दिखाते।</p>
+          <p>यदि आप इनमें से किसी कस्बे या गाँव में हैं, तो पहले WhatsApp पर अपने गाँव/कस्बे का नाम व कैमरों की जरूरत भेजकर विज़िट उपलब्धता और अलग-अलग खर्च पूछ लें।</p>
+          <p style="margin-top:10px; display:flex; flex-wrap:wrap; gap:10px;">
+            <a class="btn btn-whatsapp btn-sm" href="${esc(waHref(biz, biz.whatsapp.areaCheckMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} अपने गाँव या कस्बे की उपलब्धता पूछें</a>
+            <a class="btn btn-outline btn-sm" href="${esc(joinPath(basePath, 'cctv-installation-unnao/'))}">CCTV इंस्टॉलेशन गाइड</a>
+            <a class="btn btn-outline btn-sm" href="${esc(joinPath(basePath, 'cctv-repair-unnao/'))}">CCTV रिपेयर गाइड</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  `;
+
+  return {
+    title: 'उन्नाव जिले में CCTV फिटिंग और सर्विस के क्षेत्र | विजय इलेक्ट्रॉनिक्स',
+    description: 'उन्नाव शहर व जिले के कस्बों, 6 तहसीलों और 16 ब्लॉकों में CCTV कैमरा फिटिंग व रिपेयर विज़िट की उपलब्धता जांचें। WhatsApp या कॉल 8090090051।',
+    relPath: 'service-areas/',
+    currentNav: 'areas',
+    breadcrumbs: [
+      { name: 'होम', relPath: '' },
+      { name: 'उन्नाव सेवा क्षेत्र' }
+    ],
+    extraSchemas: [serviceSchema],
+    content
+  };
+}
+
 export function render404Page({ biz, basePath }) {
   const content = `
     <section class="section">
@@ -958,6 +1123,7 @@ export function render404Page({ biz, basePath }) {
             <a class="btn btn-secondary btn-sm" href="${esc(joinPath(basePath, 'cp-plus-cameras/'))}">CP PLUS कैटलॉग (113 मॉडल)</a>
             <a class="btn btn-outline btn-sm" href="${esc(joinPath(basePath, 'cctv-installation-unnao/'))}">CCTV इंस्टॉलेशन</a>
             <a class="btn btn-outline btn-sm" href="${esc(joinPath(basePath, 'cctv-repair-unnao/'))}">CCTV रिपेयर</a>
+            <a class="btn btn-outline btn-sm" href="${esc(joinPath(basePath, 'service-areas/'))}">उन्नाव सेवा क्षेत्र</a>
             <a class="btn btn-whatsapp btn-sm" href="${esc(waHref(biz, biz.whatsapp.defaultMessage))}" target="_blank" rel="noopener noreferrer">${ICONS.whatsapp} WhatsApp</a>
           </div>
         </div>

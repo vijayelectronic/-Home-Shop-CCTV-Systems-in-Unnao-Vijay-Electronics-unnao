@@ -1,6 +1,6 @@
 # Vijay Electronics (Unnao) — CCTV वेबसाइट प्रोजेक्ट गाइड
 
-यह रिपॉज़िटरी **Vijay Electronics (उन्नाव, उत्तर प्रदेश)** के लिए एक स्टैटिक, तेज़, SEO/AEO/GEO-तैयार वेबसाइट बिल्ड करती है। इसमें 10 मुख्य स्टैटिक पेज, 18 डेटाशीट-सत्यापित CP PLUS उत्पाद पेज, सभी 113 CP PLUS मॉडलों की खोज योग्य सूची और `404.html` शामिल हैं।
+यह रिपॉज़िटरी **Vijay Electronics (उन्नाव, उत्तर प्रदेश)** के लिए एक स्टैटिक, तेज़, SEO/AEO/GEO-तैयार वेबसाइट बिल्ड करती है। इसमें 10 मुख्य स्टैटिक पेज (नया `/service-areas/` जिला क्षेत्र पेज सहित), 18 डेटाशीट-सत्यापित CP PLUS उत्पाद पेज, सभी 113 CP PLUS मॉडलों की खोज योग्य सूची और `404.html` शामिल हैं। प्रोजेक्ट रूट में (पब्लिक `dist/` के बाहर) [`keyword-map.csv`](keyword-map.csv) रखा गया है।
 
 ---
 
@@ -91,6 +91,6 @@ SITE_URL="https://your-confirmed-domain.com" npm run build:prod
    - Google Rich Results Test पर मुख्य पेजों का `Organization` / `Service` / `Product` / `BreadcrumbList` JSON-LD वैलिडेशन जाँचें।
    - PageSpeed Insights (Mobile और Desktop) पर LCP, CLS और एक्सेसिबिलिटी स्कोर देखें।
 5. **Unnao Queries, Calls और WhatsApp Clicks मापने का तरीका:**
-   - **Unnao Search Queries:** Google Search Console → *Performance* → Query फ़िल्टर में `"unnao"` या `"उन्नाव"` लगाकर देखें कि किन कीवर्ड्स और पेजों पर इम्प्रेशन व क्लिक आ रहे हैं।
+   - **Unnao Search Queries & 28-Day Comparison:** Google Search Console → *Performance* → *Date: Compare* में **"Compare last 28 days to previous period"** चुनें। *Queries*, *Pages*, *Impressions*, *Clicks* और *CTR* को अलग-अलग देखें (कम से कम `"unnao"`, `"उन्नाव"`, `"cp plus"`, `"dvr"`, `"shuklaganj"` आदि की तुलना करें) और प्राप्त वास्तविक डेटा से [`keyword-map.csv`](keyword-map.csv) की खाली `impressions` और `clicks` पंक्तियाँ अपडेट करें।
    - **Calls & Directions:** Google Business Profile Insights में monthly *Calls*, *Website clicks* और *Direction requests* (यदि स्टोरफ्रंट सत्यापित हो) ट्रैक करें।
-   - **WhatsApp Clicks (वैकल्पिक):** यदि भविष्य में बिना कुकी या प्राइवेसी-सुरक्षित तरीके से क्लिक गिनना चाहें, तो सर्वर लॉग या हल्के रिडायरेक्ट/काउंटर का उपयोग किया जा सकता है, अथवा WhatsApp Business के भीतर आने वाले शुरुआती प्री-फिल्ड संदेशों (`"उन्नाव में 4 कैमरे..."`, `"मॉडल SKU..."`) से सीधे लीड स्रोत पहचाना जा सकता है।
+   - **Clicks vs Real Bookings (जरूरी अंतर):** वेबसाइट के `tel:+918090090051` या `wa.me` बटन पर आए **WhatsApp / Phone Clicks को कभी भी पक्की बुकिंग (Confirmed Bookings / Leads) न मानें**। वास्तविक बुकिंग/लीड्स वही गिनें जहाँ ग्राहक ने फोन या WhatsApp पर बात करके साइट विज़िट, कोटेशन या काम कन्फर्म किया हो — और उन्हें अलग कॉलम में दर्ज करें।

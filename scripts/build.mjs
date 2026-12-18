@@ -11,6 +11,7 @@ import {
   renderCatalogPage,
   renderProductPage,
   renderAboutPage,
+  renderServiceAreasPage,
   renderContactPage,
   renderPrivacyPage,
   render404Page
@@ -145,6 +146,7 @@ const pages = [
   renderDvrNvrPage({ biz, origin, basePath }),
   renderAmcPage({ biz, origin, basePath }),
   renderCatalogPage({ biz, origin, basePath, products }),
+  renderServiceAreasPage({ biz, origin, basePath }),
   renderAboutPage({ biz, basePath }),
   renderContactPage({ biz, basePath }),
   renderPrivacyPage({ biz, basePath })
@@ -226,6 +228,7 @@ if (siteCfg.includeOptionalLlmsTxt !== false) {
   - DVR / NVR Service: ${joinUrl(origin, basePath, 'dvr-nvr-service/')}
   - CCTV AMC: ${joinUrl(origin, basePath, 'cctv-amc/')}
   - CP PLUS Catalogue (113 models): ${joinUrl(origin, basePath, 'cp-plus-cameras/')}
+  - Unnao District Service Areas: ${joinUrl(origin, basePath, 'service-areas/')}
   - Contact: ${joinUrl(origin, basePath, 'contact/')}
 `;
   fs.writeFileSync(path.join(DIST, 'llms.txt'), llmsTxt, 'utf8');

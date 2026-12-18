@@ -99,8 +99,12 @@ async function verifyBuiltSite(origin, basePath) {
     assert.equal(smResp.status, 200, 'sitemap.xml must return 200');
     const smXml = await smResp.text();
     const locs = [...smXml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
-    assert.equal(locs.length, 27, 'sitemap.xml must contain exactly 27 canonical indexable URLs');
+    assert.equal(locs.length, 28, 'sitemap.xml must contain exactly 28 canonical indexable URLs');
+    assert.equal(new Set(locs).size, locs.length, 'sitemap.xml must have zero duplicate URLs');
     assert.ok(locs.every((u) => !u.includes('?') && !u.includes('404')), 'sitemap.xml must not contain query filters or 404');
+    assert.ok(!fs.existsSync(path.join(DIST, 'keyword-map.csv')), 'keyword-map.csv must stay outside dist/ build');
+    const kmCsv = fs.readFileSync(path.join(ROOT, 'keyword-map.csv'), 'utf8').trim().split(/\r?\n/);
+    assert.equal(kmCsv[0], 'query,intent,area,target_url,priority,verification_status,impressions,clicks,leads', 'keyword-map.csv header match');
 
     // 2. Check all 27 pages + 404
     const seenTitles = new Set();
@@ -120,6 +124,7 @@ async function verifyBuiltSite(origin, basePath) {
       'vijayelectronic689@gmail.com',
       '209801',
       '9 Purani Bazar',
+      '15 से 25 दिन',
       '₹'
     ];
 
@@ -146,6 +151,7 @@ async function verifyBuiltSite(origin, basePath) {
 
       const title = $('title').text().trim();
       const desc = $('meta[name="description"]').attr('content') || '';
+      assert.equal($('meta[name="keywords"]').length, 0, `No meta keywords tag allowed on ${rel}`);
       assert.ok(title.length > 10, `Title non-empty on ${rel}`);
       assert.ok(desc.length > 40, `Description non-empty on ${rel}`);
       assert.ok(!seenTitles.has(title), `Unique title on ${rel}: ${title}`);
@@ -200,11 +206,37 @@ async function verifyBuiltSite(origin, basePath) {
         }
       });
 
-      // Verify hero image is not lazy-loaded
+      // Verify hero image is not lazy-loaded & Home exact metadata
       if (rel === '') {
+        assert.equal(title, 'Home-Shop-CCTV-Systems-in-Unnao-Vijay-Electronics-unnao', 'Exact Home title required');
+        assert.equal($('h1').text().trim(), 'उन्नाव में घर और दुकान के लिए CP PLUS कैमरा सेट', 'Exact Home H1 required');
+        assert.equal(
+          desc,
+          'उन्नाव में 2, 4 या 8 कैमरों का सेट चुनें। कैमरे, DVR या NVR, हार्ड डिस्क, वायरिंग और फिटिंग का अलग-अलग खर्च पूछें। विजय इलेक्ट्रॉनिक्स 8090090051।',
+          'Exact Home description required'
+        );
+        const bodyText = $('main').text();
+        assert.ok(bodyText.includes('मेरे यहाँ कितने कैमरे लगेंगे?'), 'Home CTA 1 present');
+        assert.ok(bodyText.includes('फिटिंग का खर्च पूछें'), 'Home CTA 2 present');
         const heroImg = $('.hero img');
         assert.equal(heroImg.attr('loading'), 'eager', 'Hero image must NOT be lazy-loaded');
         assert.ok(heroImg.attr('width') && heroImg.attr('height'), 'Hero image must specify width and height');
+      }
+
+      if (rel === 'service-areas/') {
+        assert.equal(title, 'उन्नाव जिले में CCTV फिटिंग और सर्विस के क्षेत्र | विजय इलेक्ट्रॉनिक्स', 'Exact service-areas title');
+        const areaBody = $('main').text();
+        for (const nonUnnao of ['कानपुर', 'Kanpur', 'लखनऊ', 'Lucknow']) {
+          assert.ok(!areaBody.includes(nonUnnao), `Must not list ${nonUnnao} inside Unnao district page`);
+        }
+        for (const reqArea of ['Unnao', 'Hasanganj', 'Safipur', 'Purwa', 'Bighapur', 'Bangarmau', 'Ganj Moradabad', 'Fatehpur Chaurasi', 'Miyanganj', 'Auras', 'Nawabganj', 'Asoha', 'Hilauli', 'Sumerpur', 'Bichia', 'Sikandarpur Sirausi', 'Sikandarpur Karan']) {
+          assert.ok(areaBody.includes(reqArea), `service-areas page must list ${reqArea}`);
+        }
+        assert.ok(areaBody.includes('अपने गाँव या कस्बे का नाम WhatsApp पर भेजकर विजिट की उपलब्धता और खर्च पूछें'), 'District availability disclaimer CTA present');
+        const ldText = $('script[type="application/ld+json"]').text();
+        const ldParsed = JSON.parse(ldText);
+        const svc = ldParsed['@graph'].find((n) => n['@type'] === 'Service');
+        assert.equal(svc.areaServed.name, 'Unnao', 'Schema areaServed must stay strictly Unnao until other towns verified');
       }
 
       // Verify JS-off catalogue contains all 113 models

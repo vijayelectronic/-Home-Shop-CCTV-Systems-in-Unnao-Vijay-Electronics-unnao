@@ -11,6 +11,7 @@ pages_to_check = [
     'cctv-amc/',
     'cp-plus-cameras/',
     'products/cp-unr-4k2041-v4/',
+    'service-areas/',
     'about/',
     'contact/',
     'privacy/'
@@ -87,6 +88,9 @@ with sync_playwright() as p:
             assert page.locator('#mainNav.open').count() == 1, 'Mobile menu should open on toggle'
 
         if vp == 1366:
+            page.goto(base_url, wait_until='load')
+            nav_h = page.evaluate('() => document.querySelector(".nav-list")?.getBoundingClientRect().height || 999')
+            assert nav_h <= 46, f'Header nav should fit cleanly without ugly multi-row wrap at 1366px (height={nav_h})'
             page.goto(base_url + 'contact/', wait_until='load')
             page.fill('#qLocality', 'सिविल लाइंस')
             page.evaluate('() => { window.open = () => null; }')
@@ -96,6 +100,19 @@ with sync_playwright() as p:
 
         print(f'  [Playwright] Verified {vp}px viewport cleanly', flush=True)
         page.close()
+
+    # Verify core info, call and WhatsApp links work even with JavaScript disabled on mobile (360px)
+    nojs_ctx = browser.new_context(java_script_enabled=False, viewport={'width': 360, 'height': 800})
+    nojs_page = nojs_ctx.new_page()
+    for rel in ['', 'cctv-installation-unnao/', 'service-areas/', 'cp-plus-cameras/', 'contact/']:
+        r = nojs_page.goto(base_url + rel, wait_until='load')
+        assert r and r.status == 200, f'No-JS 200 expected on {rel}'
+        assert nojs_page.locator('a[href="tel:+918090090051"]').count() >= 1, f'No-JS tel link missing on {rel}'
+        assert nojs_page.locator('a[href^="https://wa.me/918090090051?text="]').count() >= 1, f'No-JS WhatsApp link missing on {rel}'
+        if rel == 'cp-plus-cameras/':
+            assert nojs_page.locator('#staticCatalogFallback .product-card').count() == 113, 'No-JS fallback must show 113 products'
+    nojs_ctx.close()
+    print('  [Playwright] Verified JS-disabled mobile view (360px) core info, call & WhatsApp links cleanly', flush=True)
 
     assert len(console_errors) == 0, f'Console errors: {console_errors}'
     assert len(page_errors) == 0, f'Page errors: {page_errors}'

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "1.1.0",
   "businessName": "Vijay Electronics",
   "primaryCity": "Unnao",
   "state": "Uttar Pradesh",
@@ -9,6 +9,46 @@
   "serviceAreas": [
     "Unnao City, Uttar Pradesh"
   ],
+  "districtCoverage": {
+    "districtName": "Unnao",
+    "confirmedPrimary": "उन्नाव शहर",
+    "previouslyMentionedAreas": [
+      "उन्नाव शहर",
+      "शुक्लागंज",
+      "सफीपुर",
+      "बांगरमऊ",
+      "नवाबगंज",
+      "पुरवा",
+      "हसनगंज"
+    ],
+    "previouslyMentionedVerified": false,
+    "tehsils": [
+      "Unnao",
+      "Hasanganj",
+      "Safipur",
+      "Purwa",
+      "Bighapur",
+      "Bangarmau"
+    ],
+    "blocks": [
+      "Ganj Moradabad",
+      "Bangarmau",
+      "Fatehpur Chaurasi",
+      "Safipur",
+      "Miyanganj",
+      "Auras",
+      "Hasanganj",
+      "Nawabganj",
+      "Purwa",
+      "Asoha",
+      "Hilauli",
+      "Bighapur",
+      "Sumerpur",
+      "Bichia",
+      "Sikandarpur Sirausi",
+      "Sikandarpur Karan"
+    ]
+  },
   "phone": {
     "display": "+91 8090090051",
     "raw": "8090090051",
@@ -18,8 +58,11 @@
   "whatsapp": {
     "number": "918090090051",
     "baseUrl": "https://wa.me/918090090051?text=",
-    "defaultMessage": "नमस्ते विजय इलेक्ट्रॉनिक्स, मुझे उन्नाव में CCTV कैमरे लगवाने या रिपेयर के बारे में जानकारी चाहिए।",
-    "fourCamQuoteMessage": "नमस्ते विजय इलेक्ट्रॉनिक्स, मुझे उन्नाव में 4 कैमरे लगवाने हैं। कृपया कैमरे, रिकॉर्डिंग, केबल और फिटिंग का अलग-अलग अनुमान बताइए।"
+    "defaultMessage": "नमस्ते, मेरा इलाका ___ है। मुझे घर / दुकान में ___ कैमरे लगवाने हैं। कैमरे, रिकॉर्डिंग और फिटिंग का अलग-अलग खर्च बताइए।",
+    "fourCamQuoteMessage": "नमस्ते, मेरा इलाका ___ है। मुझे घर / दुकान में 4 कैमरे लगवाने हैं। कैमरे, रिकॉर्डिंग और फिटिंग का अलग-अलग खर्च बताइए।",
+    "cameraCountMessage": "नमस्ते, मेरा इलाका ___ है। मेरे घर / दुकान के लिए कितने कैमरे लगेंगे और क्या सेटअप सही रहेगा, कृपया सलाह दीजिए।",
+    "repairMessage": "नमस्ते, मेरा इलाका ___ है। मुझे पुराने CCTV कैमरे / DVR या वायरिंग की रिपेयर और जांच करानी है। कृपया विजिट व रिपेयर की जानकारी दीजिए।",
+    "areaCheckMessage": "नमस्ते, मेरा गाँव / कस्बा ___ (उन्नाव जिला) है। कृपया बताइए कि यहाँ CCTV फिटिंग या रिपेयर विजिट उपलब्ध है या नहीं और उसका खर्च क्या रहेगा?"
   },
   "isPublicStorefront": null,
   "streetAddress": null,
