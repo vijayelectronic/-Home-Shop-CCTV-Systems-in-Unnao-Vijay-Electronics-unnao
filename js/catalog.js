@@ -175,7 +175,7 @@
       divCat.innerHTML = `
         <div class="category-featured-grid">
           <div class="category-featured-img">
-            <img src="${esc(cat.image)}" alt="${esc(cat.name)}" onerror="window.imgError(this, '${esc(cat.key === 'all' ? 'nvr' : cat.key)}');" loading="eager" />
+            <img src="${esc(cat.image)}" alt="${esc(cat.name)}" width="400" height="360" onerror="window.imgError(this, '${esc(cat.key === 'all' ? 'nvr' : cat.key)}');" loading="eager" />
           </div>
           <div style="padding:18px;">
             <h3 style="font-size:20px; font-weight:800; color:#242a30; margin:0 0 6px;">${esc(cat.name)}</h3>
@@ -384,10 +384,10 @@
       <div class="product-detail-grid">
         <div class="product-gallery-box">
           <div style="width:100%; display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-            <span class="badge badge-danger" style="background:#ed3237; color:#fff; font-size:11px; padding:4px 8px;">${esc(p.badge || 'CP PLUS')}</span>
-            <span style="font-size:11px; color:#5e6670; font-weight:600;">${esc(p.subCategory)}</span>
+            <span class="badge badge-danger" style="background:#cf1d22; color:#fff; font-size:11px; padding:4px 8px;">${esc(p.badge || 'CP PLUS')}</span>
+            <span style="font-size:11px; color:#525860; font-weight:600;">${esc(p.subCategory)}</span>
           </div>
-          <img src="${esc(imgUrl)}" alt="${esc(p.model)}" onerror="window.imgError(this, '${esc(p.formFactor || 'nvr')}');" style="max-height:240px; margin-bottom:16px;" />
+          <img src="${esc(imgUrl)}" alt="${esc(p.model)}" width="240" height="180" onerror="window.imgError(this, '${esc(p.formFactor || 'nvr')}');" style="max-height:240px; margin-bottom:16px;" />
           <div style="width:100%; display:flex; flex-direction:column; gap:8px;">
             ${
               p.datasheetUrl
@@ -396,14 +396,14 @@
             }
             ${
               p.userManualUrl
-                ? `<a href="${esc(p.userManualUrl)}" target="_blank" rel="noopener noreferrer" class="btn-pdf-download" style="width:100%; justify-content:center; background:#ed3237;"><i class="fa-solid fa-book"></i> ${esc(p.userManualLabel || 'User Manual PDF')}</a>`
+                ? `<a href="${esc(p.userManualUrl)}" target="_blank" rel="noopener noreferrer" class="btn-pdf-download" style="width:100%; justify-content:center; background:#cf1d22;"><i class="fa-solid fa-book"></i> ${esc(p.userManualLabel || 'User Manual PDF')}</a>`
                 : ''
             }
           </div>
         </div>
 
         <div class="product-info-col">
-          <div style="font-size:12px; font-weight:700; color:#ed3237; text-transform:uppercase; margin-bottom:4px;">CP PLUS ${esc(catName)}</div>
+          <div style="font-size:12px; font-weight:700; color:#cf1d22; text-transform:uppercase; margin-bottom:4px;">CP PLUS ${esc(catName)}</div>
           <h2 class="product-title" style="font-size:24px; font-weight:800; margin:0 0 6px;">${esc(p.model)}</h2>
           <p class="product-subtitle">${esc(p.name)}</p>
 

@@ -2,10 +2,12 @@
 
 > Optional factual summary for search and AI assistants.
 
-- Business Name: Vijay Electronics
-- Service Area / Location: उन्नाव शहर, उत्तर प्रदेश
+- Business Name: Vijay Electronics (विजय इलेक्ट्रॉनिक्स उन्नाव)
+- Address / Location: 9 Purani Bazar, Unnao, Uttar Pradesh 209801
 - Phone / WhatsApp: +91 8090090051
-- Core Services: CCTV Camera Installation, CCTV Camera Repair, DVR/NVR Recording & HDD Service, Mobile Live View Setup, CCTV Annual Maintenance (AMC), CP PLUS 113-Model Product Reference.
+- Email: vijayelectronic689@gmail.com
+- Directions: https://www.google.com/maps/search/?api=1&query=Vijay+Electronics+9+Purani+Bazar+Unnao+209801
+- Core Services: CCTV Camera Installation, CCTV Sales & Service, CCTV Camera Repair, DVR/NVR Recording & HDD Service, Mobile Live View Setup, CCTV AMC, CP PLUS 113-Model Reference; plus Automatic School Voice Bell System, LED TV, Laptop, Desktop, Motherboard IC Repair, Solar Panel & Industrial Electronics Work.
 - Key Pages:
   - Home: https://vijayelectronic.github.io/-Home-Shop-CCTV-Systems-in-Unnao-Vijay-Electronics-unnao/
   - CCTV Installation (Unnao): https://vijayelectronic.github.io/-Home-Shop-CCTV-Systems-in-Unnao-Vijay-Electronics-unnao/cctv-installation-unnao/
