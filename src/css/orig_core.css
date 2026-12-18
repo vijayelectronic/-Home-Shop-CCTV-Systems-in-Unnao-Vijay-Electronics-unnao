@@ -1,0 +1,64 @@
+/* Minimal Bootstrap/Core Reset & Utility Layer extracted for Vijay Electronics Unnao */
+*,::after,::before{box-sizing:border-box}
+html{font-family:sans-serif;line-height:1.15;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+:root{
+  --primary:#cf1d22;
+  --danger:#cf1d22;
+  --success:#15803d;
+  --dark:#242a30;
+  --white:#ffffff;
+}
+article,aside,figcaption,figure,footer,header,hgroup,main,nav,section{display:block}
+body{margin:0;font-family:"Open Sans","Noto Sans Devanagari","Nirmala UI",system-ui,-apple-system,sans-serif;font-size:.875rem;font-weight:400;line-height:1.5;color:#242a30;text-align:left;background-color:#f4f6f8;letter-spacing:.2px;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,h5,h6,p{margin-top:0}
+h1,h2,h3,h4,h5,h6{margin-bottom:.5rem;font-weight:600;line-height:1.25}
+p{margin-bottom:1rem}
+address,dl,hr,ol,ul{margin-bottom:1rem}
+dl,ol,ul{margin-top:0}
+a{color:#cf1d22;text-decoration:none;background-color:transparent}
+a:hover{text-decoration:underline}
+img,svg{vertical-align:middle}
+img{border-style:none}
+button{border-radius:0}
+button,input,optgroup,select,textarea{margin:0;font-family:inherit;font-size:inherit;line-height:inherit}
+button,input{overflow:visible}
+button,select{text-transform:none}
+[type=button],[type=reset],[type=submit],button{-webkit-appearance:button;cursor:pointer}
+[type=search]{outline-offset:-2px;-webkit-appearance:none}
+label{display:inline-block;margin-bottom:.5rem}
+table{border-collapse:collapse}
+th{text-align:inherit}
+b,strong{font-weight:bolder}
+
+.container{width:100%;padding-right:15px;padding-left:15px;margin-right:auto;margin-left:auto}
+@media (min-width:576px){.container{max-width:540px}}
+@media (min-width:768px){.container{max-width:750px}}
+@media (min-width:992px){.container{max-width:960px}}
+@media (min-width:1200px){.container{max-width:1170px}}
+
+.bg-white{background-color:#ffffff!important}
+.text-center{text-align:center!important}
+.text-danger{color:#cf1d22!important}
+.text-success{color:#15803d!important}
+#top-nav .text-success{color:#4ade80!important}
+#top-nav .text-danger{color:#f87171!important}
+#footer .text-success{color:#4ade80!important}
+#footer .text-danger{color:#f87171!important}
+.mb-1{margin-bottom:.25rem!important}
+
+.badge{display:inline-block;padding:.25em .45em;font-size:75%;font-weight:700;line-height:1;text-align:center;white-space:nowrap;vertical-align:baseline;border-radius:.25rem}
+.badge-danger{color:#ffffff;background-color:#cf1d22}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-weight:600;color:#242a30;text-align:center;vertical-align:middle;user-select:none;background-color:transparent;border:1px solid transparent;padding:.375rem .75rem;font-size:.875rem;line-height:1.5;border-radius:.25rem;text-decoration:none;transition:color .15s ease-in-out,background-color .15s ease-in-out,border-color .15s ease-in-out}
+.btn-sm{padding:.25rem .55rem;font-size:.78rem;line-height:1.4;border-radius:.2rem}
+.btn-block{display:flex;width:100%}
+.btn-outline-danger{color:#cf1d22;border-color:#cf1d22;background:#ffffff}
+.btn-outline-danger:hover{color:#ffffff;background-color:#cf1d22;border-color:#cf1d22;text-decoration:none}
+.btn-outline-secondary{color:#343a40;border-color:#6c757d;background:#ffffff}
+.btn-outline-secondary:hover{color:#ffffff;background-color:#343a40;border-color:#343a40;text-decoration:none}
+
+.form-control{display:block;width:100%;height:calc(1.5em + .75rem + 4px);padding:.375rem .75rem;font-size:.875rem;font-weight:400;line-height:1.5;color:#343a40;background-color:#ffffff;background-clip:padding-box;border:1px solid #ced4da;border-radius:4px}
+.form-control::placeholder{color:#5e6670;opacity:1}
+
+.carousel-item.active{display:block}
+.category-container::after,.category-container::before,.footer-copyright::after,.footer-copyright::before,.top-nav::after,.top-nav::before{content:'';display:table;clear:both}

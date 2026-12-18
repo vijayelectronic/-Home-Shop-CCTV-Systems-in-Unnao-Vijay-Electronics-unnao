@@ -71,7 +71,7 @@ function getLatestSourceIsoDate() {
     path.join(ROOT, 'data/products.json'),
     path.join(ROOT, 'src/templates/layout.mjs'),
     path.join(ROOT, 'src/templates/pages.mjs'),
-    path.join(ROOT, 'src/css/main.css')
+    path.join(ROOT, 'src/css/theme-overrides.css')
   ];
   let maxMs = 0;
   for (const p of paths) {
@@ -83,14 +83,14 @@ function getLatestSourceIsoDate() {
   return new Date(maxMs || Date.now()).toISOString().slice(0, 10);
 }
 
-function copyDir(src, dest) {
+function copyDir(src, dest, filterFn = null) {
   fs.mkdirSync(dest, { recursive: true });
   for (const entry of fs.readdirSync(src, { withFileTypes: true })) {
     const s = path.join(src, entry.name);
     const d = path.join(dest, entry.name);
     if (entry.isDirectory()) {
-      copyDir(s, d);
-    } else {
+      copyDir(s, d, filterFn);
+    } else if (!filterFn || filterFn(s, entry.name)) {
       fs.copyFileSync(s, d);
     }
   }
@@ -115,14 +115,17 @@ const lastModDate = getLatestSourceIsoDate();
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(DIST, { recursive: true });
 
-// Copy CSS, JS, and Assets
+// Bundle single slim CSS file cleanly in cascade order (reduces 6 render-blocking requests to 1 tiny bundle)
 fs.mkdirSync(path.join(DIST, 'css'), { recursive: true });
-for (const cssFile of ['fa.min.css', 'orig_app.min.css', 'orig_custom.css', 'orig_responsive.css', 'orig_style.css', 'theme-overrides.css']) {
-  const srcCss = path.join(ROOT, 'src/css', cssFile);
-  if (fs.existsSync(srcCss)) {
-    fs.copyFileSync(srcCss, path.join(DIST, 'css', cssFile));
-  }
-}
+const cssOrder = ['fa-used.min.css', 'orig_core.css', 'orig_style.css', 'orig_responsive.css', 'theme-overrides.css'];
+const bundledCss = cssOrder
+  .map((f) => {
+    const srcCss = path.join(ROOT, 'src/css', f);
+    return fs.existsSync(srcCss) ? `/* === ${f} === */\n${fs.readFileSync(srcCss, 'utf8')}` : '';
+  })
+  .filter(Boolean)
+  .join('\n');
+fs.writeFileSync(path.join(DIST, 'css/site-bundle.css'), bundledCss, 'utf8');
 
 fs.mkdirSync(path.join(DIST, 'js'), { recursive: true });
 fs.copyFileSync(path.join(ROOT, 'src/js/site.js'), path.join(DIST, 'js/site.js'));
@@ -133,11 +136,17 @@ const clientProducts = products.map(({ audit, ...rest }) => rest);
 const productsJsContent = `// Generated from data/products.json (${clientProducts.length} verified CP PLUS models)\nwindow.CP_PLUS_PRODUCTS = ${JSON.stringify(clientProducts)};\n`;
 fs.writeFileSync(path.join(DIST, 'js/products_data.js'), productsJsContent, 'utf8');
 
-// Copy assets
+// Copy assets (prefer .webp optimized files in banners/ and weoffer/ to keep dist lean)
 copyDir(path.join(ROOT, 'assets/images'), path.join(DIST, 'assets/images'));
 copyDir(path.join(ROOT, 'assets/svg'), path.join(DIST, 'assets/svg'));
 if (fs.existsSync(path.join(ROOT, 'assets/orig'))) {
-  copyDir(path.join(ROOT, 'assets/orig'), path.join(DIST, 'assets/orig'));
+  copyDir(path.join(ROOT, 'assets/orig'), path.join(DIST, 'assets/orig'), (fullPath, name) => {
+    const norm = fullPath.replace(/\\/g, '/');
+    if (norm.includes('/banners/') || norm.includes('/weoffer/')) {
+      return name.endsWith('.webp');
+    }
+    return true;
+  });
 }
 if (fs.existsSync(path.join(ROOT, 'assets/webfonts'))) {
   copyDir(path.join(ROOT, 'assets/webfonts'), path.join(DIST, 'assets/webfonts'));
@@ -230,10 +239,10 @@ if (siteCfg.includeOptionalLlmsTxt !== false) {
 
 > Optional factual summary for search and AI assistants.
 
-- Business Name: ${biz.businessName}
-- Service Area / Location: ${locLine}
-- Phone / WhatsApp: ${biz.phone.display}
-- Core Services: CCTV Camera Installation, CCTV Camera Repair, DVR/NVR Recording & HDD Service, Mobile Live View Setup, CCTV Annual Maintenance (AMC), CP PLUS 113-Model Product Reference.
+- Business Name: ${biz.businessName} (विजय इलेक्ट्रॉनिक्स उन्नाव)
+- Address / Location: ${locLine}
+- Phone / WhatsApp: ${biz.phone.display}${biz.email ? `\n- Email: ${biz.email}` : ''}${biz.googleMapsShareUrl ? `\n- Directions: ${biz.googleMapsShareUrl}` : ''}
+- Core Services: CCTV Camera Installation, CCTV Sales & Service, CCTV Camera Repair, DVR/NVR Recording & HDD Service, Mobile Live View Setup, CCTV AMC, CP PLUS 113-Model Reference; plus Automatic School Voice Bell System, LED TV, Laptop, Desktop, Motherboard IC Repair, Solar Panel & Industrial Electronics Work.
 - Key Pages:
   - Home: ${joinUrl(origin, basePath, '')}
   - CCTV Installation (Unnao): ${joinUrl(origin, basePath, 'cctv-installation-unnao/')}

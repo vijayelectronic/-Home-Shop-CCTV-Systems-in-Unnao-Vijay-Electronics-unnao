@@ -64,11 +64,11 @@
     "repairMessage": "नमस्ते, मेरा इलाका ___ है। मुझे पुराने CCTV कैमरे / DVR या वायरिंग की रिपेयर और जांच करानी है। कृपया विजिट व रिपेयर की जानकारी दीजिए।",
     "areaCheckMessage": "नमस्ते, मेरा गाँव / कस्बा ___ (उन्नाव जिला) है। कृपया बताइए कि यहाँ CCTV फिटिंग या रिपेयर विजिट उपलब्ध है या नहीं और उसका खर्च क्या रहेगा?"
   },
-  "isPublicStorefront": null,
-  "streetAddress": null,
+  "isPublicStorefront": true,
+  "streetAddress": "9 Purani Bazar",
   "localityHint": "Purani Bazar",
-  "postalCode": null,
-  "googleMapsShareUrl": null,
+  "postalCode": "209801",
+  "googleMapsShareUrl": "https://www.google.com/maps/search/?api=1&query=Vijay+Electronics+9+Purani+Bazar+Unnao+209801",
   "googleMapsEmbedUrl": null,
   "geo": {
     "latitude": null,
@@ -76,7 +76,7 @@
   },
   "workingDays": null,
   "openingHours": null,
-  "email": null,
+  "email": "vijayelectronic689@gmail.com",
   "socialLinks": {
     "facebook": null,
     "instagram": null,

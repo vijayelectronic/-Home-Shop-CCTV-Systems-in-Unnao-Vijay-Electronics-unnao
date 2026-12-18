@@ -47,9 +47,11 @@
       if (items.length === 0) return;
       items[current]?.classList.remove('active');
       dots[current]?.classList.remove('active');
+      dots[current]?.setAttribute('aria-selected', 'false');
       current = (nextIdx + items.length) % items.length;
       items[current]?.classList.add('active');
       dots[current]?.classList.add('active');
+      dots[current]?.setAttribute('aria-selected', 'true');
     }
 
     function startTimer() {

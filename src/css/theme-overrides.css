@@ -232,7 +232,7 @@ textarea:focus-visible {
 }
 .header-nav .nav-main-list > li > a:hover,
 .header-nav .nav-main-list > li > a[aria-current="page"] {
-  color: #ed3237;
+  color: #cf1d22;
   background: #fff0f1;
 }
 
@@ -427,9 +427,9 @@ textarea:focus-visible {
   align-items: center;
 }
 .btn-ve-call {
-  background: #ed3237;
+  background: #cf1d22;
   color: #ffffff !important;
-  border: 1px solid #ed3237;
+  border: 1px solid #cf1d22;
   padding: 9px 14px;
   font-size: 13.5px;
   font-weight: 700;
@@ -440,7 +440,8 @@ textarea:focus-visible {
   gap: 6px;
 }
 .btn-ve-call:hover {
-  background: #c41e23;
+  background: #a91419;
+  border-color: #a91419;
 }
 .btn-ve-wa {
   background: #15803d;
@@ -549,27 +550,41 @@ textarea:focus-visible {
 .carousel-dots {
   position: absolute;
   left: 50%;
-  bottom: 10px;
+  bottom: 8px;
   transform: translateX(-50%);
   z-index: 15;
   display: flex;
-  gap: 8px;
-  padding: 5px 10px;
-  background: rgba(17, 21, 25, 0.55);
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  background: rgba(17, 21, 25, 0.65);
   border-radius: 999px;
 }
 .carousel-dot {
+  width: 24px;
+  height: 24px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.carousel-dot::before {
+  content: "";
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  border: 0;
-  padding: 0;
-  background: rgba(255, 255, 255, 0.45);
-  cursor: pointer;
+  background: rgba(255, 255, 255, 0.6);
+  transition: width 0.2s ease, background-color 0.2s ease;
 }
 .carousel-dot.active {
-  background: #ed3237;
-  width: 24px;
+  width: 28px;
+}
+.carousel-dot.active::before {
+  background: #cf1d22;
+  width: 22px;
   border-radius: 999px;
 }
 
@@ -602,16 +617,16 @@ textarea:focus-visible {
 .show-all-link {
   font-size: 13px;
   font-weight: 700;
-  color: #ed3237 !important;
+  color: #cf1d22 !important;
   text-decoration: none;
-  border: 1px solid #ed3237;
+  border: 1px solid #cf1d22;
   padding: 5px 12px;
   border-radius: 4px;
   background: #fff;
   cursor: pointer;
 }
 .show-all-link:hover {
-  background: #ed3237;
+  background: #cf1d22;
   color: #fff !important;
 }
 
@@ -765,7 +780,7 @@ textarea:focus-visible {
 }
 .cat-sidebar-btn:hover,
 .category-list li.active .cat-sidebar-btn {
-  color: #ed3237;
+  color: #cf1d22;
   font-weight: 700;
   background: #fff0f1;
 }
@@ -905,7 +920,7 @@ textarea:focus-visible {
   height: 44px;
   border-radius: 50%;
   background: #fff0f1;
-  color: #ed3237;
+  color: #cf1d22;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -915,8 +930,44 @@ textarea:focus-visible {
 }
 .ve-policy-card:hover .ve-policy-icon {
   transform: rotate(360deg);
-  background: #ed3237;
+  background: #cf1d22;
   color: #ffffff;
+}
+
+.ve-faq-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 14px;
+}
+.ve-faq-item {
+  background: #ffffff;
+  border: 1px solid #e2e7eb;
+  border-radius: 6px;
+  padding: 12px 16px;
+}
+.ve-faq-item summary {
+  font-weight: 700;
+  font-size: 14.5px;
+  color: #242a30;
+  cursor: pointer;
+  list-style: none;
+}
+.ve-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+.ve-faq-item summary::before {
+  content: "+ ";
+  color: #cf1d22;
+  font-weight: 800;
+}
+.ve-faq-item[open] summary::before {
+  content: "− ";
+}
+.ve-faq-item p {
+  margin: 8px 0 0;
+  font-size: 13.5px;
+  color: #343a40;
+  line-height: 1.6;
 }
 
 /* 8. Inner Pages, Cards, Tables & Checklists (Consistent Red/Charcoal Theme) */
@@ -1156,7 +1207,7 @@ textarea:focus-visible {
 }
 #footer ul a,
 #footer ul button {
-  color: #c9d1d9;
+  color: #e2e8f0;
   font-size: 13px;
   text-decoration: none;
   background: none;
@@ -1166,6 +1217,10 @@ textarea:focus-visible {
   display: inline-flex;
   align-items: center;
   gap: 6px;
+}
+#footer p a:not(.btn-ve-call):not(.btn-ve-wa):not(.btn-outline-danger) {
+  color: #93c5fd;
+  text-decoration: underline;
 }
 #footer ul a:hover,
 #footer ul button:hover {

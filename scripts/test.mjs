@@ -121,12 +121,10 @@ async function verifyBuiltSite(origin, basePath) {
       '24x7',
       '9:30 AM',
       '8:30 PM',
-      'vijayelectronic689@gmail.com',
-      '209801',
-      '9 Purani Bazar',
       '15 से 25 दिन',
       '₹'
     ];
+    const currentBiz = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/business.json'), 'utf8'));
 
     for (const expectedCanonical of locs) {
       assert.ok(expectedCanonical.startsWith(`${origin}${basePath}`), `Canonical prefix match: ${expectedCanonical}`);
@@ -160,6 +158,18 @@ async function verifyBuiltSite(origin, basePath) {
       seenDescs.add(desc);
 
       assert.equal($('h1').length, 1, `Exactly one H1 on ${rel}`);
+      if ($('main h3').length > 0) {
+        assert.ok($('main h2').length >= 1, `Heading hierarchy check: ${rel} has <h3> without any <h2>`);
+      }
+      if (rel.startsWith('products/')) {
+        assert.ok(title.length <= 65, `Product title concise (<=65 chars) on ${rel}: "${title}" (${title.length})`);
+        assert.ok(desc.length <= 165, `Product meta description concise (<=165 chars) on ${rel}: (${desc.length})`);
+      }
+      if (currentBiz.isPublicStorefront === true && currentBiz.streetAddress) {
+        assert.ok(html.includes(currentBiz.streetAddress), `Storefront streetAddress rendered on ${rel}`);
+        assert.ok(html.includes(currentBiz.email), `Verified email rendered on ${rel}`);
+        assert.ok(html.includes('"ElectronicsStore"'), `ElectronicsStore JSON-LD present on ${rel}`);
+      }
       assert.equal($('link[rel="canonical"]').attr('href'), expectedCanonical, `Canonical matches on ${rel}`);
       assert.equal($('meta[property="og:url"]').attr('content'), expectedCanonical, `og:url matches on ${rel}`);
       assert.equal($('meta[property="og:image"]').attr('content'), `${origin}${basePath}assets/images/og-share.png`, `og:image matches on ${rel}`);

@@ -11,7 +11,7 @@
   text-decoration: none !important;
 }
 .brand-badge {
-  background: #ed3237;
+  background: #cf1d22;
   color: #fff;
   padding: 6px 12px;
   border-radius: 4px;
@@ -41,11 +41,11 @@
   letter-spacing: 0.5px;
 }
 .brand-name-main span {
-  color: #ed3237;
+  color: #cf1d22;
 }
 .brand-name-sub {
   font-size: 11px;
-  color: #707478;
+  color: #596068;
   font-weight: 700;
   letter-spacing: 0.5px;
 }
@@ -56,7 +56,7 @@
   display: block;
 }
 .category-list li.active a, .category-list li a:hover {
-  color: #ed3237 !important;
+  color: #cf1d22 !important;
   font-weight: 700;
 }
 .category-list li.active {
@@ -88,9 +88,9 @@
   transition: all 0.2s ease;
 }
 .sub-filter-btn:hover, .sub-filter-btn.active {
-  background: #ed3237;
+  background: #cf1d22;
   color: #ffffff;
-  border-color: #ed3237;
+  border-color: #cf1d22;
 }
 
 /* Category Products Grid */
@@ -121,7 +121,7 @@
   position: absolute;
   top: 10px;
   left: 10px;
-  background: #ed3237;
+  background: #cf1d22;
   color: #fff;
   font-size: 10px;
   font-weight: 700;
@@ -134,7 +134,7 @@
   top: 10px;
   right: 10px;
   background: #fff0f1;
-  color: #ed3237;
+  color: #cf1d22;
   font-size: 9px;
   font-weight: 700;
   padding: 3px 6px;
@@ -172,7 +172,7 @@
 }
 .product-card-title {
   font-size: 13px;
-  color: #707478;
+  color: #525860;
   margin-bottom: 12px;
   min-height: 36px;
   line-height: 1.4;
@@ -236,16 +236,16 @@
 }
 .btn-view-manual {
   background: #fff;
-  color: #ed3237 !important;
-  border-color: #ed3237;
+  color: #cf1d22 !important;
+  border-color: #cf1d22;
 }
 .btn-view-manual:hover {
-  background: #ed3237;
-  border-color: #ed3237;
+  background: #cf1d22;
+  border-color: #cf1d22;
   color: #fff !important;
 }
 .btn-enquire-whatsapp {
-  background: #25D366;
+  background: #15803d;
   color: #fff !important;
   font-weight: 700;
   font-size: 12px;
@@ -261,8 +261,8 @@
   text-decoration: none !important;
 }
 .btn-enquire-whatsapp:hover {
-  background: #1eb956;
-  box-shadow: 0 4px 10px rgba(37, 211, 102, 0.35);
+  background: #166534;
+  box-shadow: 0 4px 10px rgba(21, 128, 61, 0.35);
 }
 .btn-enquire-whatsapp.btn-block {
   width: 100%;
@@ -297,7 +297,7 @@
   margin: 0;
 }
 .category-active-title span {
-  color: #ed3237;
+  color: #cf1d22;
 }
 
 /* ==========================================================================
@@ -501,8 +501,8 @@
   transition: all 0.2s ease;
 }
 .detail-nav-tabs li.active button, .detail-nav-tabs li button:hover {
-  color: #ed3237;
-  border-bottom-color: #ed3237;
+  color: #cf1d22;
+  border-bottom-color: #cf1d22;
   background: #fff;
 }
 
@@ -669,15 +669,15 @@
   text-decoration: none !important;
 }
 .float-whatsapp {
-  background: #25D366;
+  background: #15803d;
   animation: pulse 2s infinite;
 }
 .float-whatsapp:hover {
-  background: #1eb956;
+  background: #166534;
   transform: scale(1.1);
 }
 .float-call {
-  background: #ed3237;
+  background: #cf1d22;
 }
 .float-call:hover {
   background: #c91e23;

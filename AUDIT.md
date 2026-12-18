@@ -268,3 +268,17 @@
   - `dist/sitemap.xml`: सभी `28` इंडेक्स करने योग्य पेजों के सटीक सब-पाथ URL और `lastmod` (`2026-12-18`)।
   - सभी `29` HTML पेजों में सब-पाथ canonical (`404.html` को छोड़कर), Open Graph (`og:url`, `og:image`), Twitter Card, JSON-LD `@id`/URLs, CSS/JS/Asset पथ और `dist/llms.txt` लिंक।
   - GitHub Pages `main` ब्रांच पर केवल `dist/` सामग्री (`.nojekyll` सहित) प्रकाशित की जा रही है ताकि `keyword-map.csv`, `src/` और `scripts/` पब्लिक वेब रूट में उजागर न हों; पूर्ण सोर्स कोड अलग `source` ब्रांच में रखा गया है।
+
+
+---
+
+## 8. Google Search Console पूर्व अंतिम पूर्णता सुधार (SEO, AEO, Accessibility व Speed)
+
+- **सत्यापित दुकान पहचान (`data/business.json`):** `9 Purani Bazar, Unnao, Uttar Pradesh 209801`, ईमेल `vijayelectronic689@gmail.com` और Google Maps दिशा लिंक सक्रिय किया गया (`ElectronicsStore` + `LocalBusiness` JSON-LD स्कीमा सहित)। अपुष्ट कार्य समय (`openingHours`), सटीक `lat/long` व काल्पनिक दावे अभी भी `null`/`false` हैं।
+- **`vijay-website-seo --strict` अनुपालन:** सभी `28` इंडेक्स योग्य HTML पेजों, `sitemap.xml` और `robots.txt` पर `sitecheck.py --strict` शून्य त्रुटियों (`STRICT_EXIT=0`) के साथ उत्तीर्ण हुआ।
+- **हेडिंग, मेटा, कीवर्ड्स व AEO:** `/cctv-repair-unnao/` पर `<h2>` अनुभाग शीर्षक जोड़े गए; `#policy` कार्ड शीर्षक `<h3>` में बदले गए; सभी 18 प्रोडक्ट व सेवा पेजों के `<title>` (≤ 64 अक्षर) व `<meta description>` (≤ 158 अक्षर) संक्षिप्त व सटीक किए गए; होम व प्रमुख सेवा पेजों पर `FAQPage` स्कीमा सहित प्रत्यक्ष AEO उत्तर और स्वाभाविक हिंदी/English कीवर्ड्स जोड़े गए।
+- **Lighthouse Accessibility व Performance सुधार:**
+  - `#carouselDots` के `<button>` पर `role="tab"` + `aria-selected` और `24×24px` स्पर्श लक्ष्य क्षेत्र जोड़ा गया।
+  - सभी मुख्य लाल व हरे बटन/टेक्स्ट/बैज (`#cf1d22` व `#15803d`) WCAG AA `>= 4.5:1` कंट्रास्ट पर लाए गए और टॉप-बार WhatsApp लिंक से असंगत `aria-label` हटाया गया।
+  - सभी 6 हीरो बैनर व 3 `We Offer` बैनर `WebP` (`960w` / `1900w`) में बदले गए (Slide 1 मोबाइल इमेज `799 KB` PNG से घटकर `20 KB` WebP हुई) व Slide 1 का `<link rel="preload" fetchpriority="high">` जोड़ा गया।
+  - भारी `497 KB` + `69 KB` + `102 KB` CSS के स्थान पर एकल संक्षिप्त `css/site-bundle.css` (`fa-used.min.css` जिसमें `font-display: swap` है + `orig_core.css` + `orig_style.css` + `orig_responsive.css` + `theme-overrides.css`) लागू किया गया।

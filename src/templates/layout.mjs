@@ -28,14 +28,14 @@ export function renderLocationSummary(biz) {
   } else {
     parts.push(`<p><strong>सेवा क्षेत्र:</strong> ${esc(biz.serviceAreaDisplay)}</p>`);
   }
-  if (biz.workingDays && biz.openingHours?.opens && biz.openingHours?.closes) {
+    if (biz.workingDays && biz.openingHours?.opens && biz.openingHours?.closes) {
     parts.push(`<p><strong>कार्य समय:</strong> ${esc(biz.workingDays)} · ${esc(biz.openingHours.opens)} – ${esc(biz.openingHours.closes)}</p>`);
   }
   if (biz.email) {
     parts.push(`<p><strong>ईमेल:</strong> <a href="mailto:${esc(biz.email)}">${esc(biz.email)}</a></p>`);
   }
   if (biz.isPublicStorefront === true && biz.googleMapsShareUrl) {
-    parts.push(`<p><a class="btn btn-sm btn-outline-danger" href="${esc(biz.googleMapsShareUrl)}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> Google Maps पर रास्ता देखें</a></p>`);
+    parts.push(`<p><a class="btn btn-sm btn-outline-danger" href="${esc(biz.googleMapsShareUrl)}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Google Maps पर रास्ता देखें</a></p>`);
   }
   return parts.join('\n');
 }
@@ -49,6 +49,7 @@ export function buildOrganizationSchema(biz, origin, basePath) {
     '@type': hasPublicAddress ? ['ElectronicsStore', 'LocalBusiness'] : 'Organization',
     '@id': orgId,
     name: biz.businessName,
+    alternateName: 'विजय इलेक्ट्रॉनिक्स उन्नाव',
     url: rootUrl,
     logo: {
       '@type': 'ImageObject',
@@ -63,6 +64,22 @@ export function buildOrganizationSchema(biz, origin, basePath) {
         '@type': 'State',
         name: biz.state
       }
+    },
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Vijay Electronics Unnao Services',
+      itemListElement: [
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'CCTV Camera Installation' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'CCTV Sales and Service' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'CCTV Camera Repair and Rewiring' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'DVR NVR Recording and Mobile Live View Setup' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'CCTV Annual Maintenance Contract (AMC)' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Automatic School Voice Bell System' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Electronics Sales and Service' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Solar Panel Supply, Installation and Service' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Industrial Electronics and Electrical Work' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Laptop, Desktop, LED TV and Motherboard IC Chip-Level Repair' } }
+      ]
     }
   };
 
@@ -219,12 +236,7 @@ export function renderLayout({
   <link rel="icon" href="${esc(joinPath(basePath, 'favicon.ico'))}" sizes="any" />
   <link rel="icon" type="image/svg+xml" href="${esc(joinPath(basePath, 'favicon.svg'))}" />
   <link rel="apple-touch-icon" href="${esc(joinPath(basePath, 'apple-touch-icon.png'))}" />
-  <link rel="stylesheet" href="${esc(joinPath(basePath, 'css/fa.min.css'))}" />
-  <link rel="stylesheet" href="${esc(joinPath(basePath, 'css/orig_app.min.css'))}" />
-  <link rel="stylesheet" href="${esc(joinPath(basePath, 'css/orig_custom.css'))}" />
-  <link rel="stylesheet" href="${esc(joinPath(basePath, 'css/orig_responsive.css'))}" />
-  <link rel="stylesheet" href="${esc(joinPath(basePath, 'css/orig_style.css'))}" />
-  <link rel="stylesheet" href="${esc(joinPath(basePath, 'css/theme-overrides.css'))}" />
+  <link rel="stylesheet" href="${esc(joinPath(basePath, 'css/site-bundle.css'))}" />
   ${extraHead}
   <script type="application/ld+json">${jsonLd}</script>
 </head>
@@ -236,9 +248,9 @@ export function renderLayout({
     <div id="top-nav" class="top-nav">
       <div class="container top-nav-inner">
         <ul class="nav-top-group">
-          <li><a aria-label="WhatsApp" href="${esc(waHref(biz, biz.whatsapp.defaultMessage))}" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp text-success"></i> WhatsApp: ${esc(biz.phone.display)}</a></li>
-          <li><a href="${esc(biz.phone.telHref)}"><i class="fa-solid fa-phone"></i> कॉल: ${esc(biz.phone.display)}</a></li>
-          <li><span><i class="fa-solid fa-location-dot text-danger"></i> ${esc(topLocText)} · CP PLUS सेल्स व सर्विस</span></li>
+          <li><a href="${esc(waHref(biz, biz.whatsapp.defaultMessage))}" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp text-success" aria-hidden="true"></i> WhatsApp: ${esc(biz.phone.display)}</a></li>
+          <li><a href="${esc(biz.phone.telHref)}"><i class="fa-solid fa-phone" aria-hidden="true"></i> कॉल: ${esc(biz.phone.display)}</a></li>
+          <li><span><i class="fa-solid fa-location-dot text-danger" aria-hidden="true"></i> ${esc(topLocText)} · CP PLUS सेल्स व सर्विस</span></li>
         </ul>
         <ul class="nav-top-group">
           <li><a href="${esc(joinPath(basePath, 'cp-plus-cameras/'))}">कैटलॉग (113)</a></li>
@@ -349,12 +361,17 @@ export function renderLayout({
         <div class="ve-footer-grid">
           <div>
             <strong class="footer-header">${esc(biz.businessName)} · उन्नाव</strong>
-            <p style="font-size:13px; line-height:1.6;">
+            <p style="font-size:13px; line-height:1.6; color:#e2e8f0;">
               उन्नाव में घर, दुकान, ऑफिस और स्कूल के लिए CP PLUS CCTV कैमरा सेटअप, पुराने कैमरों की रिपेयर, वायरिंग व DVR/NVR मोबाइल व्यू सेवा।
             </p>
-            ${renderLocationSummary(biz)}
+            <div style="font-size:13px; color:#e2e8f0;">
+              ${renderLocationSummary(biz)}
+            </div>
+            <p style="font-size:12px; line-height:1.55; color:#cbd5e1; margin-top:8px;">
+              <strong>अन्य इलेक्ट्रॉनिक्स सेवाएँ:</strong> ऑटोमैटिक स्कूल वॉइस बेल सिस्टम, LED TV, लैपटॉप, डेस्कटॉप, मदरबोर्ड IC चिप-लेवल रिपेयर, सोलर पैनल व इंडस्ट्रियल इलेक्ट्रॉनिक्स कार्य।
+            </p>
             <div style="margin-top:10px;">
-              <a href="${esc(biz.phone.telHref)}" class="btn-ve-call"><i class="fa-solid fa-phone"></i> कॉल: ${esc(biz.phone.display)}</a>
+              <a href="${esc(biz.phone.telHref)}" class="btn-ve-call"><i class="fa-solid fa-phone" aria-hidden="true"></i> कॉल: ${esc(biz.phone.display)}</a>
             </div>
           </div>
 
@@ -398,8 +415,8 @@ export function renderLayout({
 
     <div id="footer-copyright" class="footer-copyright">
       <div class="container text-center">
-        <p style="margin:0 0 4px;">&copy; 2026 <strong>${esc(biz.businessName)}</strong> (${esc(biz.serviceAreaDisplay)}) · फ़ोन / WhatsApp: <strong>${esc(biz.phone.display)}</strong></p>
-        <p style="font-size:11px; color:#8b949e; margin:0;">नोट: CP PLUS उत्पाद ब्रांड नाम व ट्रेडमार्क संबंधित स्वामी की संपत्ति हैं। सभी मॉडल डेटाशीट विवरण निर्माता दस्तावेज़ों पर आधारित हैं।</p>
+        <p style="margin:0 0 4px;">&copy; 2026 <strong>${esc(biz.businessName)}</strong> (${esc(topLocText)}) · फ़ोन / WhatsApp: <strong>${esc(biz.phone.display)}</strong></p>
+        <p style="font-size:11px; color:#cbd5e1; margin:0;">नोट: CP PLUS उत्पाद ब्रांड नाम व ट्रेडमार्क संबंधित स्वामी की संपत्ति हैं। सभी मॉडल डेटाशीट विवरण निर्माता दस्तावेज़ों पर आधारित हैं।</p>
       </div>
     </div>
   </div>
