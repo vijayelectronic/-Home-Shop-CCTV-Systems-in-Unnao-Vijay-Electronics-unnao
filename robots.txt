@@ -1,0 +1,22 @@
+# Canonical Site Base: https://vijayelectronic.github.io/-Home-Shop-CCTV-Systems-in-Unnao-Vijay-Electronics-unnao/
+User-agent: Googlebot
+Allow: /
+Allow: /-Home-Shop-CCTV-Systems-in-Unnao-Vijay-Electronics-unnao/
+
+User-agent: Bingbot
+Allow: /
+Allow: /-Home-Shop-CCTV-Systems-in-Unnao-Vijay-Electronics-unnao/
+
+User-agent: OAI-SearchBot
+Allow: /
+Allow: /-Home-Shop-CCTV-Systems-in-Unnao-Vijay-Electronics-unnao/
+
+User-agent: GPTBot
+Allow: /
+Allow: /-Home-Shop-CCTV-Systems-in-Unnao-Vijay-Electronics-unnao/
+
+User-agent: *
+Allow: /
+Allow: /-Home-Shop-CCTV-Systems-in-Unnao-Vijay-Electronics-unnao/
+
+Sitemap: https://vijayelectronic.github.io/-Home-Shop-CCTV-Systems-in-Unnao-Vijay-Electronics-unnao/sitemap.xml
