@@ -99,9 +99,16 @@ async function verifyBuiltSite(origin, basePath) {
     assert.equal(smResp.status, 200, 'sitemap.xml must return 200');
     const smXml = await smResp.text();
     const locs = [...smXml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
+    const imageLocs = [...smXml.matchAll(/<image:loc>(.*?)<\/image:loc>/g)].map((m) => m[1]);
     assert.equal(locs.length, 28, 'sitemap.xml must contain exactly 28 canonical indexable URLs');
     assert.equal(new Set(locs).size, locs.length, 'sitemap.xml must have zero duplicate URLs');
     assert.ok(locs.every((u) => !u.includes('?') && !u.includes('404')), 'sitemap.xml must not contain query filters or 404');
+    assert.ok(imageLocs.length >= 130, `sitemap.xml must include verified <image:loc> entries (got ${imageLocs.length})`);
+    for (const imgU of new Set(imageLocs)) {
+      assert.ok(imgU.startsWith(`${origin}${basePath}`), `Image sitemap URL matches base origin: ${imgU}`);
+      const imgFetch = await fetch(`${liveOrigin}${imgU.slice(origin.length)}`);
+      assert.equal(imgFetch.status, 200, `Sitemap image returns 200 OK: ${imgU}`);
+    }
     assert.ok(!fs.existsSync(path.join(DIST, 'keyword-map.csv')), 'keyword-map.csv must stay outside dist/ build');
     const kmCsv = fs.readFileSync(path.join(ROOT, 'keyword-map.csv'), 'utf8').trim().split(/\r?\n/);
     assert.equal(kmCsv[0], 'query,intent,area,target_url,priority,verification_status,impressions,clicks,leads', 'keyword-map.csv header match');

@@ -177,31 +177,77 @@ for (const product of standaloneProducts) {
   pages.push(renderProductPage({ biz, origin, basePath, product }));
 }
 
-const indexableUrls = [];
+function xmlEsc(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
+function extractMainImages(html, origin, basePath) {
+  const mainMatch = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i);
+  const scope = mainMatch ? mainMatch[1] : html;
+  const seen = new Set();
+  const out = [];
+  for (const m of scope.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/gi)) {
+    const src = m[1];
+    if (!src.startsWith(basePath)) continue;
+    const rel = decodeURIComponent(src.slice(basePath.length)).split(/[?#]/)[0];
+    if (!/\.(?:webp|png|jpe?g)$/i.test(rel)) continue;
+    if (!fs.existsSync(path.join(DIST, rel))) continue;
+    const absUrl = joinUrl(origin, basePath, rel);
+    if (!seen.has(absUrl)) {
+      seen.add(absUrl);
+      out.push(absUrl);
+    }
+  }
+  return out;
+}
+
+const indexableEntries = [];
+const allSitemapImages = new Set();
 for (const pg of pages) {
   const html = renderLayout({ biz, siteCfg, origin, basePath, ...pg });
   writePage(pg.relPath, html);
-  indexableUrls.push(joinUrl(origin, basePath, pg.relPath));
+  const loc = joinUrl(origin, basePath, pg.relPath);
+  const images = extractMainImages(html, origin, basePath);
+  images.forEach((u) => allSitemapImages.add(u));
+  indexableEntries.push({ loc, images });
 }
 
 // 404.html (noindex)
 const page404 = render404Page({ biz, basePath });
 writePage('404.html', renderLayout({ biz, siteCfg, origin, basePath, ...page404 }));
 
-// sitemap.xml (ONLY canonical indexable URLs)
+// sitemap.xml (ONLY canonical indexable URLs + verified page images via Google image extension)
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${indexableUrls
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+${indexableEntries
   .map(
-    (loc) => `  <url>
-    <loc>${loc}</loc>
-    <lastmod>${lastModDate}</lastmod>
+    (entry) => `  <url>
+    <loc>${xmlEsc(entry.loc)}</loc>
+    <lastmod>${lastModDate}</lastmod>${
+      entry.images.length
+        ? '\n' +
+          entry.images
+            .map(
+              (imgLoc) => `    <image:image>
+      <image:loc>${xmlEsc(imgLoc)}</image:loc>
+    </image:image>`
+            )
+            .join('\n')
+        : ''
+    }
   </url>`
   )
   .join('\n')}
 </urlset>
 `;
 fs.writeFileSync(path.join(DIST, 'sitemap.xml'), sitemapXml, 'utf8');
+const totalImageTags = indexableEntries.reduce((sum, e) => sum + e.images.length, 0);
 
 // robots.txt
 const gptAllowed = String(process.env.GPTBOT_ALLOW ?? siteCfg.allowGPTBot ?? true).toLowerCase() !== 'false';
@@ -256,5 +302,5 @@ if (siteCfg.includeOptionalLlmsTxt !== false) {
   fs.writeFileSync(path.join(DIST, 'llms.txt'), llmsTxt, 'utf8');
 }
 
-console.log(`Built ${indexableUrls.length} indexable pages + 404.html into dist/`);
+console.log(`Built ${indexableEntries.length} indexable pages (${totalImageTags} <image:image> entries, ${allSitemapImages.size} unique images) + 404.html into dist/`);
 console.log(`Origin: ${origin} | BasePath: ${basePath} | Mode: ${isProduction ? 'PRODUCTION' : isPreview ? 'LOCAL_PREVIEW' : 'CUSTOM_SITE_URL'}`);
