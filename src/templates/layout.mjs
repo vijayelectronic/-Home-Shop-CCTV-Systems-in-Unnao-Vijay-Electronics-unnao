@@ -220,6 +220,7 @@ export function renderLayout({
   <meta name="description" content="${esc(description)}" />
   <meta name="robots" content="${noindex ? 'noindex, follow' : 'index, follow'}" />
   ${!noindex && siteCfg?.googleSiteVerification ? `<meta name="google-site-verification" content="${esc(siteCfg.googleSiteVerification)}" />` : ''}
+  ${!noindex && siteCfg?.bingSiteVerification ? `<meta name="msvalidate.01" content="${esc(siteCfg.bingSiteVerification)}" />` : ''}
   ${noindex ? '' : `<link rel="canonical" href="${esc(canonicalUrl)}" />`}
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="hi_IN" />

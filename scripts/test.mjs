@@ -185,6 +185,13 @@ async function verifyBuiltSite(origin, basePath) {
           `Google Search Console verification meta tag matches on ${rel}`
         );
       }
+      if (currentSiteCfg.bingSiteVerification) {
+        assert.equal(
+          $('meta[name="msvalidate.01"]').attr('content'),
+          currentSiteCfg.bingSiteVerification,
+          `Bing Webmaster verification meta tag matches on ${rel}`
+        );
+      }
       assert.equal($('link[rel="canonical"]').attr('href'), expectedCanonical, `Canonical matches on ${rel}`);
       assert.equal($('meta[property="og:url"]').attr('content'), expectedCanonical, `og:url matches on ${rel}`);
       assert.equal($('meta[property="og:image"]').attr('content'), `${origin}${basePath}assets/images/og-share.png`, `og:image matches on ${rel}`);
